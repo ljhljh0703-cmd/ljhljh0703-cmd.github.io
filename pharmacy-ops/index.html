@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>약국 운영 도구</title>
+<style>
+@font-face{font-family:"Wanted Sans";src:url(WantedSansVariable.woff2) format("woff2");font-weight:400 900}
+:root{--bg:#F4F6F4;--panel:#FFFFFF;--ink:#16201B;--mute:#66716B;--line:#DCE2DE;--pine:#1E4A38;--pine-soft:#E4EEE8;
+  --red:#B83A26;--red-soft:#F8E7E3;--amber:#9A6412;--amber-soft:#F6EDDC;--blue:#2B5C8A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Wanted Sans",-apple-system,"Apple SD Gothic Neo",sans-serif;font-feature-settings:"tnum"}
+header{display:flex;align-items:center;gap:28px;padding:0 28px;height:56px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header b{font-size:15px;letter-spacing:-.01em}
+nav{display:flex;gap:4px;height:100%}
+nav button{all:unset;cursor:pointer;padding:0 14px;height:100%;display:flex;align-items:center;color:var(--mute);border-bottom:2px solid transparent;font-weight:600}
+nav button[aria-selected=true]{color:var(--ink);border-color:var(--pine)}
+nav button:focus-visible{outline:2px solid var(--pine);outline-offset:-4px}
+main{padding:20px 28px 40px;max-width:1280px;margin:0 auto}
+section[hidden]{display:none}
+.split{display:grid;grid-template-columns:320px 1fr;gap:16px;align-items:start}
+.list{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.row{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+.row:last-child{border-bottom:0}
+.row:hover{background:#F8FAF9}
+.row[aria-current=true]{background:var(--pine-soft)}
+.row:focus-visible{outline:2px solid var(--pine);outline-offset:-2px}
+.row small{display:block;color:var(--mute);font-size:12.5px}
+.chip{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.c-ok{background:var(--pine-soft);color:var(--pine)}
+.c-bad{background:var(--red-soft);color:var(--red)}
+.c-mid{background:var(--amber-soft);color:var(--amber)}
+.c-gray{background:#ECEFED;color:var(--mute)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px 22px}
+.card h2{margin:0 0 2px;font-size:20px;letter-spacing:-.02em}
+.sub{color:var(--mute);font-size:13px;margin:0 0 16px}
+.block{border-top:1px solid var(--line);padding:14px 0 4px}
+.block h3{margin:0 0 8px;font-size:13px;color:var(--mute);font-weight:600}
+.copy{margin:0;font-size:15.5px}
+mark{background:var(--red-soft);color:var(--red);padding:0 2px;border-radius:3px;cursor:help}
+mark.up{background:var(--amber-soft);color:var(--amber)}
+.why{margin:6px 0 0;padding:0;list-style:none;font-size:13px;color:var(--mute)}
+.why li{margin:2px 0}
+.why b{color:var(--ink);font-weight:600}
+.tr{display:grid;grid-template-columns:44px 1fr;gap:6px 10px;margin:0}
+.tr dt{font-weight:700;color:var(--mute);font-size:12.5px;padding-top:2px}
+.tr dd{margin:0 0 8px}
+.actions{display:flex;gap:8px;margin-top:16px}
+.btn{all:unset;cursor:pointer;padding:8px 14px;border-radius:6px;font-weight:700;font-size:14px;border:1px solid var(--line)}
+.btn.primary{background:var(--pine);color:#fff;border-color:var(--pine)}
+.btn:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.foot{margin-top:18px;color:var(--mute);font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 22px}
+.foot b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+.tw{overflow-x:auto}
+th{text-align:left;color:var(--mute);font-weight:600;font-size:12.5px;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:10px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#F8FAF9}
+tbody tr[aria-current=true]{background:var(--pine-soft)}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:6px 0 4px}
+.kv div{background:#F7F9F8;border-radius:6px;padding:10px 12px}
+.kv span{display:block;color:var(--mute);font-size:12px}
+.kv strong{font-size:18px;letter-spacing:-.01em}
+.neg{color:var(--red)}
+label.in{display:flex;flex-direction:column;font-size:12px;color:var(--mute);gap:4px}
+label.in input{font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;width:110px;color:var(--ink)}
+.inputs{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.grid3{display:grid;grid-template-columns:1fr 380px;gap:16px;align-items:start}
+.spark{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.sp{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.sp div{display:flex;justify-content:space-between;font-size:13px}
+.sp svg{display:block;width:100%;height:42px;margin-top:4px}
+.alert{all:unset;box-sizing:border-box;display:block;width:100%;padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+.alert:hover{background:#F8FAF9}
+.alert[aria-current=true]{background:var(--pine-soft)}
+.alert:focus-visible{outline:2px solid var(--pine);outline-offset:-2px}
+.alert .t{display:flex;justify-content:space-between;gap:8px;font-weight:700}
+.alert small{color:var(--mute)}
+.chart svg{width:100%;height:auto;display:block}
+@media (max-width:900px){.split,.grid3{grid-template-columns:1fr}.spark{grid-template-columns:repeat(2,1fr)}.kv{grid-template-columns:repeat(2,1fr)}header{gap:12px;padding:0 14px;overflow-x:auto}main{padding:14px}nav button{padding:0 10px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <b>약국 운영 도구</b>
+  <nav role="tablist">
+    <button role="tab" aria-selected="true" aria-controls="t1" id="b1">상품 안내 검수</button>
+    <button role="tab" aria-selected="false" aria-controls="t2" id="b2">도입 검토</button>
+    <button role="tab" aria-selected="false" aria-controls="t3" id="b3">매출 병목</button>
+  </nav>
+</header>
+<main>
+  <section id="t1" role="tabpanel" aria-labelledby="b1">
+    <div class="split">
+      <div class="list" id="plist"></div>
+      <div class="card" id="pdetail"></div>
+    </div>
+    <div class="foot" id="cfoot"></div>
+  </section>
+  <section id="t2" role="tabpanel" aria-labelledby="b2" hidden>
+    <div class="grid3">
+      <div class="card tw" style="padding:6px 6px 0"><table><thead><tr><th>상품</th><th>벤더</th><th class="n">공급가</th><th class="n">최소 주문</th><th class="n">납기</th><th>반품</th><th></th></tr></thead><tbody id="otab"></tbody></table></div>
+      <div class="card" id="odetail"></div>
+    </div>
+    <div class="foot" id="ifoot"></div>
+  </section>
+  <section id="t3" role="tabpanel" aria-labelledby="b3" hidden>
+    <div class="spark" id="spark"></div>
+    <div class="grid3" style="margin-top:16px">
+      <div class="card chart" id="schart"></div>
+      <div class="list" id="alerts"></div>
+    </div>
+    <div class="foot" id="sfoot"></div>
+  </section>
+</main>
+<script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const won=n=>Math.round(n).toLocaleString('ko-KR')+'원';
+// 탭
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==b.getAttribute('aria-controls'));
+});
+
+/* 1. 상품 안내 검수 */
+const C=D.copy, P=C.products, approved=new Set();
+const LN={en:'영어',zh:'중국어',ja:'일본어'};
+function issues(p){const n=[];(p.fix_hits||[]).forEach(h=>n.push(h));(p.ko_judge||[]).forEach(h=>n.push(h));
+  Object.values(p.tr).forEach(t=>{n.push(...t.hits,...t.judge,...t.added)});return n.length}
+function status(p){return approved.has(p.id)?['승인','c-ok']:issues(p)?['수정 필요','c-bad']:['확인 대기','c-gray']}
+function mark(text,quotes,cls){let h=esc(text);quotes.forEach(q=>{const core=(q.span||q.quote).replace(/^…|…$/g,'');const e=esc(core);
+  if(e&&h.includes(e))h=h.replace(e,`<mark class="${cls||''}" title="${esc(q.label||q.why||'')}">${e}</mark>`)});return h}
+function plist(sel){$('#plist').innerHTML=P.map(p=>{const[s,c]=status(p);return`<button class="row" data-id="${p.id}" aria-current="${p.id===sel}"><span>${esc(p.name)}<small>${esc(p.category)}${p.functional.length?', 기능성 '+esc(p.functional.join(', ')):''}${p.fix_ko?', 문안 고침':''}</small></span><span class="chip ${c}">${s}</span></button>`}).join('');
+  document.querySelectorAll('#plist .row').forEach(b=>b.onclick=()=>{window._clicked=1;pshow(b.dataset.id)})}
+function pshow(id){const p=P.find(x=>x.id===id);plist(id);
+  let h=`<h2>${esc(p.name)}</h2><p class="sub">${esc(p.ingredients.join(', '))}</p>`;
+  h+=`<div class="block"><h3>들어온 문안</h3><p class="copy">${mark(p.copy_ko,p.ko_hits)}</p>`;
+  if(p.ko_hits.length)h+=`<ul class="why">${p.ko_hits.map(x=>`<li><b>별표 5 제2호 ${x.clause}목</b> ${esc(x.label)}</li>`).join('')}</ul>`;
+  h+=`</div>`;
+  if(p.fix_ko)h+=`<div class="block"><h3>고친 문안</h3><p class="copy">${esc(p.fix_ko)}</p></div>`;
+  h+=`<div class="block"><h3>번역</h3><dl class="tr">`;
+  for(const[l,t]of Object.entries(p.tr)){const q=[...t.hits,...t.judge.map(j=>({...j})),...t.added.map(a=>({quote:a.quote,label:'원문보다 강한 효능: '+a.why}))];
+    h+=`<dt>${LN[l]}</dt><dd>${mark(t.text,q,t.added.length?'up':'')}${q.length?`<ul class="why">${q.map(x=>`<li><b>${esc(x.label.split(':')[0])}</b>${x.label.includes(':')?esc(x.label.slice(x.label.indexOf(':'))):''}</li>`).join('')}</ul>`:''}</dd>`}
+  h+=`</dl></div><div class="actions"><button class="btn primary" id="ok" ${issues(p)?'disabled':''}>${approved.has(p.id)?'승인 취소':'약사 승인'}</button></div>`;
+  $('#pdetail').innerHTML=h;if(window.innerWidth<900&&window._clicked)$('#pdetail').scrollIntoView({block:'start'});window._clicked=0;
+  const ok=$('#ok'); if(ok)ok.onclick=()=>{approved.has(p.id)?approved.delete(p.id):approved.add(p.id);pshow(id)}}
+(function(){const a=C.adversarial,h=C.holdout2;
+  const ah=a.filter(x=>x.flagged===x.should_flag).length;
+  const v=h.filter(x=>x.should_flag),c=h.filter(x=>!x.should_flag);
+  $('#cfoot').innerHTML=`<span>규칙 + 검토 모델, 번역 3개 언어</span><span>규칙을 만들 때 쓴 시험 <b>${ah}/${a.length}</b></span><span>처음 보는 문안 24개: 위반 <b>${v.filter(x=>x.flagged).length}/${v.length}</b> 잡음, 정상 ${c.length}개 중 <b>${c.filter(x=>x.flagged).length}</b>개 잘못 걸림</span><span>근거: 화장품법 시행규칙 별표 5, 제2조</span>`})();
+pshow(P.find(p=>p.fix_ko)?.id||P[0].id);
+
+/* 2. 도입 검토 */
+const I=D.intake, O=I.reviews.map(o=>({...o}));
+const W=I.weeks;
+function review(o){const um=o.retail-o.cost,mr=um/o.retail,first=o.moq*o.cost,wk=o.moq/o.weekly_forecast,sold=Math.min(o.moq,o.weekly_forecast*W),left=o.moq-sold;
+  const shelf=o.shelf_life_months*52/12,loss=left*o.cost*(o.return==='불가'?1:o.return_fee),profit=sold*um-loss,target=Math.ceil(o.weekly_forecast*8);
+  const reasons=[];if(mr<o.min_margin)reasons.push(`마진율 ${(mr*100).toFixed(0)}%, 기준 ${(o.min_margin*100).toFixed(0)}%`);
+  if(wk>W)reasons.push(`최소 주문 수량 소진까지 ${wk.toFixed(1)}주`);if(wk>shelf*.5)reasons.push(`유통기한 절반 ${(shelf*.5).toFixed(0)}주 안에 소진 어려움`);
+  if(o.lead_days>21)reasons.push(`납기 ${o.lead_days}일`);
+  const verdict=(mr<o.min_margin||profit<=0)?'보류':reasons.length?'재협상':'도입';
+  const ask=[];if(wk>8)ask.push(`최소 주문 수량 ${o.moq}개 → ${target}개`);if(o.return==='불가'&&left>0)ask.push('미판매분 반품 조건');if(o.lead_days>21)ask.push(`납기 ${o.lead_days}일 → 14일`);
+  return {um,mr,first,wk,sold,left,loss,profit,verdict,reasons,ask}}
+const VC={'도입':'c-ok','재협상':'c-mid','보류':'c-bad'};
+let osel=O[1].id;
+function otab(){$('#otab').innerHTML=O.map(o=>{const r=review(o);return`<tr data-id="${o.id}" aria-current="${o.id===osel}" tabindex="0"><td>${esc(o.product)}</td><td>${esc(o.vendor)}</td><td class="n">${o.cost.toLocaleString()}</td><td class="n">${o.moq}</td><td class="n">${o.lead_days}일</td><td>${esc(o.return)}</td><td><span class="chip ${VC[r.verdict]}">${r.verdict}</span></td></tr>`}).join('');
+  document.querySelectorAll('#otab tr').forEach(t=>{t.onclick=()=>{osel=t.dataset.id;otab();oshow();if(window.innerWidth<900)$('#odetail').scrollIntoView({block:'start'})};t.onkeydown=e=>{if(e.key==='Enter')t.onclick()}})}
+function oshow(){const o=O.find(x=>x.id===osel),r=review(o);
+  $('#odetail').innerHTML=`<h2>${esc(o.product)}</h2><p class="sub">${esc(o.vendor)}, 판매가 ${won(o.retail)}, 유통기한 ${o.shelf_life_months}개월</p>
+  <div class="inputs"><label class="in">최소 주문 수량<input type="number" min="1" id="i-moq" value="${o.moq}"></label><label class="in">주간 예상 판매<input type="number" min="1" id="i-wk" value="${o.weekly_forecast}"></label><label class="in">공급가<input type="number" min="0" step="100" id="i-cost" value="${o.cost}"></label></div>
+  <div class="kv"><div><span>첫 주문 금액</span><strong>${won(r.first)}</strong></div><div><span>다 팔기까지</span><strong>${r.wk.toFixed(1)}주</strong></div><div><span>마진율</span><strong>${(r.mr*100).toFixed(0)}%</strong></div><div><span>${W}주 예상 이익</span><strong class="${r.profit<0?'neg':''}">${won(r.profit)}</strong></div></div>
+  <div class="block"><h3><span class="chip ${VC[r.verdict]}">${r.verdict}</span></h3>${r.reasons.length?`<ul class="why">${r.reasons.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+  ${r.left>0?`<p class="why" style="margin-top:6px">${W}주 뒤 남는 재고 ${r.left.toFixed(0)}개, 손실 ${won(r.loss)}</p>`:''}</div>
+  ${r.ask.length?`<div class="block"><h3>벤더에 요청</h3><ul class="why">${r.ask.map(x=>`<li><b>${esc(x)}</b></li>`).join('')}</ul></div>`:''}`;
+  [['#i-moq','moq'],['#i-wk','weekly_forecast'],['#i-cost','cost']].forEach(([s,k])=>$(s).oninput=e=>{const v=+e.target.value;if(v>0){o[k]=v;otab();oshowKeep(s)}})}
+function oshowKeep(s){const pos=$(s).selectionStart;oshow();const el=$(s);el.focus();try{el.setSelectionRange(pos,pos)}catch(e){}}
+otab();oshow();
+$('#ifoot').innerHTML=`<span>판정 기준: 마진율 35%, 검토 기간 ${W}주, 유통기한 절반 안 소진, 납기 21일</span><span>시험 <b>${I.tests.pass}/${I.tests.total}</b> 판정 일치</span><span>공급 조건과 판매 예측은 가상</span>`;
+
+/* 3. 매출 병목 */
+const S=D.sales, TYPE={'품절':'c-bad','지속 하락':'c-mid','외국인 손님 감소':'c-mid','행사 급증':'c-ok'};
+function spark(vals,hl){const w=200,h=42,mx=Math.max(...vals,1),mn=Math.min(...vals),st=w/(vals.length-1);
+  const pts=vals.map((v,i)=>`${(i*st).toFixed(1)},${(h-4-(v-mn)/(mx-mn||1)*(h-8)).toFixed(1)}`).join(' ');
+  return`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${hl?'#B83A26':'#1E4A38'}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`}
+const flagged=new Set(S.found.filter(f=>f.type!=='행사 급증').map(f=>f.ph));
+$('#spark').innerHTML=S.weeks.map(w=>{const last=w.revenue[11],prev=w.revenue.slice(7,11).sort((a,b)=>a-b),med=(prev[1]+prev[2])/2,ch=(last/med-1)*100;
+  return`<div class="sp"><div><b>약국 ${w.ph}</b><span style="color:var(--mute)">${w.kind}</span></div><div><span style="color:var(--mute)">이번 주, 직전 4주 대비</span><span class="${ch<-10?'neg':''}">${ch>=0?'+':''}${ch.toFixed(0)}%</span></div>${spark(w.revenue,flagged.has(w.ph))}</div>`}).join('');
+const ACT={'품절':'발주와 입고일 확인','지속 하락':'진열 위치와 가격 점검','외국인 손님 감소':'관광객 동선과 결제 수단 점검','행사 급증':'재고 보충'};
+const G=[];S.found.forEach(f=>{const k=f.type+f.ph+(f.cat||'');let g=G.find(x=>x.k===k);if(!g){g={...f,k,weeks:[]};G.push(g)}g.weeks.push(f.week);g.detail=f.detail;if(f.loss)g.loss=Math.max(g.loss||0,f.loss)});
+let asel=0;
+function alerts(){$('#alerts').innerHTML=G.map((f,i)=>`<button class="alert" data-i="${i}" aria-current="${i===asel}"><span class="t"><span>약국 ${f.ph}${f.cat?', '+esc(f.cat):''}</span><span class="chip ${TYPE[f.type]}">${f.type}</span></span><small>${f.weeks.length>1?f.weeks[0]+'~'+f.weeks[f.weeks.length-1]:f.weeks[0]}주, ${esc(f.detail)}${f.loss?`, 손실 약 ${won(f.loss)}`:''}</small><small style="display:block;color:var(--ink)">${ACT[f.type]}</small></button>`).join('');
+  document.querySelectorAll('.alert').forEach(b=>b.onclick=()=>{asel=+b.dataset.i;alerts();chart();if(window.innerWidth<900)$('#schart').scrollIntoView({block:'start'})})}
+function chart(){const f=G[asel];let vals,label,unit;
+  if(f.cat){vals=S.series[`${f.ph}|${f.cat}`];label=`약국 ${f.ph}, ${f.cat} 주간 판매`;unit='개'}
+  else{vals=S.weeks.find(w=>w.ph===f.ph).foreign.map(x=>Math.round(x*100));label=`약국 ${f.ph}, 외국인 결제 비중`;unit='%'}
+  const W2=640,H=220,pl=40,pb=26,mx=Math.max(...vals)*1.1||1,bw=(W2-pl-10)/vals.length;
+  const hiW=f.type==='지속 하락'?[8,9,10,11,12]:f.weeks;
+  const bars=vals.map((v,i)=>{const x=pl+i*bw+4,hh=Math.max((v/mx)*(H-pb-12),v===0?2:0),hi=hiW.includes(i+1);return`<rect x="${x.toFixed(1)}" y="${(H-pb-hh).toFixed(1)}" width="${(bw-8).toFixed(1)}" height="${hh.toFixed(1)}" rx="2" fill="${hi?'#B83A26':'#BFD0C6'}"/><text x="${(x+(bw-8)/2).toFixed(1)}" y="${H-8}" font-size="11" text-anchor="middle" fill="#66716B">${i+1}</text>${hi?`<text x="${(x+(bw-8)/2).toFixed(1)}" y="${(H-pb-hh-4).toFixed(1)}" font-size="11" text-anchor="middle" fill="#16201B">${v}</text>`:''}`}).join('');
+  $('#schart').innerHTML=`<h2 style="font-size:17px">${label}</h2><p class="sub">${esc(f.detail)}</p><svg viewBox="0 0 ${W2} ${H}" role="img" aria-label="${esc(label)}"><text x="0" y="12" font-size="11" fill="#66716B">${unit}</text>${bars}</svg>`}
+alerts();chart();
+const B=S.bench,dc=S.demo_check;
+$('#sfoot').innerHTML=`<span>협업 약국 10곳, 상품군 8개, 12주 판매 기록(가상)</span><span>사건을 심은 기록 ${B.runs}벌: <b>${B.caught}/${B.due}</b> 잡음, 잘못 잡음 <b>${B.fp}</b></span>${dc.missed.length?`<span>이 기록에서 놓친 것: 약국 ${dc.missed.map(m=>m.ph+' '+(m.cat||'')+' '+m.type).join(', ')}</span>`:''}`;
+</script>
+</body>
+</html>
