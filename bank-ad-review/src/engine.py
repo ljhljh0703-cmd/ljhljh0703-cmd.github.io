@@ -12,18 +12,23 @@ LAW_EXPLAIN = "\n\n".join((ROOT / "data/law" / f).read_text(encoding="utf-8") fo
 
 
 def call(system, user, max_tokens=2000, model=JUDGE):
-    body = json.dumps({"model": model, "max_tokens": max_tokens, "system": system, "messages": [{"role": "user", "content": user}]}).encode()
-    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
-    for i in range(3):
+    """모델이 생각하는 데 한도를 다 써서 답이 비면 한도를 늘려 다시 묻는다. 끝까지 비면 오류를 내서 「걸린 것 없음」으로 통과되지 않게 한다"""
+    for i in range(4):
+        body = json.dumps({"model": model, "max_tokens": max_tokens, "system": system, "messages": [{"role": "user", "content": user}]}).encode()
+        req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=170) as r:
                 d = json.load(r)
-            USAGE["입력"] += d["usage"]["input_tokens"]; USAGE["출력"] += d["usage"]["output_tokens"]
-            return "".join(b.get("text", "") for b in d["content"])
         except Exception:
-            if i == 2:
+            if i == 3:
                 raise
-            time.sleep(3 * (i + 1))
+            time.sleep(3 * (i + 1)); continue
+        USAGE["입력"] += d["usage"]["input_tokens"]; USAGE["출력"] += d["usage"]["output_tokens"]
+        text = "".join(b.get("text", "") for b in d["content"])
+        if text.strip() and d.get("stop_reason") != "max_tokens":
+            return text
+        max_tokens = min(max_tokens * 2, 32000)
+    raise RuntimeError("모델 답이 비었거나 잘림: 판정하지 못함")
 
 
 def jparse(s):
@@ -102,7 +107,12 @@ def review(text, p, mode="합침"):
             out.append(h)
         elif h["코드"] in ("P2", "P3", "P4") and (h["코드"], _norm(h["구절"])) not in have:
             out.append(h)
-    return out
+    seen, uniq = set(), []  # 같은 구절이 화면에 여러 번 나와도 한 번만 낸다
+    for h in out:
+        k = (h["코드"], _norm(h["구절"]))
+        if k not in seen:
+            seen.add(k); uniq.append(h)
+    return uniq
 
 
 # 쉬운 설명: 고객이 설명서를 읽기 어렵다는 문제. 사실표로 쉬운 말 설명을 쓰고, 숫자와 필수 항목과 뜻을 원문에 대조한다
@@ -127,7 +137,7 @@ def easy_write(p, feedback=None):
     user = f"상품 사실표:\n{json.dumps(p, ensure_ascii=False)}"
     if feedback:
         user += f"\n\n앞 설명에서 걸린 곳(고쳐서 다시 쓴다):\n{json.dumps(feedback, ensure_ascii=False)}"
-    out = call_json(EASY_SYS.replace("{need}", need).replace("{{", "{").replace("}}", "}"), user, 2500, WRITER)
+    out = call_json(EASY_SYS.replace("{need}", need).replace("{{", "{").replace("}}", "}"), user, 4000, WRITER)
     return [s for s in out.get("문장", []) if s.get("글")]
 
 

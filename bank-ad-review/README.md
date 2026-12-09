@@ -34,6 +34,8 @@
 | src/audit.py | 해시로 이은 감사 기록, 권한 확인 |
 | src/make_blind.py | 시험 문안 만들기(검사 규칙을 넘기지 않는 별도 호출) |
 | src/score.py, run_copies.py, run_easy.py, flow_eval.py, audit_fix.py | 채점과 재검토 |
+| src/extract_real.py | 실제 상품설명서 PDF에서 사실표 뽑기(칸마다 원문 구절, 숫자 대조) |
+| src/run_real.py | 실제 문서 시험: 쉬운 설명, 상품 안내 화면 심의 |
 | src/data/law/ | 법제처 Open API로 받은 조문 원문 |
 | src/data/products.json | 상품 사실표(예금 5, 대출 5, 투자 2) |
 
@@ -47,4 +49,4 @@ python3 run_copies.py data/blind_copies.json 합침 결과.json
 python3 flow_eval.py data/blind2_copies.json 흐름.json
 ```
 
-데이터: 금융소비자 보호에 관한 법률(2026-01-02 시행), 같은 법 시행령(2026-04-28 시행), 법제처 Open API. 상품과 광고 문안은 가상.
+데이터: 금융소비자 보호에 관한 법률(2026-01-02 시행), 같은 법 시행령(2026-04-28 시행), 법제처 Open API. 가상 시험의 상품과 광고 문안은 가상. 실제 문서 시험은 은행과 국방부가 공개한 상품설명서 16개와 하나은행 상품 안내 화면 4개(원문은 저장소에 두지 않음).
