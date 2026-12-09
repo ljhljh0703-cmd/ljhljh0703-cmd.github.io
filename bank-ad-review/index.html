@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광고 심의</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+/* 판례 대조 화면과 같은 뼈대: 왼쪽 목록, 가운데 한 건. 걸린 구절은 형광펜, 경고만 인주색 */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#15181d);--rail:light-dark(#f5f6f8,#1b1f25);--ink:light-dark(#1b1f27,#e8eaee);--mute:light-dark(#626b78,#9aa3af);
+--rule:light-dark(#e4e7ec,#2c323b);--chip:light-dark(#eef1f5,#262b33);--chip2:light-dark(#dde2ea,#333a44);
+--seal:light-dark(#b4262f,#f0757c);--mark:light-dark(#ffe58a,rgba(255,214,64,.3));--ok:light-dark(#2f6b4f,#7cc3a0);--okbg:light-dark(#eef6f1,#1c2a23)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,system-ui,sans-serif;word-break:keep-all}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+.app{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh}
+.rail{background:var(--rail);border-right:1px solid var(--rule);padding:20px 12px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh;overflow:auto}
+.brand{font-weight:700;font-size:17px;padding:4px 10px 12px}
+.tabs{display:flex;gap:4px;padding:0 4px 10px}
+.tabs button{all:unset;cursor:pointer;font-size:14px;padding:5px 12px;border-radius:999px;color:var(--mute)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.case{all:unset;cursor:pointer;display:block;padding:10px;border-radius:8px;font-size:14px;line-height:1.45}
+.case:hover{background:var(--chip)}.case[aria-current=true]{background:var(--chip2)}
+.case .s{font-size:13px;color:var(--mute);margin-top:2px}.case .s.wait{color:var(--seal)}
+main{padding:40px clamp(16px,5vw,64px) 96px}
+.col{max-width:720px;margin:0 auto}
+.badge{display:inline-block;font-size:13px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:2px 10px;margin-right:6px}
+.badge.wait{color:var(--seal)}.badge.ok{color:var(--ok)}.badge.pass{color:var(--mute)}
+.who{font-size:13px;color:var(--mute)}
+h1{font-size:23px;line-height:1.4;margin:12px 0 22px}
+h2{font-size:15px;margin:34px 0 10px;display:flex;justify-content:space-between;align-items:baseline}
+h2 small{font-weight:400;color:var(--mute);font-size:13px}
+.copy{white-space:pre-wrap;font-size:15px;line-height:1.7;border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
+.hits{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+.hits li{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px}
+.code{font-weight:700;color:var(--seal);font-variant-numeric:tabular-nums}
+.law{font-size:12.5px;color:var(--mute)}
+.line{display:block;padding-left:10px;border-left:3px solid transparent}
+.line.new{border-left-color:var(--ok);background:var(--okbg)}
+.easy{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15px}
+.chip{display:inline-block;font-size:12px;color:var(--mute);background:var(--chip);border-radius:4px;padding:0 6px;margin-left:6px;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.acts{display:flex;gap:8px;margin-top:14px}.acts input{flex:1;font:inherit;padding:6px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+.btn{border:1px solid var(--rule);background:var(--bg);border-radius:8px;padding:6px 14px;cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+details summary{cursor:pointer;font-size:14px;color:var(--mute)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
+.nums div{border:1px solid var(--rule);border-radius:10px;padding:12px 14px}.nums b{display:block;font-size:22px}.nums span{font-size:13px;color:var(--mute)}
+.bar{display:grid;grid-template-columns:200px 1fr 32px;gap:10px;align-items:center;font-size:14px;margin:4px 0}
+.bar i{display:block;height:10px;background:var(--ink);border-radius:2px}
+.bar em{font-style:normal;color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.rail{position:static;height:auto;border-right:0;border-bottom:1px solid var(--rule)}#list{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory}.case{flex:none;width:170px;scroll-snap-align:start;background:var(--bg)}.bar{grid-template-columns:120px 1fr 28px}main{padding-top:24px}}
+</style>
+</head>
+<body>
+<div class="app">
+<nav class="rail">
+  <div class="brand">광고 심의</div>
+  <div class="tabs"><button id="t1" aria-pressed="true">심의함</button><button id="t2" aria-pressed="false">운영</button></div>
+  <div id="list"></div>
+</nav>
+<main><div class="col" id="view"></div></main>
+</div>
+<script src="demo-data.js"></script>
+<script src="ops-data.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ST={'심의 대기':'wait','승인':'ok','넘김':'pass'};
+let cur=null,live=false;
+function marked(text,hits){
+  let t=esc(text);
+  for(const h of hits){if(!h.구절)continue;const q=esc(h.구절);if(t.includes(q))t=t.replace(q,`<mark>${q}</mark>`)}
+  return t;
+}
+function diffLines(orig,now){
+  const o=new Set(orig.split('\n').map(s=>s.trim()));
+  return now.split('\n').map(l=>`<span class="line${l.trim()&&!o.has(l.trim())?' new':''}">${esc(l)||'&nbsp;'}</span>`).join('');
+}
+function list(){
+  $('list').innerHTML=D.건.map(c=>`<button class="case" data-id="${c.건}" aria-current="${c.건===cur}"><div>${esc(c.상품.명칭)}</div><div class="s ${ST[c.상태]==='wait'?'wait':''}">${c.건}, ${c.상태}</div></button>`).join('');
+}
+function show(id){
+  cur=id;list();const c=D.건.find(x=>x.건===id);
+  const audit=D.감사.filter(r=>r.건===id);
+  const hits=c['처음 걸린 것'];
+  let h=`<span class="badge ${ST[c.상태]}">${c.상태}${c.심의필?' '+esc(c.심의필):''}</span><span class="who">${esc(c.작성자)} 작성</span><h1>${esc(c.상품.명칭)}</h1>`;
+  if(c.상태==='넘김'){
+    h+=`<div class="copy">${esc(c['원 문안'])}</div><p>투자성 상품이라 자본시장법 광고 규정 담당으로 넘김</p>`;
+  }else{
+    h+=`<h2>처음 문안<small>걸린 곳 ${hits.length}</small></h2><div class="copy">${marked(c['원 문안'],hits)}</div>`;
+    if(hits.length)h+=`<ul class="hits">${hits.map(x=>`<li><span class="code">${x.코드}</span><span>${esc(x.항목)}${x.이유?': '+esc(x.이유):''}<br><span class="law">${esc(x.조문)}</span></span></li>`).join('')}</ul>`;
+    if(c['고친 횟수']){
+      h+=`<h2>고친 문안<small>${c['고친 이력'].length>1?'반려 뒤 다시 고침, ':''}남은 걸린 곳 ${c['남은 걸린 것'].length}</small></h2><div class="copy">${diffLines(c['원 문안'],c['고친 문안'])}</div>`;
+    }
+    h+=`<h2>고객용 쉬운 설명<small>숫자와 빠진 항목, 유리하게 바꾼 문장 검사 ${c['쉬운 설명 문제'].length?c['쉬운 설명 문제'].length+'건 남음':'통과'}</small></h2><ol class="easy">${c['쉬운 설명'].map(s=>`<li>${esc(s.글)}${(s['근거 칸']||[]).map(k=>`<span class="chip">${esc(k)}</span>`).join('')}</li>`).join('')}</ol>`;
+    if(live&&c.상태==='심의 대기')h+=`<div class="acts"><input id="memo" placeholder="반려 사유" aria-label="반려 사유"><button class="btn" data-d="반려">반려</button><button class="btn pri" data-d="승인">승인</button></div>`;
+  }
+  h+=`<h2>심의 기록<small>${D['감사 검사'].맞음?'기록 '+D['감사 검사'].줄+'줄, 고친 흔적 없음':'기록이 바뀜'}</small></h2><table><tr><th>시각</th><th>누가</th><th>단계</th><th>내용</th></tr>${audit.map(r=>`<tr><td>${r.시각.slice(11,16)}</td><td>${esc(r.누가)}${r.역할!=='도구'?'<br><span class="law">'+esc(r.역할)+'</span>':''}</td><td>${esc(r.단계)}</td><td class="law">${esc(Object.entries(r.내용).map(([k,v])=>k+' '+(Array.isArray(v)?v.join(', ')||'없음':v===true?'예':v===false?'아니오':v)).join(', '))}</td></tr>`).join('')}</table>`;
+  $('view').innerHTML=h;
+}
+function ops(){
+  cur=null;list();
+  const max=Math.max(...O['걸린 항목'].map(x=>x.수));
+  const rows=Object.entries(O.시험).flatMap(([set,r])=>Object.entries(r).map(([k,v])=>`<tr><td>${esc(set)}</td><td>${esc(k)}</td><td class="n">${v['잡은 위반']} / ${v['전체 위반']}</td><td class="n">${v['정상 문안 잘못 건 수']} / ${v['정상 문안 수']}</td></tr>`)).join('');
+  $('view').innerHTML=`<h1>운영</h1><div class="nums"><div><b>${O.건수}건</b><span>시험 문안</span></div><div><b>${O['정상 문안 수정 없이 통과']} / ${O['정상 문안']}</b><span>정상 문안이 고침 없이 통과</span></div><div><b>${O['다른 모델 재검토에서 문제']} / ${O.건수}</b><span>고친 뒤 다른 모델이 다시 찾은 문제</span></div><div><b>${D['감사 검사'].맞음?'이상 없음':'바뀜'}</b><span>심의 기록 ${D['감사 검사'].줄}줄 해시 대조</span></div></div>
+  <h2>자주 걸린 항목<small>처음 검수 기준</small></h2>${O['걸린 항목'].map(x=>`<div class="bar"><span>${esc(x.항목)}</span><i style="width:${x.수/max*100}%"></i><em>${x.수}</em></div>`).join('')}
+  <h2>판정 방식 비교</h2><table><tr><th>시험</th><th>방식</th><th class="n">잡은 위반</th><th class="n">정상 문안 잘못 건 수</th></tr>${rows}</table>`;
+}
+$('list').onclick=e=>{const b=e.target.closest('.case');if(b){$('t1').setAttribute('aria-pressed','true');$('t2').setAttribute('aria-pressed','false');show(b.dataset.id)}};
+$('t1').onclick=()=>{$('t1').setAttribute('aria-pressed','true');$('t2').setAttribute('aria-pressed','false');show(D.건[0].건)};
+$('t2').onclick=()=>{$('t2').setAttribute('aria-pressed','true');$('t1').setAttribute('aria-pressed','false');ops()};
+$('view').onclick=async e=>{const b=e.target.closest('.acts .btn');if(!b)return;b.disabled=true;
+  const r=await (await fetch('/api/decide',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({건:cur,누가:'lee.compliance',결정:b.dataset.d,메모:($('memo')||{}).value||''})})).json();
+  Object.assign(D,r);show(cur)};
+fetch('/api/ping').then(r=>{if(r.ok){live=true;show(cur||D.건[0].건)}}).catch(()=>{});
+show(D.건[0].건);
+</script>
+</body>
+</html>
