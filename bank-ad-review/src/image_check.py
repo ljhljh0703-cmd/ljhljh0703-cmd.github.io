@@ -78,6 +78,14 @@ def measure(arr, box):
             bands.append((start, i)); start = None
     if not bands:
         return None
+    # 「없음」처럼 위아래가 떨어진 글자는 한두 줄 빈칸으로 띠가 나뉜다. 상자 높이의 10% 이하로 벌어진 띠는 한 줄로 합친다
+    gap_max = max(1, 0.1 * (box[3] - box[1])); merged = [bands[0]]
+    for b in bands[1:]:
+        if b[0] - merged[-1][1] <= gap_max:
+            merged[-1] = (merged[-1][0], b[1])
+        else:
+            merged.append(b)
+    bands = merged
     # 원래 상자(넓히기 전) 안에 든 잉크가 가장 많은 띠를 고른다. 상자가 옆줄에 걸치거나 조금 어긋나도 글자 줄 하나를 잡게 한다
     in0, in1 = pad, (y1 - y0) - pad
     def score(b):
@@ -85,9 +93,14 @@ def measure(arr, box):
         return ink[lo:hi].sum() if hi > lo else 0
     s, e = max(bands, key=score)
     band = ink[s:e]
-    strong = crop[s:e][band & (dist[s:e] >= np.percentile(dist[s:e][band], 70))]
+    # 쉼표, 물결표 꼬리처럼 잉크가 아주 적은 줄은 글자 높이에서 뺀다(실제 은행 배너 캡처에서 큰 글자가 꼬리만큼 커져 작은 글자 비율을 11% 낮게 잼)
+    # 짧은 낱말(상자 가로가 세로의 3배 미만)은 가장자리 줄이 원래 적어서 빼지 않는다
+    rc = band.sum(axis=1); long_line = (box[2] - box[0]) >= 3 * (box[3] - box[1])
+    keep = np.where(rc >= 0.1 * rc.max())[0] if long_line else np.arange(len(rc))
+    # 글자색은 잉크 픽셀 중 배경과 더 먼 절반의 평균. 진한 30%만 쓰면 실제 화면 캡처에서 회색 글의 대비를 5% 높게 잼
+    strong = crop[s:e][band & (dist[s:e] >= np.percentile(dist[s:e][band], 50))]
     fg = strong.mean(axis=0) if len(strong) else crop[s:e][band].mean(axis=0)
-    return {"높이": int(e - s), "글자색": [int(v) for v in fg], "배경색": [int(v) for v in bg], "대비": round(contrast(fg, bg), 2)}
+    return {"높이": int(keep[-1] - keep[0] + 1), "글자색": [int(v) for v in fg], "배경색": [int(v) for v in bg], "대비": round(contrast(fg, bg), 2)}
 
 
 def check_image(path):
