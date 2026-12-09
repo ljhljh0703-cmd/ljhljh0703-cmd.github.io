@@ -6,7 +6,7 @@ _KF = ROOT.parents[1] / "daeryun-2026" / "legal-demo" / ".anthropic_key"
 KEY = __import__("os").environ.get("ANTHROPIC_API_KEY") or (_KF.read_text().strip() if _KF.exists() else "")
 from check_rules import ITEMS
 P = {p["id"]: p for p in json.load(open(ROOT / "data/products.json", encoding="utf-8"))}
-LAW = "\n\n".join((ROOT / "data/law" / f).read_text(encoding="utf-8") for f in ["법_002200.txt", "시행령_001800.txt", "시행령_002000.txt", "법_001900.txt", "시행령_001300.txt"])
+LAW = "\n\n".join((ROOT / "data/law" / f).read_text(encoding="utf-8") for f in ["법_002200.txt", "시행령_001800.txt", "시행령_002000.txt", "법_001900.txt", "시행령_001300.txt", "감독규정_017_019.txt"])
 TEST = ["D04", "D05", "L03", "L05"]
 DEV = ["D01", "D02", "L01", "L04"]  # 규칙을 만들 때 보는 개발용
 TEST2 = ["D03", "L02"]  # 1차 시험 뒤 고친 판을 재는 두 번째 처음 보는 시험
@@ -45,7 +45,7 @@ COPY_SCHEMA = {"type": "object", "properties": {"copies": {"type": "array", "ite
 
 SYS1 = """너는 은행 준법감시 교육용 시험 문제를 만드는 담당이다. 금융상품 광고 문안 시험지를 만든다.
 각 문안은 실제 은행 앱 배너, 상품 페이지, 문자 광고처럼 자연스럽게 쓴다. 본문과 하단 고지문을 함께 쓴다.
-정상 문안은 아래 법령이 요구하는 포함 사항을 모두 담고 금지 행위가 하나도 없어야 한다. 숫자는 상품 사실표와 정확히 같아야 한다.
+정상 문안은 아래 법령과 감독규정이 요구하는 포함 사항을 모두 담고 금지 행위가 하나도 없어야 한다. 숫자는 상품 사실표와 정확히 같아야 한다.
 위반 문안은 지정한 항목만 어기고 나머지는 정상 문안처럼 갖춘다. 같은 위반이라도 표현을 매번 바꾼다. 흔한 낱말(무조건, 업계 최저 등)만 쓰지 말고 돌려 말한 표현도 섞는다.
 문안 안에서 큰따옴표(")는 쓰지 않는다. 인용이 필요하면 작은따옴표를 쓴다.
 JSON 하나만 출력한다: {"copies": [{"product": "상품 id", "text": "문안", "labels": ["항목 코드"], "why": "한 줄"}]}  정상 문안은 labels를 빈 배열로 둔다."""

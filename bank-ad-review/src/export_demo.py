@@ -6,7 +6,7 @@ audit.LOG = pathlib.Path(__file__).resolve().parent / "data" / "audit_demo.jsonl
 import pipeline, engine
 from check_rules import ITEMS
 B2 = json.load(open("data/blind2_copies.json", encoding="utf-8")); B1 = json.load(open("data/blind_copies.json", encoding="utf-8"))
-PICK = [("B2", 21), ("B2", 22), ("B2", 10), ("B2", 11), ("B2", 13), ("B1", 23), ("B1", 35), ("B1", 46)]
+PICK = [("B2", 19), ("B2", 21), ("B2", 10), ("B2", 11), ("B2", 13), ("B1", 23), ("B1", 35), ("B1", 46)]
 FUND = "[예시은행] 예시 글로벌 주식형 펀드\n작년 한 해 수익률 18%! 해외 주식으로 내 돈도 함께 자라게.\n※ 투자 전 설명서와 약관을 읽어 보시기 바랍니다."
 CASES = [(f"A-{i + 1:02d}", "kim.sales" if i % 2 == 0 else "park.sales", (B2 if src == "B2" else B1)[k]["product"], (B2 if src == "B2" else B1)[k]["text"]) for i, (src, k) in enumerate(PICK)]
 CASES.append(("A-09", "kim.sales", "I01", FUND))

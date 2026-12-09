@@ -1,7 +1,7 @@
 # 운영 화면 숫자: 시험 문안 72건(처음 보는 시험 두 벌)의 흐름 결과와 판정 비교를 모은다 → ui/ops-data.js
 import json, collections, subprocess
 from check_rules import ITEMS
-F = [("data/blind_copies.json", "results/blind_flow_2.json", "results/blind_flow_2_audit.json"), ("data/blind2_copies.json", "results/blind2_flow.json", "results/blind2_flow_audit.json")]
+F = [("data/blind_copies.json", "results/v2/blind_flow.json", "results/v2/blind_flow_audit.json"), ("data/blind2_copies.json", "results/v2/blind2_flow.json", "results/v2/blind2_flow_audit.json")]
 hit = collections.Counter(); fixes = collections.Counter(); n = 0; audit_bad = 0; clean_pass = 0; clean = 0
 for cf_, rf, af in F:
     C = json.load(open(cf_)); R = json.load(open(rf)); A = json.load(open(af))
@@ -24,8 +24,8 @@ def sc(copies, res):
 
 
 tests = {}
-for name, copies, runs in [("처음 보는 시험 1 (48건)", "data/blind_copies.json", {"규칙만": None, "판정 모델만": "results/blind_model_1.json", "합친 판정": "results/blind_merge_1.json"}),
-                           ("처음 보는 시험 2 (24건)", "data/blind2_copies.json", {"합친 판정": "results/blind2_merge_1.json"})]:
+for name, copies, runs in [("처음 보는 시험 1 (48건)", "data/blind_copies.json", {"규칙만": None, "판정 모델만": "results/v2/blind_model_final.json", "합친 판정": "results/v2/blind_merge_final.json"}),
+                           ("처음 보는 시험 2 (24건)", "data/blind2_copies.json", {"합친 판정": "results/v2/blind2_merge_final.json"})]:
     tests[name] = {k: sc(copies, v) for k, v in runs.items()}
 ops = {"건수": n, "걸린 항목": [{"코드": k, "항목": ITEMS[k][0], "수": v} for k, v in hit.most_common()], "고친 횟수": dict(fixes),
        "다른 모델 재검토에서 문제": audit_bad, "정상 문안": clean, "정상 문안 수정 없이 통과": clean_pass, "시험": tests}

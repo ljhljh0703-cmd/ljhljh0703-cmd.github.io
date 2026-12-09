@@ -14,6 +14,7 @@ FIX_SYS = """너는 은행 광고 문안을 금융소비자보호법에 맞게 �
 빠진 포함 사항은 상품 사실표의 내용으로 하단 고지에 더한다. 숫자는 사실표 그대로 쓴다. 근거 없는 비교, 단정, 하루 단위 이자 표시는 지운다.
 최고금리를 쓰면 기본금리와 우대 조건을 같은 곳에 함께 쓴다. 대출 금리는 범위와 산정방법(기준금리+가산금리)을 함께 쓴다.
 이자 지급 시기(예금) 또는 납부 시기(대출), 중도해지 이율이나 중도상환수수료를 하단 고지에 넣는다. 조건이 붙은 결과를 확정처럼 말하는 문장은 조건을 밝혀 고친다.
+사실표에 이자 계산 방식(단리, 복리)이 있으면 쓰고, 대출은 기준금리의 종류와 수치를 금리 옆에 쓴다. 중도상환수수료는 부과 기준(상환금액 등)과 면제 조건까지 쓴다. 예금자보호의 주체는 예금보험공사로 쓴다. 재촉하는 말과 불확실한 일을 될 것처럼 암시하는 제목은 사실만 남기고 지운다.
 자리표시(대괄호, 확인 후 기재 같은 빈칸)를 쓰지 않는다. 심의필 번호는 원래 문안에 있던 줄을 그대로 두고, 없으면 「준법감시인 심의필」 한 줄만 쓴다. 번호는 승인 때 붙는다.
 JSON 하나만 출력한다: {"문안": "고친 문안"}"""
 MAX_FIX = 2
@@ -116,7 +117,7 @@ def build(hitl=False):
         return g.compile()
     # 심의는 며칠 뒤에 할 수도 있으니 멈춘 상태를 파일에 둔다(서버를 다시 켜도 이어짐)
     import os
-    db = sqlite3.connect(os.environ.get("CKPT", str(engine.ROOT / "data" / "checkpoints.sqlite")), check_same_thread=False)
+    db = sqlite3.connect(os.environ.get("CKPT", str(engine.ROOT / "data" / "checkpoints.sqlite")), check_same_thread=False, timeout=60)
     return g.compile(checkpointer=SqliteSaver(db))
 
 

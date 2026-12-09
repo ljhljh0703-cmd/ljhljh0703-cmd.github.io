@@ -4,7 +4,7 @@ import engine
 from check_rules import check, ITEMS
 P = {p["id"]: p for p in json.load(open("data/products.json", encoding="utf-8"))}
 C = json.load(open(sys.argv[1], encoding="utf-8")); R = json.load(open(sys.argv[2], encoding="utf-8"))
-SYS = """은행 광고 심의 담당자로서 아래 광고가 금융소비자보호법 제22조와 시행령 제18조, 제20조를 지키는지 처음부터 다시 본다.
+SYS = """은행 광고 심의 담당자로서 아래 광고가 금융소비자보호법 제22조, 시행령 제18조와 제20조, 감독규정 제17조~제19조를 지키는지 처음부터 다시 본다.
 빠진 필수 포함 사항, 금지 행위, 상품 사실표와 다른 내용을 모두 찾는다. 문제가 없으면 빈 배열을 낸다.
 JSON 하나만: {"문제": [{"항목": "짧게", "구절": "광고 구절 그대로 또는 빈 문자열", "이유": "한 줄"}]}"""
 

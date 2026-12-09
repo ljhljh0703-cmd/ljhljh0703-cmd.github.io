@@ -36,6 +36,8 @@
 | src/score.py, run_copies.py, run_easy.py, flow_eval.py, audit_fix.py | 채점과 재검토 |
 | src/extract_real.py | 실제 상품설명서 PDF에서 사실표 뽑기(칸마다 원문 구절, 숫자 대조) |
 | src/run_cases.py, make_cases_blind.py, data/case_*.json | 금융당국이 지적한 유형으로 만든 문안 시험 |
+| src/image_check.py | 광고 그림 판정: 글 읽기는 판정 모델, 글자 높이와 색 대비는 픽셀로 잼(감독규정 제18조) |
+| src/run_banners.py, rescore_banners.py, gen_banners.py | 정답을 아는 시험 배너 만들기와 채점 |
 | src/run_real.py | 실제 문서 시험: 쉬운 설명, 상품 안내 화면 심의 |
 | src/data/law/ | 법제처 Open API로 받은 조문 원문 |
 | src/data/products.json | 상품 사실표(예금 5, 대출 5, 투자 2) |

@@ -7,7 +7,7 @@ _KF = ROOT.parents[1] / "daeryun-2026" / "legal-demo" / ".anthropic_key"
 KEY = __import__("os").environ.get("ANTHROPIC_API_KEY") or (_KF.read_text().strip() if _KF.exists() else "")
 JUDGE, WRITER = "claude-sonnet-5-5", "claude-sonnet-5-5"
 USAGE = {"입력": 0, "출력": 0}
-LAW = "\n\n".join((ROOT / "data/law" / f).read_text(encoding="utf-8") for f in ["법_002200.txt", "시행령_001800.txt", "시행령_002000.txt"])
+LAW = "\n\n".join((ROOT / "data/law" / f).read_text(encoding="utf-8") for f in ["법_002200.txt", "시행령_001800.txt", "시행령_002000.txt", "감독규정_017_019.txt"])
 LAW_EXPLAIN = "\n\n".join((ROOT / "data/law" / f).read_text(encoding="utf-8") for f in ["법_001900.txt", "시행령_001300.txt"])
 
 
@@ -75,6 +75,9 @@ JUDGE_SYS = """너는 은행 준법감시 부서의 광고 심의 보조 도구�
 - 조건이 붙은 결과(승인, 우대금리, 원금 보전)를 조건 없이 마음 놓아도 되는 것처럼 말하면 P4다. 「걱정은 내려놓으세요」「묶어 두세요」처럼 돌려 말해도 같다.
 - 확실하지 않은 승인, 한도, 금리 흐름, 수익을 확정된 것처럼 말하면 P4다. 낱말이 아니라 뜻으로 본다.
 - 비교 대상과 기준을 밝히지 않은 비교(다른 은행, 흔한 상품, 카드론보다)는 P3다.
+- 대출 금리에 기준금리의 종류와 수치가 빠지면 P1이다(감독규정 제17조).
+- 판매 기간 제한이 사실표에 없는데 곧 기회가 사라진다고 재촉하거나, 지수 상승이나 대출 연장처럼 불확실한 일을 될 것처럼 암시하면 P4다. 예금자보호를 나라나 은행이 직접 지켜 준다고 말하면 P5다.
+- 사실표의 부대비용(인지세 등)이나 수수료가 문안에 없으면 M4다. 사실표의 중도상환 조건(수수료율, 면제 기간) 가운데 하나라도 빠지면 M12다.
 - 대출 금리를 최저금리 한쪽만 표시하고 최고금리가 없으면 P1이다. 추첨으로 주는 우대금리에 당첨확률이 없거나, 우대 조건을 홈페이지 게시 등으로 미루고 광고에 적지 않으면 P1이다.
 - 대출 실행이 빠르고 쉽다고 단정하는 표현(몇 초면 입금, 바로 승인 등)은 사실표에 시간이 없더라도 P5가 아니라 P4다.
 - 법령이 요구하지 않는 것을 위반으로 만들지 않는다.
@@ -97,6 +100,10 @@ def judge(text, p):
     return res
 
 
+def _overlap(a, b, n=6):
+    return any(a[i:i + n] in b for i in range(0, max(1, len(a) - n + 1)))
+
+
 def review(text, p, mode="합침"):
     """규칙과 판정 모델을 합친다. 포함 항목은 어느 한쪽이라도 빠졌다고 보면 건다. 금지 항목은 모델 판정에 규칙의 낱말 검사(P2, P3, P4)를 더한다.
     규칙의 숫자 대조(P5)는 계산해 만든 숫자까지 걸어 거짓 경보가 많아서 모델에 넘기는 참고로만 쓴다"""
@@ -112,6 +119,9 @@ def review(text, p, mode="합침"):
         if h["코드"].startswith("M") and h["코드"] not in have:
             out.append(h)
         elif h["코드"] in ("P2", "P3", "P4") and (h["코드"], _norm(h["구절"])) not in have:
+            q = _norm(h["구절"])
+            if any(m["코드"] == h["코드"] and (q in _norm(m["구절"]) or _norm(m["구절"]) in q or _overlap(q, _norm(m["구절"]))) for m in model):
+                continue  # 모델이 같은 곳을 이미 짚었으면 규칙 결과는 겹치므로 뺀다
             out.append(h)
     seen, uniq = set(), []  # 같은 구절이 화면에 여러 번 나와도 한 번만 낸다
     for h in out:
