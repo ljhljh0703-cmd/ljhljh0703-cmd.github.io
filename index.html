@@ -149,6 +149,10 @@
   footer a { position: relative; z-index: 3; display: inline-flex; align-items: center; min-height: 44px; padding: var(--s3) var(--s4); color: var(--ink); font-weight: 800; line-height: 1.2; text-decoration: none;
     background: url(assets/collage/paper-kraft.jpg) center/120px; transform: rotate(-2deg); }
 
+  footer p.edu { position: relative; z-index: 3; display: table; margin: 0 0 var(--s3); padding: var(--s1) var(--s2); background: var(--night); color: var(--cream); line-height: 1.6; }
+  footer p.edu strong { margin-right: var(--s2); }
+  footer p.edu a { display: inline; min-height: 0; padding: 0; background: none; transform: none; color: var(--neon); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
   @media (max-width: 600px) { .arrow { display: none; } header { padding-top: var(--s6); } .scraps { opacity: .4; } .dots button { width: 36px; } }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -283,7 +287,11 @@
   </div>
 </section>
 
-<footer><a href="https://github.com/ljhljh0703-cmd">GitHub</a></footer>
+<footer>
+  <p class="edu"><strong>교육 이력</strong> <a href="https://www.coursera.org/account/accomplishments/verify/W2CAEFWYOKWX">Google 사이버보안 과정 8개 강좌 수료</a>, Google via Coursera, <time datetime="2026-12">2026.12</time></p>
+  <p class="edu"><a href="https://credentials.databricks.com/profile/380473/wallet">Databricks Academy Accreditation 4종</a>, <time datetime="2026-11">2026.11</time></p>
+  <a href="https://github.com/ljhljh0703-cmd">GitHub</a>
+</footer>
 
 <script src="works.js"></script>
 <script src="portfolio-return.js"></script>
