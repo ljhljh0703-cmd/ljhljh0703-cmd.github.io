@@ -6,7 +6,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from graph import DB, season_months, ly, season_label
 from score import OTHER
 
-KEY = __import__("os").environ.get("ANTHROPIC_API_KEY") or (pathlib.Path.home() / ".anthropic_key").read_text().strip()  # 키는 환경 변수나 홈 폴더 파일에서만
+KEY = __import__("os").environ.get("ANTHROPIC_API_KEY") or ((pathlib.Path.home() / ".anthropic_key").read_text().strip() if (pathlib.Path.home() / ".anthropic_key").exists() else "")  # 키는 환경 변수나 홈 폴더 파일에서만
 
 
 def known(sid, upto):

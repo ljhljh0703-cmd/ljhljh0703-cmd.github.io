@@ -1,0 +1,402 @@
+[
+ {
+  "id": "inc01",
+  "file": "src/graph.py",
+  "func": "season_of",
+  "kind": "상수",
+  "line": 25,
+  "old": "100",
+  "new": "101",
+  "commit_msg": "달 계산 단순화"
+ },
+ {
+  "id": "inc02",
+  "file": "src/verify.py",
+  "func": "verify",
+  "kind": "산술 연산자",
+  "line": 99,
+  "old": " - ",
+  "new": " + ",
+  "commit_msg": "근거 대조 규칙 다듬기"
+ },
+ {
+  "id": "inc03",
+  "file": "src/graph.py",
+  "func": "prev_season",
+  "kind": "상수",
+  "line": 46,
+  "old": "2",
+  "new": "3",
+  "commit_msg": "시즌 계산 정리"
+ },
+ {
+  "id": "inc04",
+  "file": "src/graph.py",
+  "func": "ly",
+  "kind": "상수",
+  "line": 52,
+  "old": "1",
+  "new": "2",
+  "commit_msg": "달 계산 단순화"
+ },
+ {
+  "id": "inc05",
+  "file": "src/verify.py",
+  "func": "says_matches",
+  "kind": "논리 연산자",
+  "line": 56,
+  "old": " and ",
+  "new": " or ",
+  "commit_msg": "근거 번호 처리 정리"
+ },
+ {
+  "id": "inc06",
+  "file": "src/graph.py",
+  "func": "season_months",
+  "kind": "상수",
+  "line": 35,
+  "old": "3",
+  "new": "4",
+  "commit_msg": "달 계산 단순화"
+ },
+ {
+  "id": "inc07",
+  "file": "src/loop.py",
+  "func": "review",
+  "kind": "비교 연산자",
+  "line": 96,
+  "old": " >= ",
+  "new": " > ",
+  "commit_msg": "교훈 효과 판정 정리"
+ },
+ {
+  "id": "inc08",
+  "file": "src/score.py",
+  "func": "_months_before",
+  "kind": "상수",
+  "line": 37,
+  "old": "1",
+  "new": "2",
+  "commit_msg": "비중 오차 계산 다듬기"
+ },
+ {
+  "id": "inc09",
+  "file": "src/verify.py",
+  "func": "same",
+  "kind": "비교 연산자",
+  "line": 40,
+  "old": " == ",
+  "new": " != ",
+  "commit_msg": "대조기 허용 오차 조정"
+ },
+ {
+  "id": "inc10",
+  "file": "src/verify.py",
+  "func": "row_mentions",
+  "kind": "비교 연산자",
+  "line": 64,
+  "old": " == ",
+  "new": " != ",
+  "commit_msg": "근거 번호 처리 정리"
+ },
+ {
+  "id": "inc11",
+  "file": "src/graph.py",
+  "func": "season_label",
+  "kind": "비교 연산자",
+  "line": 41,
+  "old": " == ",
+  "new": " != ",
+  "commit_msg": "시즌 계산 정리"
+ },
+ {
+  "id": "inc12",
+  "file": "src/score.py",
+  "func": "mix_error",
+  "kind": "산술 연산자",
+  "line": 74,
+  "old": " - ",
+  "new": " + ",
+  "commit_msg": "비중 오차 계산 다듬기"
+ },
+ {
+  "id": "inc13",
+  "file": "src/loop.py",
+  "func": "apply_replaces",
+  "kind": "비교 연산자",
+  "line": 108,
+  "old": " == ",
+  "new": " != ",
+  "commit_msg": "교훈 효과 판정 정리"
+ },
+ {
+  "id": "inc14",
+  "file": "src/verify.py",
+  "func": "lookup",
+  "kind": "상수",
+  "line": 23,
+  "old": "0",
+  "new": "1",
+  "commit_msg": "근거 대조 규칙 다듬기"
+ },
+ {
+  "id": "inc15",
+  "file": "src/verify.py",
+  "func": "to_scorable",
+  "kind": "논리 연산자",
+  "line": 139,
+  "old": " or ",
+  "new": " and ",
+  "commit_msg": "근거 대조 규칙 다듬기"
+ },
+ {
+  "id": "inc16",
+  "file": "src/graph.py",
+  "func": "season_of",
+  "kind": "상수",
+  "line": 24,
+  "old": "12",
+  "new": "13",
+  "commit_msg": "시즌 계산 정리"
+ },
+ {
+  "id": "inc17",
+  "file": "src/verify.py",
+  "func": "verify",
+  "kind": "상수",
+  "line": 114,
+  "old": "1",
+  "new": "2",
+  "commit_msg": "근거 번호 처리 정리"
+ },
+ {
+  "id": "inc18",
+  "file": "src/graph.py",
+  "func": "prev_season",
+  "kind": "상수",
+  "line": 48,
+  "old": "0",
+  "new": "1",
+  "commit_msg": "시즌 이름 표기 다듬기"
+ },
+ {
+  "id": "inc19",
+  "file": "src/graph.py",
+  "func": "ly",
+  "kind": "자르기 범위",
+  "line": 52,
+  "old": "2",
+  "new": "3",
+  "commit_msg": "시즌 계산 정리"
+ },
+ {
+  "id": "inc20",
+  "file": "src/verify.py",
+  "func": "says_matches",
+  "kind": "산술 연산자",
+  "line": 60,
+  "old": " - ",
+  "new": " + ",
+  "commit_msg": "근거 번호 처리 정리"
+ },
+ {
+  "id": "inc21",
+  "file": "src/graph.py",
+  "func": "season_months",
+  "kind": "상수",
+  "line": 32,
+  "old": "2000",
+  "new": "2001",
+  "commit_msg": "달 계산 단순화"
+ },
+ {
+  "id": "inc22",
+  "file": "src/loop.py",
+  "func": "review",
+  "kind": "상수",
+  "line": 99,
+  "old": "0",
+  "new": "1",
+  "commit_msg": "교훈 대체 처리 다듬기"
+ },
+ {
+  "id": "inc23",
+  "file": "src/score.py",
+  "func": "_months_before",
+  "kind": "상수",
+  "line": 35,
+  "old": "1",
+  "new": "2",
+  "commit_msg": "비중 오차 계산 다듬기"
+ },
+ {
+  "id": "inc24",
+  "file": "src/verify.py",
+  "func": "same",
+  "kind": "산술 연산자",
+  "line": 39,
+  "old": " * ",
+  "new": " / ",
+  "commit_msg": "대조기 허용 오차 조정"
+ },
+ {
+  "id": "inc25",
+  "file": "src/verify.py",
+  "func": "row_mentions",
+  "kind": "논리 연산자",
+  "line": 64,
+  "old": " and ",
+  "new": " or ",
+  "commit_msg": "근거 번호 처리 정리"
+ },
+ {
+  "id": "inc26",
+  "file": "src/graph.py",
+  "func": "season_label",
+  "kind": "산술 연산자",
+  "line": 41,
+  "old": " - ",
+  "new": " + ",
+  "commit_msg": "시즌 이름 표기 다듬기"
+ },
+ {
+  "id": "inc27",
+  "file": "src/score.py",
+  "func": "mix_error",
+  "kind": "산술 연산자",
+  "line": 74,
+  "old": " * ",
+  "new": " / ",
+  "commit_msg": "비중 오차 계산 다듬기"
+ },
+ {
+  "id": "inc28",
+  "file": "src/loop.py",
+  "func": "apply_replaces",
+  "kind": "논리 연산자",
+  "line": 108,
+  "old": " and ",
+  "new": " or ",
+  "commit_msg": "교훈 효과 판정 정리"
+ },
+ {
+  "id": "inc29",
+  "file": "src/graph.py",
+  "func": "season_of",
+  "kind": "상수",
+  "line": 28,
+  "old": "7",
+  "new": "8",
+  "commit_msg": "달 계산 단순화"
+ },
+ {
+  "id": "inc30",
+  "file": "src/verify.py",
+  "func": "verify",
+  "kind": "논리 연산자",
+  "line": 90,
+  "old": " or ",
+  "new": " and ",
+  "commit_msg": "근거 대조 규칙 다듬기"
+ },
+ {
+  "id": "inc31",
+  "file": "src/graph.py",
+  "func": "prev_season",
+  "kind": "산술 연산자",
+  "line": 48,
+  "old": " - ",
+  "new": " + ",
+  "commit_msg": "시즌 계산 정리"
+ },
+ {
+  "id": "inc32",
+  "file": "src/graph.py",
+  "func": "ly",
+  "kind": "상수",
+  "line": 52,
+  "old": "2",
+  "new": "3",
+  "commit_msg": "시즌 계산 정리"
+ },
+ {
+  "id": "inc33",
+  "file": "src/verify.py",
+  "func": "says_matches",
+  "kind": "산술 연산자",
+  "line": 60,
+  "old": " * ",
+  "new": " / ",
+  "commit_msg": "대조기 허용 오차 조정"
+ },
+ {
+  "id": "inc34",
+  "file": "src/graph.py",
+  "func": "season_months",
+  "kind": "상수",
+  "line": 35,
+  "old": "6",
+  "new": "7",
+  "commit_msg": "달 계산 단순화"
+ },
+ {
+  "id": "inc35",
+  "file": "src/loop.py",
+  "func": "review",
+  "kind": "비교 연산자",
+  "line": 87,
+  "old": " != ",
+  "new": " == ",
+  "commit_msg": "교훈 효과 판정 정리"
+ },
+ {
+  "id": "inc36",
+  "file": "src/score.py",
+  "func": "_months_before",
+  "kind": "상수",
+  "line": 37,
+  "old": "12",
+  "new": "13",
+  "commit_msg": "비중 오차 계산 다듬기"
+ },
+ {
+  "id": "inc37",
+  "file": "src/verify.py",
+  "func": "same",
+  "kind": "상수",
+  "line": 39,
+  "old": "0.005",
+  "new": "0.05",
+  "commit_msg": "근거 대조 규칙 다듬기"
+ },
+ {
+  "id": "inc38",
+  "file": "src/graph.py",
+  "func": "season_label",
+  "kind": "상수",
+  "line": 40,
+  "old": "2000",
+  "new": "2001",
+  "commit_msg": "시즌 계산 정리"
+ },
+ {
+  "id": "inc39",
+  "file": "src/score.py",
+  "func": "mix_error",
+  "kind": "비교 연산자",
+  "line": 66,
+  "old": " != ",
+  "new": " == ",
+  "commit_msg": "채점 함수 정리"
+ },
+ {
+  "id": "inc40",
+  "file": "src/loop.py",
+  "func": "apply_replaces",
+  "kind": "논리 연산자",
+  "line": 107,
+  "old": " or ",
+  "new": " and ",
+  "commit_msg": "교훈 효과 판정 정리"
+ }
+]

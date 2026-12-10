@@ -1,0 +1,25 @@
+# GitHub Actions: 시험이 실패하면 시험 출력을 장애 대응 서버로 보낸다(대상 저장소의 .github/workflows/에 둔다)
+name: test
+on: [push, pull_request]
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt pytest
+      - name: 시험
+        id: t
+        run: python -m pytest -q --tb=short -x | tee pytest.log; exit ${PIPESTATUS[0]}
+      - name: 실패하면 장애 대응 서버로
+        if: failure()
+        env:
+          MEDIC_URL: ${{ secrets.MEDIC_URL }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          body = json.dumps({"repo": "fashion-md", "ci_log": open("pytest.log").read()[-6000:]}).encode()
+          req = urllib.request.Request(os.environ["MEDIC_URL"] + "/incidents", data=body, headers={"content-type": "application/json"})
+          print(urllib.request.urlopen(req, timeout=30).read().decode())
+          PY

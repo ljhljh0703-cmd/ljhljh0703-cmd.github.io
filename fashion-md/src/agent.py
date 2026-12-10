@@ -8,7 +8,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from graph import season_label, season_months
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-KEY = __import__("os").environ.get("ANTHROPIC_API_KEY") or (pathlib.Path.home() / ".anthropic_key").read_text().strip()  # 키는 환경 변수나 홈 폴더 파일에서만
+KEY = __import__("os").environ.get("ANTHROPIC_API_KEY") or ((pathlib.Path.home() / ".anthropic_key").read_text().strip() if (pathlib.Path.home() / ".anthropic_key").exists() else "")  # 키는 환경 변수나 홈 폴더 파일에서만
 PRICE = {"claude-sonnet-5-5": (2, 10), "claude-haiku-5-5": (0.10, 0.50), "claude-opus-5-5": (4, 20)}
 
 PLAN_FORMAT = """기획안 JSON 형식(submit_plan에 문자열로 넣는다):

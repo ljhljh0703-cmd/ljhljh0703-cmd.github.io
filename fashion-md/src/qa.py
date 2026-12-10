@@ -9,7 +9,7 @@ from graph import DB, FAMILY, season_months
 from verify import lookup, parse_ref
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-KEY = __import__("os").environ.get("ANTHROPIC_API_KEY") or (pathlib.Path.home() / ".anthropic_key").read_text().strip()  # 키는 환경 변수나 홈 폴더 파일에서만
+KEY = __import__("os").environ.get("ANTHROPIC_API_KEY") or ((pathlib.Path.home() / ".anthropic_key").read_text().strip() if (pathlib.Path.home() / ".anthropic_key").exists() else "")  # 키는 환경 변수나 홈 폴더 파일에서만
 FAM = {m: f for f, ms in FAMILY.items() for m in ms}
 C = duckdb.connect(str(DB), read_only=True)
 

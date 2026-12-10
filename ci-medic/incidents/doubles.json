@@ -1,0 +1,362 @@
+[
+ {
+  "id": "dbl01",
+  "parts": [
+   {
+    "id": "inc22",
+    "file": "src/loop.py",
+    "func": "review"
+   },
+   {
+    "id": "inc39",
+    "file": "src/score.py",
+    "func": "mix_error"
+   }
+  ],
+  "file": "src/loop.py",
+  "func": "review",
+  "commit_msg": "코드 정리"
+ },
+ {
+  "id": "dbl02",
+  "parts": [
+   {
+    "id": "inc32",
+    "file": "src/graph.py",
+    "func": "ly"
+   },
+   {
+    "id": "inc10",
+    "file": "src/verify.py",
+    "func": "row_mentions"
+   }
+  ],
+  "file": "src/graph.py",
+  "func": "ly",
+  "commit_msg": "코드 정리"
+ },
+ {
+  "id": "dbl03",
+  "parts": [
+   {
+    "id": "inc03",
+    "file": "src/graph.py",
+    "func": "prev_season"
+   },
+   {
+    "id": "inc23",
+    "file": "src/score.py",
+    "func": "_months_before"
+   }
+  ],
+  "file": "src/graph.py",
+  "func": "prev_season",
+  "commit_msg": "리팩터링 1차"
+ },
+ {
+  "id": "dbl04",
+  "parts": [
+   {
+    "id": "inc24",
+    "file": "src/verify.py",
+    "func": "same"
+   },
+   {
+    "id": "inc08",
+    "file": "src/score.py",
+    "func": "_months_before"
+   }
+  ],
+  "file": "src/verify.py",
+  "func": "same",
+  "commit_msg": "코드 정리"
+ },
+ {
+  "id": "dbl05",
+  "parts": [
+   {
+    "id": "inc33",
+    "file": "src/verify.py",
+    "func": "says_matches"
+   },
+   {
+    "id": "inc06",
+    "file": "src/graph.py",
+    "func": "season_months"
+   }
+  ],
+  "file": "src/verify.py",
+  "func": "says_matches",
+  "commit_msg": "리팩터링 1차"
+ },
+ {
+  "id": "dbl06",
+  "parts": [
+   {
+    "id": "inc28",
+    "file": "src/loop.py",
+    "func": "apply_replaces"
+   },
+   {
+    "id": "inc04",
+    "file": "src/graph.py",
+    "func": "ly"
+   }
+  ],
+  "file": "src/loop.py",
+  "func": "apply_replaces",
+  "commit_msg": "여러 모듈 정리"
+ },
+ {
+  "id": "dbl07",
+  "parts": [
+   {
+    "id": "inc25",
+    "file": "src/verify.py",
+    "func": "row_mentions"
+   },
+   {
+    "id": "inc28",
+    "file": "src/loop.py",
+    "func": "apply_replaces"
+   }
+  ],
+  "file": "src/verify.py",
+  "func": "row_mentions",
+  "commit_msg": "여러 모듈 정리"
+ },
+ {
+  "id": "dbl08",
+  "parts": [
+   {
+    "id": "inc02",
+    "file": "src/verify.py",
+    "func": "verify"
+   },
+   {
+    "id": "inc06",
+    "file": "src/graph.py",
+    "func": "season_months"
+   }
+  ],
+  "file": "src/verify.py",
+  "func": "verify",
+  "commit_msg": "여러 모듈 정리"
+ },
+ {
+  "id": "dbl09",
+  "parts": [
+   {
+    "id": "inc14",
+    "file": "src/verify.py",
+    "func": "lookup"
+   },
+   {
+    "id": "inc16",
+    "file": "src/graph.py",
+    "func": "season_of"
+   }
+  ],
+  "file": "src/verify.py",
+  "func": "lookup",
+  "commit_msg": "여러 모듈 정리"
+ },
+ {
+  "id": "dbl10",
+  "parts": [
+   {
+    "id": "inc08",
+    "file": "src/score.py",
+    "func": "_months_before"
+   },
+   {
+    "id": "inc15",
+    "file": "src/verify.py",
+    "func": "to_scorable"
+   }
+  ],
+  "file": "src/score.py",
+  "func": "_months_before",
+  "commit_msg": "리팩터링 1차"
+ },
+ {
+  "id": "dbl11",
+  "parts": [
+   {
+    "id": "inc14",
+    "file": "src/verify.py",
+    "func": "lookup"
+   },
+   {
+    "id": "inc03",
+    "file": "src/graph.py",
+    "func": "prev_season"
+   }
+  ],
+  "file": "src/verify.py",
+  "func": "lookup",
+  "commit_msg": "리팩터링 1차"
+ },
+ {
+  "id": "dbl12",
+  "parts": [
+   {
+    "id": "inc35",
+    "file": "src/loop.py",
+    "func": "review"
+   },
+   {
+    "id": "inc08",
+    "file": "src/score.py",
+    "func": "_months_before"
+   }
+  ],
+  "file": "src/loop.py",
+  "func": "review",
+  "commit_msg": "코드 정리"
+ },
+ {
+  "id": "dbl13",
+  "parts": [
+   {
+    "id": "inc22",
+    "file": "src/loop.py",
+    "func": "review"
+   },
+   {
+    "id": "inc16",
+    "file": "src/graph.py",
+    "func": "season_of"
+   }
+  ],
+  "file": "src/loop.py",
+  "func": "review",
+  "commit_msg": "리팩터링 1차"
+ },
+ {
+  "id": "dbl14",
+  "parts": [
+   {
+    "id": "inc23",
+    "file": "src/score.py",
+    "func": "_months_before"
+   },
+   {
+    "id": "inc13",
+    "file": "src/loop.py",
+    "func": "apply_replaces"
+   }
+  ],
+  "file": "src/score.py",
+  "func": "_months_before",
+  "commit_msg": "리팩터링 1차"
+ },
+ {
+  "id": "dbl15",
+  "parts": [
+   {
+    "id": "inc12",
+    "file": "src/score.py",
+    "func": "mix_error"
+   },
+   {
+    "id": "inc07",
+    "file": "src/loop.py",
+    "func": "review"
+   }
+  ],
+  "file": "src/score.py",
+  "func": "mix_error",
+  "commit_msg": "리팩터링 1차"
+ },
+ {
+  "id": "dbl16",
+  "parts": [
+   {
+    "id": "inc16",
+    "file": "src/graph.py",
+    "func": "season_of"
+   },
+   {
+    "id": "inc28",
+    "file": "src/loop.py",
+    "func": "apply_replaces"
+   }
+  ],
+  "file": "src/graph.py",
+  "func": "season_of",
+  "commit_msg": "여러 모듈 정리"
+ },
+ {
+  "id": "dbl17",
+  "parts": [
+   {
+    "id": "inc27",
+    "file": "src/score.py",
+    "func": "mix_error"
+   },
+   {
+    "id": "inc25",
+    "file": "src/verify.py",
+    "func": "row_mentions"
+   }
+  ],
+  "file": "src/score.py",
+  "func": "mix_error",
+  "commit_msg": "여러 모듈 정리"
+ },
+ {
+  "id": "dbl18",
+  "parts": [
+   {
+    "id": "inc39",
+    "file": "src/score.py",
+    "func": "mix_error"
+   },
+   {
+    "id": "inc04",
+    "file": "src/graph.py",
+    "func": "ly"
+   }
+  ],
+  "file": "src/score.py",
+  "func": "mix_error",
+  "commit_msg": "코드 정리"
+ },
+ {
+  "id": "dbl19",
+  "parts": [
+   {
+    "id": "inc37",
+    "file": "src/verify.py",
+    "func": "same"
+   },
+   {
+    "id": "inc06",
+    "file": "src/graph.py",
+    "func": "season_months"
+   }
+  ],
+  "file": "src/verify.py",
+  "func": "same",
+  "commit_msg": "리팩터링 1차"
+ },
+ {
+  "id": "dbl20",
+  "parts": [
+   {
+    "id": "inc22",
+    "file": "src/loop.py",
+    "func": "review"
+   },
+   {
+    "id": "inc36",
+    "file": "src/score.py",
+    "func": "_months_before"
+   }
+  ],
+  "file": "src/loop.py",
+  "func": "review",
+  "commit_msg": "리팩터링 1차"
+ }
+]
