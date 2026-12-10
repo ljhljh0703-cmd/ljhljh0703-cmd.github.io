@@ -369,6 +369,22 @@
   "all": [
     {
       "when": "2026.12",
+      "name": "화장품 광고 문구 검사",
+      "kind": "AI 답 검증",
+      "role": "개인",
+      "stage": "시연 화면 공개",
+      "url": "beauty-ad-review/"
+    },
+    {
+      "when": "2026.12",
+      "name": "은행 광고 심의 도구",
+      "kind": "AI 에이전트",
+      "role": "개인",
+      "stage": "시연 화면 공개",
+      "url": "bank-ad-review/"
+    },
+    {
+      "when": "2026.12",
       "name": "판례 검토 도구",
       "kind": "AI 에이전트",
       "role": "개인",
