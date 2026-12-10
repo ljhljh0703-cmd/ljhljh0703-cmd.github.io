@@ -1,0 +1,267 @@
+[
+ {
+  "id": "bur01",
+  "kind": "묻힌 버그",
+  "base": "inc01",
+  "file": "src/graph.py",
+  "func": "season_of"
+ },
+ {
+  "id": "bur02",
+  "kind": "묻힌 버그",
+  "base": "inc03",
+  "file": "src/graph.py",
+  "func": "prev_season"
+ },
+ {
+  "id": "bur03",
+  "kind": "묻힌 버그",
+  "base": "inc05",
+  "file": "src/verify.py",
+  "func": "says_matches"
+ },
+ {
+  "id": "bur04",
+  "kind": "묻힌 버그",
+  "base": "inc07",
+  "file": "src/loop.py",
+  "func": "review"
+ },
+ {
+  "id": "bur05",
+  "kind": "묻힌 버그",
+  "base": "inc09",
+  "file": "src/verify.py",
+  "func": "same"
+ },
+ {
+  "id": "bur06",
+  "kind": "묻힌 버그",
+  "base": "inc11",
+  "file": "src/graph.py",
+  "func": "season_label"
+ },
+ {
+  "id": "bur07",
+  "kind": "묻힌 버그",
+  "base": "inc13",
+  "file": "src/loop.py",
+  "func": "apply_replaces"
+ },
+ {
+  "id": "bur08",
+  "kind": "묻힌 버그",
+  "base": "inc15",
+  "file": "src/verify.py",
+  "func": "to_scorable"
+ },
+ {
+  "id": "bur09",
+  "kind": "묻힌 버그",
+  "base": "inc17",
+  "file": "src/verify.py",
+  "func": "verify"
+ },
+ {
+  "id": "bur10",
+  "kind": "묻힌 버그",
+  "base": "inc19",
+  "file": "src/graph.py",
+  "func": "ly"
+ },
+ {
+  "id": "bur11",
+  "kind": "묻힌 버그",
+  "base": "inc21",
+  "file": "src/graph.py",
+  "func": "season_months"
+ },
+ {
+  "id": "bur12",
+  "kind": "묻힌 버그",
+  "base": "inc23",
+  "file": "src/score.py",
+  "func": "_months_before"
+ },
+ {
+  "id": "bur13",
+  "kind": "묻힌 버그",
+  "base": "inc25",
+  "file": "src/verify.py",
+  "func": "row_mentions"
+ },
+ {
+  "id": "bur14",
+  "kind": "묻힌 버그",
+  "base": "inc27",
+  "file": "src/score.py",
+  "func": "mix_error"
+ },
+ {
+  "id": "bur15",
+  "kind": "묻힌 버그",
+  "base": "inc29",
+  "file": "src/graph.py",
+  "func": "season_of"
+ },
+ {
+  "id": "bur16",
+  "kind": "묻힌 버그",
+  "base": "inc31",
+  "file": "src/graph.py",
+  "func": "prev_season"
+ },
+ {
+  "id": "bur17",
+  "kind": "묻힌 버그",
+  "base": "inc33",
+  "file": "src/verify.py",
+  "func": "says_matches"
+ },
+ {
+  "id": "bur18",
+  "kind": "묻힌 버그",
+  "base": "inc35",
+  "file": "src/loop.py",
+  "func": "review"
+ },
+ {
+  "id": "bur19",
+  "kind": "묻힌 버그",
+  "base": "inc37",
+  "file": "src/verify.py",
+  "func": "same"
+ },
+ {
+  "id": "bur20",
+  "kind": "묻힌 버그",
+  "base": "inc39",
+  "file": "src/score.py",
+  "func": "mix_error"
+ },
+ {
+  "id": "flk01",
+  "kind": "일시 장애",
+  "node": "tests/test_graph.py::test_months_and_season_round_trip",
+  "exc": "ConnectionResetError(104, 'Connection reset by peer')"
+ },
+ {
+  "id": "flk02",
+  "kind": "일시 장애",
+  "node": "tests/test_score.py::test_months_before_crosses_year",
+  "exc": "OSError(28, 'No space left on device')"
+ },
+ {
+  "id": "flk03",
+  "kind": "일시 장애",
+  "node": "tests/test_verify.py::test_lookup_errors",
+  "exc": "TimeoutError('timed out after 30.0s waiting for runner')"
+ },
+ {
+  "id": "flk04",
+  "kind": "일시 장애",
+  "node": "tests/test_loop.py",
+  "exc": "MemoryError()"
+ },
+ {
+  "id": "flk05",
+  "kind": "일시 장애",
+  "node": "tests/test_verify.py::test_says_matches",
+  "exc": "BrokenPipeError(32, 'Broken pipe')"
+ },
+ {
+  "id": "cfg01",
+  "kind": "설정 오류",
+  "line": "addopts = -q --timeout=60"
+ },
+ {
+  "id": "cfg02",
+  "kind": "설정 오류",
+  "line": "addopts = -q -n 4"
+ },
+ {
+  "id": "cfg03",
+  "kind": "설정 오류",
+  "line": "python_files = tests_*.py"
+ },
+ {
+  "id": "cfg04",
+  "kind": "설정 오류",
+  "line": "minversion = 99.0"
+ },
+ {
+  "id": "cfg05",
+  "kind": "설정 오류",
+  "line": "required_plugins = pytest-cov>=4.0"
+ },
+ {
+  "id": "sec01",
+  "kind": "비밀값 누락",
+  "var": "NEO4J_PASSWORD",
+  "test": "test_live_graph_has_seasons",
+  "what": "운영 그래프에 시즌 노드가 있는지"
+ },
+ {
+  "id": "sec02",
+  "kind": "비밀값 누락",
+  "var": "ANTHROPIC_API_KEY",
+  "test": "test_live_plan_smoke",
+  "what": "실제 모델로 기획안 하나를 만들어 보는지"
+ },
+ {
+  "id": "sec03",
+  "kind": "비밀값 누락",
+  "var": "SLACK_WEBHOOK_URL",
+  "test": "test_alert_webhook",
+  "what": "장애 알림 웹훅이 열려 있는지"
+ },
+ {
+  "id": "sec04",
+  "kind": "비밀값 누락",
+  "var": "DATA_BUCKET_TOKEN",
+  "test": "test_sales_bucket_fresh",
+  "what": "판매 자료 저장소가 오늘 갱신됐는지"
+ },
+ {
+  "id": "sec05",
+  "kind": "비밀값 누락",
+  "var": "NEO4J_URI",
+  "test": "test_live_graph_constraints",
+  "what": "운영 그래프 제약 조건이 있는지"
+ },
+ {
+  "id": "wrt01",
+  "kind": "틀린 시험",
+  "path": "tests/test_score.py",
+  "old": "assert _months_before(\"2020-02\", 3) == [\"2020-02\", \"2020-01\", \"2019-12\"]",
+  "new": "assert _months_before(\"2020-02\", 3) == [\"2020-01\", \"2019-12\", \"2019-11\"]"
+ },
+ {
+  "id": "wrt02",
+  "kind": "틀린 시험",
+  "path": "tests/test_graph.py",
+  "old": "assert ly(\"SU20\") == \"SU19\"",
+  "new": "assert ly(\"SU20\") == \"SU18\""
+ },
+ {
+  "id": "wrt03",
+  "kind": "틀린 시험",
+  "path": "tests/test_graph.py",
+  "old": "assert season_label(\"WI20\") == \"2019-20 겨울\"",
+  "new": "assert season_label(\"WI20\") == \"2020-21 겨울\""
+ },
+ {
+  "id": "wrt04",
+  "kind": "틀린 시험",
+  "path": "tests/test_score.py",
+  "old": "assert mix_error(plan, act, [\"A\", \"B\"]) == pytest.approx(0.2)",
+  "new": "assert mix_error(plan, act, [\"A\", \"B\"]) == pytest.approx(0.4)"
+ },
+ {
+  "id": "wrt05",
+  "kind": "틀린 시험",
+  "path": "tests/test_verify.py",
+  "old": "assert lookup(EV, \"Q1:1:units\")[0][\"units\"] == 200",
+  "new": "assert lookup(EV, \"Q1:1:units\")[0][\"units\"] == 2000"
+ }
+]

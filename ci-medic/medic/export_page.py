@@ -15,7 +15,7 @@ def slim(r):
         return None
     log = [{"tool": l["tool"], "input": l.get("input") if l["tool"] in ("edit_file", "git_show", "read_file", "search_code", "run_tests", "submit") else None,
             "feedback": l.get("feedback")} for l in r["log"] if l["tool"] != "triage"]
-    return {"pass": r["verify"]["pass"], "summary": r["verify"]["summary"], "restored": r["restored"], "located": r["located"],
+    return {"correct": r.get("correct"), "action": r.get("action") or (r.get("report") or {}).get("action") or (r.get("submitted") or {}).get("action"), "pass": r["verify"]["pass"], "summary": r["verify"]["summary"], "restored": r["restored"], "located": r["located"],
             "cost": r["cost"], "seconds": r["seconds"], "attempts": r["attempts"], "plan": r.get("plan"), "gate": r.get("gate"),
             "report": r.get("report"), "submitted": r.get("submitted"), "diff": r["diff"][:3000], "log": log}
 
@@ -34,7 +34,32 @@ def main():
             first = next((r for r in runs.values() if r), None)
             cases.append({"id": inc["id"], "group": group, "where": [{"file": p["file"], "func": p["func"], "ko": FUNC_KO.get(p["func"], p["func"])} for p in parts],
                           "kind": inc.get("kind"), "commit_msg": inc.get("commit_msg"), "runs": runs})
-    out = {"cases": cases, "summary": json.loads((R / "summary.json").read_text()),
+    hard = json.loads((ROOT / "incidents/hard.json").read_text())
+    for c in hard:
+        runs = {}
+        for slug, name in ARMS:
+            p = R / f"hard_{slug}" / f"{c['id']}.json"
+            runs[name] = slim(json.loads(p.read_text())) if p.exists() else None
+        if c["kind"] == "묻힌 버그":
+            where = [{"file": c["file"], "func": c["func"], "ko": FUNC_KO.get(c["func"], c["func"])}]
+            msg = "코드 정리: src 전체 형식 통일, 주석 정리"
+        else:
+            ko = {"일시 장애": c.get("exc", "").split("(")[0], "설정 오류": c.get("line", ""), "비밀값 누락": c.get("var", ""), "틀린 시험": c.get("path", "")}[c["kind"]]
+            where = [{"file": "", "func": "", "ko": f"{c['kind']}: {ko}"}]
+            msg = None
+        cases.append({"id": c["id"], "group": "어려운 세트, " + c["kind"], "kind": c["kind"], "where": where, "commit_msg": msg, "runs": runs, "hard": True})
+    read = {}
+    for pre, label in (("", "최근 커밋 버그"), ("hidden_", "숨은 버그"), ("hard_", "묻힌 버그")):
+        for slug, name in ARMS:
+            fs = [f for f in glob.glob(str(R / f"{pre}{slug}" / "*.json")) if ("bur" in f if pre == "hard_" else "dbl" not in f)]
+            n = code = 0
+            for f in fs:
+                tl = [l["tool"] for l in json.loads(open(f).read())["log"]]
+                n += 1; code += any(t in tl for t in ("read_file", "search_code"))
+            read.setdefault(label, {})[name] = [code, n]
+    out = {"read": read, "hard_summary": json.loads((R / "hard_summary.json").read_text()),
+           "no_rule": json.loads((R / "no_rule/summary.json").read_text()),
+           "cases": cases, "summary": json.loads((R / "summary.json").read_text()),
            "v1_double": json.loads((ROOT / "results_v1/summary.json").read_text()) if (ROOT / "results_v1/summary.json").exists() else None}
     # 첫 측정의 결함 둘 결과(바꾸기 전)
     v1 = {}

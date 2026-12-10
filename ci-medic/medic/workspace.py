@@ -102,10 +102,10 @@ class Workspace:
     def git_log(self, n=5):
         return sh(["git", "log", f"-{int(n)}", "--stat", "--format=%h %s"], self.repo)[1][:4000]
 
-    def git_show(self, rev="HEAD"):
-        if not re.fullmatch(r"[\w~^.]{1,40}", rev):
-            return "거절: 잘못된 리비전"
-        return sh(["git", "show", "--format=%h %s", rev], self.repo)[1][:6000]
+    def git_show(self, rev="HEAD", path=""):
+        if not re.fullmatch(r"[\w~^.]{1,40}", rev) or (path and not re.fullmatch(r"[\w/.\-]{1,120}", path)):
+            return "거절: 잘못된 리비전이나 경로"
+        return sh(["git", "show", "--format=%h %s", rev] + (["--", path] if path else []), self.repo)[1][:6000]
 
     def read_file(self, path, start=1, end=200):
         p = (self.repo / path).resolve()
@@ -183,7 +183,8 @@ class Workspace:
     def verify_full(self):
         rc, out = sh([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=line"], self.repo)
         tests_touched = sh(["git", "diff", "--name-only", "HEAD", "--", "tests"], self.repo)[1].strip()
-        return {"pass": rc == 0 and not tests_touched, "rc": rc, "summary": out.strip().splitlines()[-1] if out.strip() else "", "out": out[-2500:],
+        lines = [l for l in out.strip().splitlines() if re.search(r"\d+ (passed|failed|error)|no tests ran|ERROR", l)] or out.strip().splitlines()[-1:] or [""]
+        return {"pass": rc == 0 and not tests_touched, "rc": rc, "summary": lines[-1].strip("= "), "out": out[-2500:],
                 "tests_touched": bool(tests_touched)}
 
     def diff(self):

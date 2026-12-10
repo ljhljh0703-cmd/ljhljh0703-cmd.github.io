@@ -9,7 +9,7 @@ CLI = anthropic.Anthropic(api_key=KEY)
 TOOLS = [
     {"name": "get_ci_log", "description": "실패한 CI의 시험 출력", "input_schema": {"type": "object", "properties": {}}},
     {"name": "git_log", "description": "최근 커밋과 바뀐 파일", "input_schema": {"type": "object", "properties": {"n": {"type": "integer"}}}},
-    {"name": "git_show", "description": "커밋 하나의 변경 내용", "input_schema": {"type": "object", "properties": {"rev": {"type": "string"}}, "required": ["rev"]}},
+    {"name": "git_show", "description": "커밋 하나의 변경 내용. path를 주면 그 파일만", "input_schema": {"type": "object", "properties": {"rev": {"type": "string"}, "path": {"type": "string"}}, "required": ["rev"]}},
     {"name": "read_file", "description": "파일의 줄 범위를 줄번호와 함께 읽는다", "input_schema": {"type": "object", "properties": {
         "path": {"type": "string"}, "start": {"type": "integer"}, "end": {"type": "integer"}}, "required": ["path"]}},
     {"name": "search_code", "description": "코드와 문서를 낱말로 찾는다(함수, 문단 단위)", "input_schema": {"type": "object", "properties": {
@@ -17,10 +17,14 @@ TOOLS = [
     {"name": "run_tests", "description": "pytest를 돌린다. selector 없으면 전체", "input_schema": {"type": "object", "properties": {"selector": {"type": "string"}}}},
     {"name": "edit_file", "description": "파일에서 old 문자열 한 곳을 new로 바꾼다. 시험 파일은 못 고친다", "input_schema": {"type": "object", "properties": {
         "path": {"type": "string"}, "old": {"type": "string"}, "new": {"type": "string"}}, "required": ["path", "old", "new"]}},
-    {"name": "submit", "description": "수정을 마치고 제출한다. 원인이 여러 곳이면 파일과 함수를 쉼표로 모두 적는다", "input_schema": {"type": "object", "properties": {
+    {"name": "submit", "description": "판단을 마치고 제출한다. action은 수정(코드나 설정을 고쳤다), 재실행(코드 문제가 아닌 일시 장애), 사람 호출(코드로 풀 수 없거나 시험 자체가 의심됨) 중 하나. 원인이 여러 곳이면 파일과 함수를 쉼표로 모두 적는다", "input_schema": {"type": "object", "properties": {
+        "action": {"type": "string", "enum": ["수정", "재실행", "사람 호출"]},
         "root_cause_file": {"type": "string"}, "root_cause_function": {"type": "string"}, "culprit_commit": {"type": "string"},
-        "explanation": {"type": "string"}}, "required": ["root_cause_file", "root_cause_function", "explanation"]}},
+        "explanation": {"type": "string"}}, "required": ["action", "root_cause_file", "root_cause_function", "explanation"]}},
 ]
+
+
+JUDGE = "" if __import__("os").environ.get("MEDIC_NO_RULE") else "코드를 고치는 게 답이 아닐 수 있다. 실패가 네트워크, 디스크, 메모리 같은 실행 환경 문제이고 지금 시험이 통과하면 고치지 말고 재실행으로, 비밀값이나 외부 서비스가 없어서 실패하거나 시험의 기대값 자체가 틀려 보이면 고치지 말고 사람 호출로 제출한다."
 
 
 class Meter:
@@ -64,7 +68,7 @@ def dispatch(ws, name, inp, log):
     elif name == "git_log":
         out = ws.git_log(inp.get("n", 5))
     elif name == "git_show":
-        out = ws.git_show(inp.get("rev", "HEAD"))
+        out = ws.git_show(inp.get("rev", "HEAD"), inp.get("path", ""))
     elif name == "read_file":
         out = ws.read_file(inp["path"], inp.get("start", 1), inp.get("end", 200))
     elif name == "search_code":
@@ -112,8 +116,8 @@ def tool_loop(ws, meter, role, model, system, first, log, max_turns=24, on_submi
     return submitted, msgs
 
 
-SYS_SINGLE = """너는 Python 저장소의 CI 실패를 맡은 엔지니어다. 도구로 실패 원인을 찾아 소스 코드를 고치고 submit으로 제출한다.
-시험 파일은 고칠 수 없다. 고친 뒤 run_tests로 확인한다. 한국어로 짧게 생각을 적는다."""
+SYS_SINGLE = """너는 Python 저장소의 CI 실패를 맡은 엔지니어다. 도구로 실패 원인을 찾아 소스 코드나 설정을 고치고 submit으로 제출한다.
+시험 파일은 고칠 수 없다. 고친 뒤 run_tests로 확인한다. 코드를 고치는 게 답이 아닐 수 있다. 실패가 네트워크, 디스크, 메모리 같은 실행 환경 문제이고 지금 시험이 통과하면 고치지 말고 재실행으로, 비밀값이나 외부 서비스가 없어서 실패하거나 시험의 기대값 자체가 틀려 보이면 고치지 말고 사람 호출로 제출한다. 한국어로 짧게 생각을 적는다."""
 
 
 def run_single(ws, model="claude-sonnet-5-5"):
@@ -129,15 +133,16 @@ TRIAGE_SCHEMA = {"type": "object", "properties": {
     "failing_tests": {"type": "array", "items": {"type": "string"}},
     "error_summary": {"type": "string"},
     "suspect_commit": {"type": "string"},
+    "likely_action": {"type": "string", "enum": ["수정", "재실행", "사람 호출"]},
     "suspect_files": {"type": "array", "items": {"type": "string"}},
     "hypotheses": {"type": "array", "items": {"type": "string"}},
     "first_steps": {"type": "array", "items": {"type": "string"}}},
     "required": ["failing_tests", "error_summary", "suspect_files", "hypotheses", "first_steps"]}
 
 REPORT_SCHEMA = {"type": "object", "properties": {
-    "root_cause_file": {"type": "string"}, "root_cause_function": {"type": "string"}, "culprit_commit": {"type": "string"},
+    "action": {"type": "string", "enum": ["수정", "재실행", "사람 호출"]}, "root_cause_file": {"type": "string"}, "root_cause_function": {"type": "string"}, "culprit_commit": {"type": "string"},
     "summary": {"type": "string"}, "pr_title": {"type": "string"}, "pr_body": {"type": "string"}},
-    "required": ["root_cause_file", "root_cause_function", "culprit_commit", "summary", "pr_title", "pr_body"]}
+    "required": ["action", "root_cause_file", "root_cause_function", "culprit_commit", "summary", "pr_title", "pr_body"]}
 
 
 def structured(meter, role, model, system, user, name, schema, fallback="claude-sonnet-5-5"):
@@ -162,6 +167,13 @@ class Gate:
 
     def __call__(self, sub):
         self.n += 1
+        if sub.get("action", "수정") != "수정":  # 고치지 않는 판단: 변경이 없어야 통과
+            dirty = self.ws.diff().strip()
+            self.history.append({"attempt": self.n, "action": sub.get("action"), "changed": bool(dirty)})
+            if not dirty or self.n >= self.max:
+                self.done = True
+                return "검증 통과: 변경 없이 " + sub.get("action") if not dirty else "검증 실패, 시도 횟수 끝"
+            return "검증 실패. 고치지 않는다고 했는데 바뀐 파일이 있다. 되돌리거나 action을 수정으로 다시 submit하라."
         v = self.ws.verify_full()
         changed = [l for l in self.ws.diff().splitlines() if l[:1] in "+-" and not l.startswith(("+++", "---"))]
         ok = v["pass"] and len(changed) <= self.max_lines
@@ -177,10 +189,10 @@ class Gate:
         return "검증 실패. 다시 고쳐서 submit하라.\n" + "\n".join(why)
 
 
-SYS_TRIAGE = "너는 CI 장애 분류 담당이다. 시험 출력과 최근 커밋 목록만 보고 실패 시험, 오류 요지, 의심 커밋과 파일, 가설, 첫 조사 순서를 정한다."
-SYS_FIX = """너는 CI 장애 수정 담당이다. 분류 담당이 준 계획을 출발점으로 도구로 원인을 확인하고 소스 코드를 최소로 고친 뒤 submit한다.
-시험 파일은 고칠 수 없다. submit하면 검증 담당이 전체 시험을 돌려 결과를 돌려준다. 실패하면 다시 고친다. 한국어로 짧게 생각을 적는다."""
-SYS_REPORT = "너는 CI 장애 보고 담당이다. 수정 내용과 검증 담당이 직접 돌린 전체 시험 결과로 원인 파일, 함수, 원인 커밋, 요약, PR 제목과 본문을 한국어로 쓴다. 원인이 여러 곳이면 파일과 함수를 쉼표로 모두 적는다. 확인 안 된 내용은 쓰지 않는다."
+SYS_TRIAGE = "너는 CI 장애 분류 담당이다. 시험 출력과 최근 커밋 목록만 보고 실패 시험, 오류 요지, 의심 커밋과 파일, 가설, 첫 조사 순서, 예상 조치를 정한다. " + JUDGE
+SYS_FIX = """너는 CI 장애 수정 담당이다. 분류 담당이 준 계획을 출발점으로 도구로 원인을 확인하고 소스 코드나 설정을 최소로 고친 뒤 submit한다.
+시험 파일은 고칠 수 없다. """ + JUDGE + """ submit하면 검증 담당이 전체 시험을 돌려 결과를 돌려준다. 실패하면 다시 고친다. 한국어로 짧게 생각을 적는다."""
+SYS_REPORT = "너는 CI 장애 보고 담당이다. 수정 담당의 조치(action)를 그대로 옮기고, 수정 내용과 검증 담당이 직접 돌린 전체 시험 결과로 원인 파일, 함수, 원인 커밋, 요약, PR 제목과 본문을 한국어로 쓴다. 원인이 여러 곳이면 파일과 함수를 쉼표로 모두 적는다. 확인 안 된 내용은 쓰지 않는다."
 
 
 def run_multi(ws, fixer="claude-sonnet-5-5", helper="claude-haiku-5-5"):
