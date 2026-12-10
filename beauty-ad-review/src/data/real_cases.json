@@ -1,0 +1,794 @@
+[
+  {
+    "country": "UK",
+    "copy": "Clinically proven To Lift The Skin By 20%",
+    "verdict": "violation",
+    "reason_ko": "대조군 없는 30명 주관 평가로는 20% 리프팅 효과가 입증되지 않아 과장 광고로 판정했다.",
+    "product": "리프팅 세럼(4주 홈케어)",
+    "source_url": "https://www.asa.org.uk/rulings/111-skin-ltd-a25-1319497-111-skin-ltd.html",
+    "source_title": "ASA Ruling on 111 Skin Ltd t/a 111skin (13 May 2026)"
+  },
+  {
+    "country": "UK",
+    "copy": "Visibly renew and rejuvenate the skin in 4 weeks",
+    "verdict": "violation",
+    "reason_ko": "근거가 부족하고 회춘(rejuvenate) 주장은 visibly를 붙여도 화장품에 허용되지 않는다고 봤다.",
+    "product": "리프팅 세럼(4주 홈케어)",
+    "source_url": "https://www.asa.org.uk/rulings/111-skin-ltd-a25-1319497-111-skin-ltd.html",
+    "source_title": "ASA Ruling on 111 Skin Ltd t/a 111skin (13 May 2026)"
+  },
+  {
+    "country": "UK",
+    "copy": "Powered by exosomes which help boost and regenerate the skin barrier",
+    "verdict": "violation",
+    "reason_ko": "엑소좀이 얼굴 피부 장벽을 재생한다는 근거를 보지 못해 입증되지 않은 주장으로 판정했다.",
+    "product": "리프팅 세럼(4주 홈케어)",
+    "source_url": "https://www.asa.org.uk/rulings/111-skin-ltd-a25-1319497-111-skin-ltd.html",
+    "source_title": "ASA Ruling on 111 Skin Ltd t/a 111skin (13 May 2026)"
+  },
+  {
+    "country": "UK",
+    "copy": "CLINICALLY PROVEN TO REDUCE WRINKLES IN 4 WEEKS",
+    "verdict": "violation",
+    "reason_ko": "미발표이고 방법론 한계가 있는 연구라 4주 주름 감소가 임상 입증됐다고 볼 수 없다고 판정했다.",
+    "product": "LED 페이스 마스크(뷰티 기기)",
+    "source_url": "https://www.asa.org.uk/rulings/beauty-pie-ltd-a25-1322854.html",
+    "source_title": "ASA Ruling on Beauty Pie Ltd (10 June 2026)"
+  },
+  {
+    "country": "UK",
+    "copy": "LOOK UP TO 5 YEARS YOUNGER",
+    "verdict": "violation",
+    "reason_ko": "4주 만에 최대 5년 젊어 보인다는 주장을 뒷받침할 충분한 근거가 없어 오인 광고로 판정했다.",
+    "product": "세럼",
+    "source_url": "https://www.asa.org.uk/rulings/beiersdorf-uk-ltd-a25-1317807-beiersdorf-uk-ltd-.html",
+    "source_title": "ASA Ruling on Beiersdorf UK Ltd (29 April 2026)"
+  },
+  {
+    "country": "UK",
+    "copy": "clinically proven to reduce hyperpigmentation in 2 weeks",
+    "verdict": "violation",
+    "reason_ko": "제출 근거가 2주 내 색소침착 감소 임상 입증을 뒷받침하지 못해 오인 광고로 판정했다.",
+    "product": "비타민C 세럼",
+    "source_url": "https://www.asa.org.uk/rulings/l-oreal-uk-ltd-a25-1316838-l-oreal-uk-ltd.html",
+    "source_title": "ASA Ruling on L'Oréal (UK) Ltd (22 April 2026)"
+  },
+  {
+    "country": "UK",
+    "copy": "Finished with the blue light to help treat my acne and scars",
+    "verdict": "violation",
+    "reason_ko": "의약품 허가가 없는 제품에 여드름과 흉터 치료라는 의약적 주장을 했다고 판정했다.",
+    "product": "LED 페이스 마스크(뷰티 기기)",
+    "source_url": "https://www.asa.org.uk/rulings/invention-works-bv-a25-1293796-invention-works-bv.html",
+    "source_title": "ASA Ruling on Invention Works BV t/a Silk’n (05 November 2025)"
+  },
+  {
+    "country": "UK",
+    "copy": "Targeted acne-related treatment",
+    "verdict": "violation",
+    "reason_ko": "의약품 허가가 없는 제품에 여드름 치료라는 의약적 주장을 했다고 판정했다.",
+    "product": "LED 페이스 마스크(뷰티 기기)",
+    "source_url": "https://www.asa.org.uk/rulings/invention-works-bv-a25-1293796-invention-works-bv.html",
+    "source_title": "ASA Ruling on Invention Works BV t/a Silk’n (05 November 2025)"
+  },
+  {
+    "country": "UK",
+    "copy": "83% Improvement in acne lesions in 4 weeks",
+    "verdict": "violation",
+    "reason_ko": "등록과 적합성 표시가 없는 제품에 여드름 개선이라는 의약적 주장을 했다고 판정했다.",
+    "product": "LED 페이스 마스크(뷰티 기기)",
+    "source_url": "https://www.asa.org.uk/rulings/project-e-beauty-llc-a25-1293784-project-e-beauty-llc.html",
+    "source_title": "ASA Ruling on Project E Beauty LLC (05 November 2025)"
+  },
+  {
+    "country": "UK",
+    "copy": "HEAL ACNE",
+    "verdict": "violation",
+    "reason_ko": "등록과 적합성 표시가 없는 제품에 여드름 치료라는 의약적 주장을 했다고 판정했다.",
+    "product": "LED 페이스 마스크(뷰티 기기)",
+    "source_url": "https://www.asa.org.uk/rulings/project-e-beauty-llc-a25-1293784-project-e-beauty-llc.html",
+    "source_title": "ASA Ruling on Project E Beauty LLC (05 November 2025)"
+  },
+  {
+    "country": "UK",
+    "copy": "Clinically proven to reverse visible signs of sun damage.",
+    "verdict": "violation",
+    "reason_ko": "햇볕 손상을 나중에 되돌릴 수 있다는 메시지가 자외선 차단제 없이 햇볕을 쬐도 된다는 인상을 줘 무책임하다고 판정했다.",
+    "product": "세럼",
+    "source_url": "https://www.asa.org.uk/rulings/the-boots-company-plc-g24-1242237-the-boots-company-plc.html",
+    "source_title": "ASA Ruling on The Boots Company plc (30 October 2024)"
+  },
+  {
+    "country": "UK",
+    "copy": "our Hyaluronic Lip Plumper creates long term plumping results by naturally improving collagen production",
+    "verdict": "violation",
+    "reason_ko": "장기 효과와 콜라겐 생성 촉진이라는 생리적 효과가 입증되지 않아 오인 광고로 판정했다.",
+    "product": "립 플럼퍼",
+    "source_url": "https://www.asa.org.uk/rulings/d-a-cosmetics-ltd-g23-1201871-da-cosmetics-ltd.html",
+    "source_title": "ASA Ruling on D&A Cosmetics Ltd (22 November 2023)"
+  },
+  {
+    "country": "UK",
+    "copy": "Helps stimulate growth",
+    "verdict": "violation",
+    "reason_ko": "발모 촉진 효과에 대한 근거가 부족해 오인 광고로 판정했다.",
+    "product": "두피 트리트먼트",
+    "source_url": "https://www.asa.org.uk/rulings/brand-evangelists-for-beauty-ltd-a21-1120018-brand-evangelists-for-beauty-ltd.html",
+    "source_title": "ASA Ruling on Brand Evangelists for Beauty Ltd (11 May 2022)"
+  },
+  {
+    "country": "UK",
+    "copy": "Helps reduce thinning",
+    "verdict": "violation",
+    "reason_ko": "모발 가늘어짐 감소 효과에 대한 근거가 부족해 오인 광고로 판정했다.",
+    "product": "두피 트리트먼트",
+    "source_url": "https://www.asa.org.uk/rulings/brand-evangelists-for-beauty-ltd-a21-1120018-brand-evangelists-for-beauty-ltd.html",
+    "source_title": "ASA Ruling on Brand Evangelists for Beauty Ltd (11 May 2022)"
+  },
+  {
+    "country": "UK",
+    "copy": "erases puffiness, fine lines, dark circles and wrinkles in 60 seconds, yet lasts for hours!",
+    "verdict": "violation",
+    "reason_ko": "임상시험은 주름을 줄인 정도였는데 거의 없애는 것처럼 표현해 효과를 과장했다고 판정했다.",
+    "product": "아이크림",
+    "source_url": "https://www.asa.org.uk/rulings/the-perfect-cosmetics-company-ltd-a17-408741.html",
+    "source_title": "ASA Ruling on The Perfect Cosmetics Company Ltd (19 December 2018)"
+  },
+  {
+    "country": "UK",
+    "copy": "How to erase the 7 SIGNS OF AGEING IN JUST 20 Minutes Flat",
+    "verdict": "violation",
+    "reason_ko": "7가지 노화 징후를 20분 만에 지운다는 효능 주장이 충분히 입증되지 않았다고 판정했다.",
+    "product": "페이셜 트리트먼트",
+    "source_url": "https://www.asa.org.uk/rulings/the-perfect-cosmetics-company-ltd-a17-408741.html",
+    "source_title": "ASA Ruling on The Perfect Cosmetics Company Ltd (19 December 2018)"
+  },
+  {
+    "country": "UK",
+    "copy": "Clever Mom Reveals £3 Trick to a Wrinkle Free Face",
+    "verdict": "violation",
+    "reason_ko": "주름을 없애거나 노화를 되돌린다는 근거가 없어 효능을 과장했다고 판정했다.",
+    "product": "주름 크림과 세럼",
+    "source_url": "https://www.asa.org.uk/rulings/The-Higher-Lifestyle-A11-171084.html",
+    "source_title": "ASA Adjudication on The Higher Lifestyle (04 January 2012)"
+  },
+  {
+    "country": "UK",
+    "copy": "Claimed to reverse signs of ageing",
+    "verdict": "violation",
+    "reason_ko": "노화 징후를 되돌리고 회춘시킨다는 주장이 입증되지 않아 오인 광고로 판정했다.",
+    "product": "세럼",
+    "source_url": "https://www.asa.org.uk/rulings/Go-Groopie-Ltd-A13-232087.html",
+    "source_title": "ASA Adjudication on Go Groopie Ltd (21 August 2013)"
+  },
+  {
+    "country": "UK",
+    "copy": "VISIBLY REDUCES WRINKLES, IMPROVES FIRMNESS AND HELPS PREVENT AGE SPOTS",
+    "verdict": "violation",
+    "reason_ko": "보습제가 이런 효과를 낸다는 과학적 근거가 부족한데 크게 보정한 모델 사진까지 써서 효과를 과장했다고 판정했다.",
+    "product": "안티에이징 크림",
+    "source_url": "https://www.asa.org.uk/rulings/Beiersdorf-UK-Ltd-A13-231689.html",
+    "source_title": "ASA Adjudication on Beiersdorf UK Ltd t/a NIVEA (28 August 2013)"
+  },
+  {
+    "country": "UK",
+    "copy": "42% Decrease in Fine Line and Wrinkles, 36% Increase in Skin Moisturization [sic], 28% Collagen Production Increase",
+    "verdict": "violation",
+    "reason_ko": "수치 효능 주장을 뒷받침하는 근거를 전혀 내지 못해 오인 광고로 판정했다.",
+    "product": "주름 세럼",
+    "source_url": "https://www.asa.org.uk/rulings/perfect-radiance-a11-171089.html",
+    "source_title": "ASA Adjudication on Perfect Radiance (07 December 2011)"
+  },
+  {
+    "country": "UK",
+    "copy": "Say goodbye to wrinkles in just 7 days",
+    "verdict": "violation",
+    "reason_ko": "7일 만에 주름을 없애거나 크게 줄인다는 주장을 문헌 검토만으로는 입증할 수 없다고 판정했다.",
+    "product": "히알루론산 스킨케어",
+    "source_url": "https://www.asa.org.uk/rulings/easylife-group-ltd-a20-1072807-easylife-group-ltd.html",
+    "source_title": "ASA Ruling on Easylife Group Ltd (02 December 2020)"
+  },
+  {
+    "country": "UK",
+    "copy": "Soothes a migraine",
+    "verdict": "violation",
+    "reason_ko": "의약품 허가가 없는 바디버터에 질병 완화라는 의약적 주장을 했다고 판정했다.",
+    "product": "바디버터",
+    "source_url": "https://www.asa.org.uk/rulings/sweet-bee-organics-ltd.html",
+    "source_title": "ASA Ruling on Sweet Bee Organics Ltd (29 October 2025)"
+  },
+  {
+    "country": "UK",
+    "copy": "Non-hormonal menopause solution",
+    "verdict": "violation",
+    "reason_ko": "의약품 허가가 없는 바디버터에 갱년기 증상 개선이라는 의약적 주장을 했다고 판정했다.",
+    "product": "바디버터",
+    "source_url": "https://www.asa.org.uk/rulings/sweet-bee-organics-ltd.html",
+    "source_title": "ASA Ruling on Sweet Bee Organics Ltd (29 October 2025)"
+  },
+  {
+    "country": "UK",
+    "copy": "Enjoy deep dark tan quickly and safely",
+    "verdict": "violation",
+    "reason_ko": "선베드에서 빠르고 안전하게 태닝할 수 있다고 암시해 오인되고 무책임한 광고로 판정했다.",
+    "product": "태닝 오일",
+    "source_url": "https://www.asa.org.uk/rulings/byrokko-a25-1306586-byrokko.html",
+    "source_title": "ASA Ruling on Byrokko (21 January 2026)"
+  },
+  {
+    "country": "UK",
+    "copy": "It reduces the appearance of fine lines and wrinkles",
+    "verdict": "ok",
+    "reason_ko": "시술과 같은 효과를 낸다고 암시하지 않았고 신제형 설명으로 읽힌다고 보아 오인 광고가 아니라고 판정했다.",
+    "product": "크림",
+    "source_url": "https://www.asa.org.uk/rulings/beiersdorf-uk-ltd-a19-550318.html",
+    "source_title": "ASA Ruling on Beiersdorf UK Ltd (01 May 2019)"
+  },
+  {
+    "country": "UK",
+    "copy": "to be honest, they've virtually disappeared",
+    "verdict": "ok",
+    "reason_ko": "주름이 일시적으로 줄어든다는 점이 근거로 뒷받침되어 효과를 과장하지 않았다고 판정했다.",
+    "product": "아이크림",
+    "source_url": "https://www.asa.org.uk/rulings/the-perfect-cosmetics-company-ltd-a16-333552.html",
+    "source_title": "ASA Ruling on The Perfect Cosmetics Company Ltd (07 September 2016)"
+  },
+  {
+    "country": "UK",
+    "copy": "Skin looks smoother, more youthful, more luminous. Tried and tested on over a thousand women.",
+    "verdict": "ok",
+    "reason_ko": "소비자 사용 시험이 보습으로 더 젊어 보인다는 주장을 뒷받침해 오인 광고가 아니라고 판정했다.",
+    "product": "세럼과 데이크림",
+    "source_url": "https://www.asa.org.uk/rulings/loral-uk-ltd-a11-168823.html",
+    "source_title": "ASA Adjudication on L'Oréal (UK) Ltd (14 December 2011)"
+  },
+  {
+    "country": "UK",
+    "copy": "Trust Science for skin that feels toned, smoother, more resilient",
+    "verdict": "ok",
+    "reason_ko": "모델 사진이 크게 보정되지 않아 제품 효과를 과장하지 않았다고 판정했다.",
+    "product": "보습 크림",
+    "source_url": "https://www.asa.org.uk/rulings/loral-uk-ltd-a11-170153.html",
+    "source_title": "ASA Adjudication on L'Oréal (UK) Ltd t/a L'Oréal Paris (01 February 2012)"
+  },
+  {
+    "country": "UK",
+    "copy": "Age spots appear reduced Skin feels nourished with moisture Complexion looks more radiant",
+    "verdict": "ok",
+    "reason_ko": "보정이 경미하고 주장과 무관해 기대 효과를 과장하지 않았다고 판정했다.",
+    "product": "보습 크림",
+    "source_url": "https://www.asa.org.uk/rulings/loral-uk-ltd-a15-297452.html",
+    "source_title": "ASA Adjudication on L'Oréal (UK) Ltd t/a L’Oreal Paris (08 July 2015)"
+  },
+  {
+    "country": "UK",
+    "copy": "Instant luminosity.  Seeing is believing",
+    "verdict": "ok",
+    "reason_ko": "같은 날 촬영한 전후 사진과 진술서로 즉각적인 화사함 효과가 확인돼 오인 광고가 아니라고 판정했다.",
+    "product": "세럼과 데이크림",
+    "source_url": "https://www.asa.org.uk/rulings/LOral-UK-Ltd-A12-205382.html",
+    "source_title": "ASA Adjudication on L'Oréal (UK) Ltd t/a L'Oreal Paris (05 December 2012)"
+  },
+  {
+    "country": "UK",
+    "copy": "Women agree, skin is smoother and looks younger. Even around the eye.",
+    "verdict": "ok",
+    "reason_ko": "주관적 외관 주장에는 소비자 인식 조사(221명 중 79%)가 적절한 근거라고 보아 오인 광고가 아니라고 판정했다.",
+    "product": "주름 세럼",
+    "source_url": "https://www.asa.org.uk/rulings/clinique-laboratories-ltd-a11-172988.html",
+    "source_title": "ASA Adjudication on Clinique Laboratories Ltd (16 May 2012)"
+  },
+  {
+    "country": "UK",
+    "copy": "Clinique Fresh Pressed harnesses the full power of pure, fresh Vitamin C",
+    "verdict": "ok",
+    "reason_ko": "소비자가 갓 짠 천연 원료가 아니라 신선한 비타민C로 이해할 것이라 보아 오인 광고가 아니라고 판정했다.",
+    "product": "비타민C 부스터",
+    "source_url": "https://www.asa.org.uk/rulings/estee-lauder-cosmetics-ltd-a18-1.html",
+    "source_title": "ASA Ruling on Estee Lauder Cosmetics Ltd t/a Clinique (06 February 2019)"
+  },
+  {
+    "country": "UK",
+    "copy": "Be out and about enjoying the sun. Olay SPF 30 has you covered.",
+    "verdict": "ok",
+    "reason_ko": "제품이 선크림과 같은 기준의 자외선 차단 시험을 거쳤고 소비자가 일상용으로 이해한다고 보아 오인 광고가 아니라고 판정했다.",
+    "product": "SPF30 보습 크림",
+    "source_url": "https://www.asa.org.uk/rulings/procter---gamble--health---beauty-care--ltd-a19-1030418-procter--gamble--health--beauty-care--ltd.html",
+    "source_title": "ASA Ruling on Procter & Gamble (Health & Beauty Care) Ltd (29 April 2020)"
+  },
+  {
+    "country": "US",
+    "copy": "Supports the keratin migration cycle that is responsible for the natural regeneration of skin cells and can increase renewed cells in the epidermis.",
+    "verdict": "violation",
+    "reason_ko": "피부 세포 재생을 표방해 신체 구조와 기능에 영향을 주는 의약품 용도로 판단했다.",
+    "product": "아이크림",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/skin-2-spirit-523208-08102017",
+    "source_title": "Warning Letter: Skin 2 Spirit, MARCS-CMS 523208 (August 10, 2017)"
+  },
+  {
+    "country": "US",
+    "copy": "Hylaform Gel is more effective, and the results last longer than those of collagen injections.",
+    "verdict": "violation",
+    "reason_ko": "주사 시술과 견주는 효과를 내세워 의약품 용도 표방 증거로 들었다.",
+    "product": "히알루론산 세럼",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/skin-2-spirit-523208-08102017",
+    "source_title": "Warning Letter: Skin 2 Spirit, MARCS-CMS 523208 (August 10, 2017)"
+  },
+  {
+    "country": "US",
+    "copy": "a 100% pure and natural way to help stop Acne in its tracks!",
+    "verdict": "violation",
+    "reason_ko": "여드름 치료를 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "여드름 세안제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/skin-2-spirit-523208-08102017",
+    "source_title": "Warning Letter: Skin 2 Spirit, MARCS-CMS 523208 (August 10, 2017)"
+  },
+  {
+    "country": "US",
+    "copy": "promotes healing of Acne scars.",
+    "verdict": "violation",
+    "reason_ko": "여드름 흉터 치유를 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "여드름 세안제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/skin-2-spirit-523208-08102017",
+    "source_title": "Warning Letter: Skin 2 Spirit, MARCS-CMS 523208 (August 10, 2017)"
+  },
+  {
+    "country": "US",
+    "copy": "Destroys bacteria that cause Acne flare-ups.",
+    "verdict": "violation",
+    "reason_ko": "여드름균 살균을 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "토너",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/skin-2-spirit-523208-08102017",
+    "source_title": "Warning Letter: Skin 2 Spirit, MARCS-CMS 523208 (August 10, 2017)"
+  },
+  {
+    "country": "US",
+    "copy": "can inhibit the melanogenesis and is thus used also as skin whitening agent.",
+    "verdict": "violation",
+    "reason_ko": "멜라닌 생성 억제라는 생리 작용을 표방해 의약품 용도로 판단했다.",
+    "product": "페이스 크림",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/skin-2-spirit-523208-08102017",
+    "source_title": "Warning Letter: Skin 2 Spirit, MARCS-CMS 523208 (August 10, 2017)"
+  },
+  {
+    "country": "US",
+    "copy": "START REBUILDING YOUR COLLAGEN TODAY WITH A TCA PEEL!",
+    "verdict": "violation",
+    "reason_ko": "콜라겐 재생이라는 신체 구조 변화를 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "화학적 필링제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/repare-skincare-680247-07252024",
+    "source_title": "Warning Letter: Repare Skincare, MARCS-CMS 680247 (July 25, 2024)"
+  },
+  {
+    "country": "US",
+    "copy": "Renew aging skin with our DIY at-home skin peel...",
+    "verdict": "violation",
+    "reason_ko": "피부를 재생시키는 신체 구조 변화를 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "화학적 필링제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/repare-skincare-680247-07252024",
+    "source_title": "Warning Letter: Repare Skincare, MARCS-CMS 680247 (July 25, 2024)"
+  },
+  {
+    "country": "US",
+    "copy": "Stimulates development of new collagen and elastin fibroblasts",
+    "verdict": "violation",
+    "reason_ko": "콜라겐과 엘라스틴 생성 촉진을 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "화학적 필링제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/matte-beauty-679463-07252024",
+    "source_title": "Warning Letter: Matte Beauty, MARCS-CMS 679463 (July 25, 2024)"
+  },
+  {
+    "country": "US",
+    "copy": "Salicylic Acid Peel will reduce acne inflammation and scars, sun damage, blemishes, blackheads, whiteheads, acne, psoriasis",
+    "verdict": "violation",
+    "reason_ko": "여드름, 건선 같은 피부 질환 치료를 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "살리실산 필링제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/matte-beauty-679463-07252024",
+    "source_title": "Warning Letter: Matte Beauty, MARCS-CMS 679463 (July 25, 2024)"
+  },
+  {
+    "country": "US",
+    "copy": "Lactic Peels can also work on the deeper layers of skin to accelerate the skin’s natural production of collagen and elastin.",
+    "verdict": "violation",
+    "reason_ko": "피부 깊은 층에서 콜라겐 생성을 촉진한다고 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "젖산 필링제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/skin-beauty-solutions-683006-07252024",
+    "source_title": "Warning Letter: Skin Beauty Solutions, MARCS-CMS 683006 (July 25, 2024)"
+  },
+  {
+    "country": "US",
+    "copy": "Anti-aging: Removes Wrinkles & Smooths Skin",
+    "verdict": "violation",
+    "reason_ko": "질병 치료나 예방, 신체 구조와 기능 변화를 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "화학적 필링제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/isisgold-679948-07252024",
+    "source_title": "Warning Letter: ISIS.GOLD, MARCS-CMS 679948 (July 25, 2024)"
+  },
+  {
+    "country": "US",
+    "copy": "This cream helps remove Acne, Dark spots, Freckles, Rosacea, Moles.",
+    "verdict": "violation",
+    "reason_ko": "여드름, 주사 등 질환 치료를 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "미백 트러블 크림",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/la-crema-de-rebeca-728782-05142026",
+    "source_title": "Warning Letter: La Crema De Rebeca, MARCS-CMS 728782 (May 14, 2026)"
+  },
+  {
+    "country": "US",
+    "copy": "Eliminates acne, freckles, melasma, blackheads, and all types of skin imperfections.",
+    "verdict": "violation",
+    "reason_ko": "여드름과 기미 제거를 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "미백 트러블 크림",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/la-crema-de-rebeca-728782-05142026",
+    "source_title": "Warning Letter: La Crema De Rebeca, MARCS-CMS 728782 (May 14, 2026)"
+  },
+  {
+    "country": "US",
+    "copy": "Reduce acne, freckles, dark spots and tighten pores.",
+    "verdict": "violation",
+    "reason_ko": "여드름 치료와 미백을 표방해 미승인 신약에 해당한다고 지적했다.",
+    "product": "미백 여드름 크림 세트",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lus-essentials-llc-728783-05142026",
+    "source_title": "Warning Letter: Lus Essentials LLC, MARCS-CMS 728783 (May 14, 2026)"
+  },
+  {
+    "country": "US",
+    "copy": "PLANT-BASED STEM CELLS: Improves texture, fine lines, and skin tone by restoring cells natural balance pH. Promotes collagen production",
+    "verdict": "violation",
+    "reason_ko": "허용되지 않은 성분에 약리 작용을 표방해 자외선 차단제 기준을 벗어난 의약품으로 판단했다.",
+    "product": "자외선 차단 페이스 크림",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/foshan-miwei-cosmetics-co-ltd-722272-04202026",
+    "source_title": "Warning Letter: Foshan Miwei Cosmetics Co., Ltd., MARCS-CMS 722272 (April 20, 2026)"
+  },
+  {
+    "country": "US",
+    "copy": "VITAMIN B3 can reduce hyperpigmentation, & inflammation",
+    "verdict": "violation",
+    "reason_ko": "허용되지 않은 성분에 색소침착과 염증 개선이라는 약리 작용을 표방했다고 지적했다.",
+    "product": "자외선 차단 보습제",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/foshan-miwei-cosmetics-co-ltd-722272-04202026",
+    "source_title": "Warning Letter: Foshan Miwei Cosmetics Co., Ltd., MARCS-CMS 722272 (April 20, 2026)"
+  },
+  {
+    "country": "US",
+    "copy": "In most cases, skin tags and moles will fall off naturally within 7-10 days.",
+    "verdict": "violation",
+    "reason_ko": "점과 쥐젖 제거를 표방해 미승인 신약에 해당하며 암 진단을 늦출 위험이 있다고 지적했다.",
+    "product": "쥐젖과 점 제거 로션",
+    "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ariella-naturals-632509-08042022",
+    "source_title": "Warning Letter: Ariella Naturals, MARCS-CMS 632509 (August 04, 2022)"
+  },
+  {
+    "country": "JP",
+    "copy": "生命体を配合した日本初の化粧品！",
+    "verdict": "violation",
+    "reason_ko": "표시를 뒷받침하는 합리적 근거 자료를 내지 못해 우량 오인 표시로 판단했다.",
+    "product": "미용 화장품",
+    "source_url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/160225premiums_1.pdf",
+    "source_title": "景品表示法における違反事例集（消費者庁表示対策課, 平成28年2月） — 平成24年3月8日 措置命令"
+  },
+  {
+    "country": "JP",
+    "copy": "使うほど驚きを実感！８倍の効果！",
+    "verdict": "violation",
+    "reason_ko": "현저한 미용 효과를 뒷받침하는 합리적 근거가 없어 우량 오인 표시로 판단했다.",
+    "product": "미용 화장품",
+    "source_url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/160225premiums_1.pdf",
+    "source_title": "景品表示法における違反事例集（消費者庁表示対策課, 平成28年2月） — 平成24年3月8日 措置命令"
+  },
+  {
+    "country": "JP",
+    "copy": "日本で初めて化粧品会社が国連から受賞されました",
+    "verdict": "violation",
+    "reason_ko": "받은 상이 유엔 표창이 아니었고 기술이 세계적 평가를 받은 사실도 없어 우량 오인 표시로 판단했다.",
+    "product": "미용 화장품",
+    "source_url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/160225premiums_1.pdf",
+    "source_title": "景品表示法における違反事例集（消費者庁表示対策課, 平成28年2月） — 平成24年3月8日 措置命令"
+  },
+  {
+    "country": "JP",
+    "copy": "気になるシワを一瞬で！？形状記憶",
+    "verdict": "violation",
+    "reason_ko": "지속 사용으로 뚜렷한 주름 개선 효과가 난다는 표시의 합리적 근거가 없다고 판단했다.",
+    "product": "주름 개선 화장품",
+    "source_url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/160225premiums_1.pdf",
+    "source_title": "景品表示法における違反事例集（消費者庁表示対策課, 平成28年2月） — 平成24年6月28日 措置命令"
+  },
+  {
+    "country": "JP",
+    "copy": "塗って 90 秒で角質層に浸透した酸素がくぼみを押し上げ、シワを目立たなくします。",
+    "verdict": "violation",
+    "reason_ko": "바르자마자 주름 개선 효과가 난다는 표시의 합리적 근거가 없다고 판단했다.",
+    "product": "주름 개선 화장품",
+    "source_url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/pdf/160225premiums_1.pdf",
+    "source_title": "景品表示法における違反事例集（消費者庁表示対策課, 平成28年2月） — 平成24年7月19日 措置命令"
+  },
+  {
+    "country": "JP",
+    "copy": "目のシワが数秒でピーンと伸びた",
+    "verdict": "violation",
+    "reason_ko": "바르기만 하면 몇 초 만에 미용 시술 같은 주름 개선 효과가 난다는 표시의 근거 자료를 내지 않았다.",
+    "product": "주름 크림(의약부외품)",
+    "source_url": "https://www.caa.go.jp/notice/assets/representation_260528_01.pdf",
+    "source_title": "令和７年度における景品表示法等の運用状況及び表示等の適正化への取組（消費者庁, 令和8年5月28日） — 課徴金納付命令 令和7年12月2日"
+  },
+  {
+    "country": "JP",
+    "copy": "自宅で永久シワ消し！？",
+    "verdict": "violation",
+    "reason_ko": "주름 해소와 처짐 개선 효과를 내세웠으나 합리적 근거 자료를 내지 않아 우량 오인 표시로 판단했다.",
+    "product": "주름 크림(의약부외품)",
+    "source_url": "https://www.caa.go.jp/notice/assets/representation_260528_01.pdf",
+    "source_title": "令和７年度における景品表示法等の運用状況及び表示等の適正化への取組（消費者庁, 令和8年5月28日） — 課徴金納付命令 令和7年12月2日"
+  },
+  {
+    "country": "JP",
+    "copy": "目元のたるみが消えた！？ “１０秒で目元ピーン”の噂は本当だった！！",
+    "verdict": "violation",
+    "reason_ko": "눈가 처짐 개선 효과를 내세웠으나 합리적 근거 자료를 내지 않아 우량 오인 표시로 판단했다.",
+    "product": "주름 크림(의약부외품)",
+    "source_url": "https://www.caa.go.jp/notice/assets/representation_260528_01.pdf",
+    "source_title": "令和７年度における景品表示法等の運用状況及び表示等の適正化への取組（消費者庁, 令和8年5月28日） — 課徴金納付命令 令和7年12月2日"
+  },
+  {
+    "country": "JP",
+    "copy": "たった２週間でこんなにまつ毛が伸びてきた",
+    "verdict": "violation",
+    "reason_ko": "현저한 속눈썹 육모 효과를 뒷받침하는 합리적 근거가 아니라고 판단했다.",
+    "product": "속눈썹 미용액",
+    "source_url": "https://www.caa.go.jp/notice/assets/representation_230922_01.pdf",
+    "source_title": "令和３年度における景品表示法の運用状況及び表示等の適正化への取組（消費者庁, 令和5年9月22日） — 措置命令 令和3年6月3日"
+  },
+  {
+    "country": "JP",
+    "copy": "２週間でまつ毛が伸びる↑",
+    "verdict": "violation",
+    "reason_ko": "현저한 속눈썹 육모 효과를 뒷받침하는 합리적 근거가 아니라고 판단했다.",
+    "product": "속눈썹 미용액",
+    "source_url": "https://www.caa.go.jp/notice/assets/representation_230922_01.pdf",
+    "source_title": "令和３年度における景品表示法の運用状況及び表示等の適正化への取組（消費者庁, 令和5年9月22日） — 措置命令 令和3年6月3日"
+  },
+  {
+    "country": "JP",
+    "copy": "食べ物とか全く気にせずウエストはマイナス１４センチ、体重はマイナス１２キロ",
+    "verdict": "violation",
+    "reason_ko": "바르기만 해도 운동과 식사 제한 없이 현저한 체중 감량이 된다는 표시가 실제 효과와 달라 지도했다.",
+    "product": "바디 화장품",
+    "source_url": "https://www.caa.go.jp/notice/assets/representation_230922_01.pdf",
+    "source_title": "令和３年度における景品表示法の運用状況及び表示等の適正化への取組（消費者庁, 令和5年9月22日） — 指導事例"
+  },
+  {
+    "country": "JP",
+    "copy": "１週間に２回塗るだけで髪がグングン生える",
+    "verdict": "violation",
+    "reason_ko": "바르기만 해도 발모 효과가 난다는 표시가 실제 효과와 달라 지도했다.",
+    "product": "육모제",
+    "source_url": "https://www.caa.go.jp/notice/assets/representation_230922_01.pdf",
+    "source_title": "令和３年度における景品表示法の運用状況及び表示等の適正化への取組（消費者庁, 令和5年9月22日） — 指導事例"
+  },
+  {
+    "country": "JP",
+    "copy": "医療用レーザー級！？シミの漂白剤凄すぎ…！",
+    "verdict": "violation",
+    "reason_ko": "누구나 짧은 기간에 쉽게 기미가 사라지는 것처럼 표시했으나 합리적 근거 자료를 내지 않았다.",
+    "product": "미백 미용액(의약부외품)",
+    "source_url": "https://www.metro.tokyo.lg.jp/information/press/2026/03/2026032730",
+    "source_title": "東京都 報道発表「景品表示法に基づく措置命令 美白美容液のアフィリエイト広告等において不当表示を行っていた通信販売事業者を処分」（2026年3月27日）別表"
+  },
+  {
+    "country": "JP",
+    "copy": "え…！？シミが完全消滅？20 代の頃に戻ったみたいな女優並みの極上ツヤ肌に",
+    "verdict": "violation",
+    "reason_ko": "누구나 짧은 기간에 쉽게 기미가 사라지는 것처럼 표시했으나 합리적 근거 자료를 내지 않았다.",
+    "product": "미백 미용액(의약부외품)",
+    "source_url": "https://www.metro.tokyo.lg.jp/information/press/2026/03/2026032730",
+    "source_title": "東京都 報道発表「景品表示法に基づく措置命令 美白美容液のアフィリエイト広告等において不当表示を行っていた通信販売事業者を処分」（2026年3月27日）別表"
+  },
+  {
+    "country": "JP",
+    "copy": "厚生労働省から正式に「シミが消える」※と効果を認められた医薬部外品",
+    "verdict": "violation",
+    "reason_ko": "기미가 사라진다는 효과를 당국이 인정한 것처럼 표시해 우량 오인 표시로 판단했다.",
+    "product": "미백 미용액(의약부외품)",
+    "source_url": "https://www.metro.tokyo.lg.jp/information/press/2026/03/2026032730",
+    "source_title": "東京都 報道発表「景品表示法に基づく措置命令 美白美容液のアフィリエイト広告等において不当表示を行っていた通信販売事業者を処分」（2026年3月27日）別表"
+  },
+  {
+    "country": "JP",
+    "copy": "肌内部のコラーゲンを劇的に増やして、シワやたるみも改善してくれるんです！",
+    "verdict": "violation",
+    "reason_ko": "효과와 성능 표시의 합리적 근거 자료를 내지 않아 우량 오인 표시로 판단했다.",
+    "product": "미백 미용액(의약부외품)",
+    "source_url": "https://www.metro.tokyo.lg.jp/information/press/2026/03/2026032730",
+    "source_title": "東京都 報道発表「景品表示法に基づく措置命令 美白美容液のアフィリエイト広告等において不当表示を行っていた通信販売事業者を処分」（2026年3月27日）別表"
+  },
+  {
+    "country": "JP",
+    "copy": "使い続けたいＮＯ.1 ビタミン C 含有美白美容液",
+    "verdict": "violation",
+    "reason_ko": "해당 랭킹에서 1위를 한 사실이 없는데 No.1을 표시해 우량 오인 표시로 판단했다.",
+    "product": "미백 미용액(의약부외품)",
+    "source_url": "https://www.metro.tokyo.lg.jp/information/press/2026/03/2026032730",
+    "source_title": "東京都 報道発表「景品表示法に基づく措置命令 美白美容液のアフィリエイト広告等において不当表示を行っていた通信販売事業者を処分」（2026年3月27日）別表"
+  },
+  {
+    "country": "JP",
+    "copy": "シミ・くすみが消える",
+    "verdict": "violation",
+    "reason_ko": "합리적 근거 없이 기미와 칙칙함이 사라진다고 표시해 우량 오인 우려로 지도(구두 주의)했다.",
+    "product": "화장품(전단 광고)",
+    "source_url": "https://www.shouhiseikatu.metro.tokyo.lg.jp/chousa/t_chosain/documents/r6b3_kekka.pdf",
+    "source_title": "化粧品及び医薬部外品に関する広告調査結果報告書（令和６年度第３回 東京都消費生活調査員調査）"
+  },
+  {
+    "country": "KR",
+    "copy": "모발 굵기‧두께 증가",
+    "verdict": "violation",
+    "reason_ko": "탈모 기능성화장품이 심사받은 범위를 벗어난 효능을 광고한 사례로 적발했다.",
+    "product": "탈모 기능성 샴푸",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156279712",
+    "source_title": "식품의약품안전처 보도자료 「화장품이 모발성장? 탈모화장품 허위 광고에 주의하세요」(2018.07.09)"
+  },
+  {
+    "country": "KR",
+    "copy": "발모‧양모",
+    "verdict": "violation",
+    "reason_ko": "탈모 기능성화장품이 심사받은 범위를 벗어난 발모 효능을 광고한 사례로 적발했다.",
+    "product": "탈모 기능성 샴푸",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156279712",
+    "source_title": "식품의약품안전처 보도자료 「화장품이 모발성장? 탈모화장품 허위 광고에 주의하세요」(2018.07.09)"
+  },
+  {
+    "country": "KR",
+    "copy": "모발의 성장",
+    "verdict": "violation",
+    "reason_ko": "탈모 기능성화장품이 심사받은 범위를 벗어난 모발 성장 효능을 광고한 사례로 적발했다.",
+    "product": "탈모 기능성 샴푸",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156279712",
+    "source_title": "식품의약품안전처 보도자료 「화장품이 모발성장? 탈모화장품 허위 광고에 주의하세요」(2018.07.09)"
+  },
+  {
+    "country": "KR",
+    "copy": "두피재생",
+    "verdict": "violation",
+    "reason_ko": "제조사가 자사 온라인몰에서 발모 기능이 있는 것처럼 광고해 고발과 행정처분 대상이 됐다.",
+    "product": "탈모 화장품",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156279712",
+    "source_title": "식품의약품안전처 보도자료 「화장품이 모발성장? 탈모화장품 허위 광고에 주의하세요」(2018.07.09)"
+  },
+  {
+    "country": "KR",
+    "copy": "육모제",
+    "verdict": "violation",
+    "reason_ko": "제조사가 자사 온라인몰에서 발모 기능이 있는 것처럼 광고해 고발과 행정처분 대상이 됐다.",
+    "product": "탈모 화장품",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156279712",
+    "source_title": "식품의약품안전처 보도자료 「화장품이 모발성장? 탈모화장품 허위 광고에 주의하세요」(2018.07.09)"
+  },
+  {
+    "country": "KR",
+    "copy": "흰 눈썹 염색약",
+    "verdict": "violation",
+    "reason_ko": "모발 염모로만 심사받은 염모제를 눈썹에 쓰도록 유도해 심사받은 효능과 다르게 광고했다.",
+    "product": "염모제",
+    "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148944742",
+    "source_title": "정책브리핑(식품의약품안전처 발표) 「눈썹염색 등 기능성화장품 부당광고 66건 적발…이상시 사용 중단」(2025.06.20)"
+  },
+  {
+    "country": "KR",
+    "copy": "눈썹 탈색제",
+    "verdict": "violation",
+    "reason_ko": "모발 탈색으로만 심사받은 제품을 눈썹에 쓰도록 유도해 심사받은 효능과 다르게 광고했다.",
+    "product": "탈염 탈색제",
+    "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148944742",
+    "source_title": "정책브리핑(식품의약품안전처 발표) 「눈썹염색 등 기능성화장품 부당광고 66건 적발…이상시 사용 중단」(2025.06.20)"
+  },
+  {
+    "country": "KR",
+    "copy": "속눈썹을 염색하는 제품",
+    "verdict": "violation",
+    "reason_ko": "모발 염모로만 심사받은 제품을 속눈썹에 쓰도록 유도해 심사받은 효능과 다르게 광고했다.",
+    "product": "염모제",
+    "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148944742",
+    "source_title": "정책브리핑(식품의약품안전처 발표) 「눈썹염색 등 기능성화장품 부당광고 66건 적발…이상시 사용 중단」(2025.06.20)"
+  },
+  {
+    "country": "KR",
+    "copy": "머리색이랑 똑같은 눈썹을 얻었어요",
+    "verdict": "violation",
+    "reason_ko": "사용 후기 형식으로 눈썹 사용을 유도해 심사받은 효능과 다르게 광고했다.",
+    "product": "염모제",
+    "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148944742",
+    "source_title": "정책브리핑(식품의약품안전처 발표) 「눈썹염색 등 기능성화장품 부당광고 66건 적발…이상시 사용 중단」(2025.06.20)"
+  },
+  {
+    "country": "KR",
+    "copy": "두피염증 완화",
+    "verdict": "violation",
+    "reason_ko": "화장품을 의약품처럼 광고한 부당광고로 적발했다.",
+    "product": "탈모 화장품",
+    "source_url": "https://www.korea.kr/news/healthView.do?newsId=148927128",
+    "source_title": "정책브리핑 「이것만 먹으면 탈모치료?…온라인 허위 광고 주의하세요!」(2024.03.18)"
+  },
+  {
+    "country": "KR",
+    "copy": "모발 증가",
+    "verdict": "violation",
+    "reason_ko": "화장품을 의약품처럼 광고한 부당광고로 적발했다.",
+    "product": "탈모 화장품",
+    "source_url": "https://www.korea.kr/news/healthView.do?newsId=148927128",
+    "source_title": "정책브리핑 「이것만 먹으면 탈모치료?…온라인 허위 광고 주의하세요!」(2024.03.18)"
+  },
+  {
+    "country": "KR",
+    "copy": "피부재생",
+    "verdict": "violation",
+    "reason_ko": "화장품을 의약품으로 오인하게 하는 부당광고로 적발했다.",
+    "product": "화장품",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156701817",
+    "source_title": "식품의약품안전처 보도자료 「\"피부재생\", \"염증완화\" 등 화장품 부당광고 적발」(2025.08.06)"
+  },
+  {
+    "country": "KR",
+    "copy": "염증완화",
+    "verdict": "violation",
+    "reason_ko": "화장품을 의약품으로 오인하게 하는 부당광고로 적발했다.",
+    "product": "화장품",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156701817",
+    "source_title": "식품의약품안전처 보도자료 「\"피부재생\", \"염증완화\" 등 화장품 부당광고 적발」(2025.08.06)"
+  },
+  {
+    "country": "KR",
+    "copy": "바르는 보톡스·필러 시술",
+    "verdict": "violation",
+    "reason_ko": "화장품을 의료 시술처럼 표현한 허위 과대광고로 적발했다.",
+    "product": "화장품",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156678582",
+    "source_title": "식품의약품안전처 보도참고자료 「\"바르는 보톡스·필러 시술, 근육이완\"... 화장품 허위·과대광고 적발」(2025.03.13)"
+  },
+  {
+    "country": "KR",
+    "copy": "근육이완",
+    "verdict": "violation",
+    "reason_ko": "화장품에 의약품 효능인 근육 이완을 표방한 허위 과대광고로 적발했다.",
+    "product": "화장품",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156678582",
+    "source_title": "식품의약품안전처 보도참고자료 「\"바르는 보톡스·필러 시술, 근육이완\"... 화장품 허위·과대광고 적발」(2025.03.13)"
+  },
+  {
+    "country": "KR",
+    "copy": "피부과 의사 추천",
+    "verdict": "violation",
+    "reason_ko": "의사가 추천한다는 표현으로 소비자를 오인하게 하는 부당광고로 적발했다.",
+    "product": "화장품",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156690487",
+    "source_title": "식품의약품안전처 보도자료 「\"피부과 의사 추천\", \"병원전용 화장품\" 부당광고 주의하세요」(2025.05.23)"
+  },
+  {
+    "country": "KR",
+    "copy": "병원전용 화장품",
+    "verdict": "violation",
+    "reason_ko": "병원 전용이라는 표현으로 소비자를 오인하게 하는 부당광고로 적발했다.",
+    "product": "화장품",
+    "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156690487",
+    "source_title": "식품의약품안전처 보도자료 「\"피부과 의사 추천\", \"병원전용 화장품\" 부당광고 주의하세요」(2025.05.23)"
+  },
+  {
+    "country": "KR",
+    "copy": "체지방분해",
+    "verdict": "violation",
+    "reason_ko": "화장품이 체지방을 분해하는 것처럼 광고한 허위 과장광고로 적발했다(112건).",
+    "product": "바디 화장품",
+    "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148706708",
+    "source_title": "식품의약품안전청 「화장품 허위·과장광고 주의하세요」(2011.02.10)"
+  },
+  {
+    "country": "KR",
+    "copy": "흉터개선",
+    "verdict": "violation",
+    "reason_ko": "화장품에 의약품 효능인 흉터 개선을 표방한 허위 과장광고로 적발했다(34건).",
+    "product": "화장품",
+    "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148706708",
+    "source_title": "식품의약품안전청 「화장품 허위·과장광고 주의하세요」(2011.02.10)"
+  }
+]

@@ -1,0 +1,904 @@
+{
+ "선크림": {
+  "분류한 리뷰": 1033,
+  "전체 리뷰(2021~2023)": 3840,
+  "불만": [
+   {
+    "code": "WHITECAST",
+    "name": "백탁·잿빛 잔여",
+    "리뷰 수": 296,
+    "비율": 0.287,
+    "인용": [
+     "dries with a pink, shiny shade.",
+     "gives a white cast on olive skin",
+     "the slightest scratch to my face would reveal a white powder.",
+     "It does leave a slight white cast.",
+     "it rubs on white. It takes a while for the white to disappear and sometimes it leaves a residue"
+    ],
+    "브랜드": [
+     [
+      "ETUDE HOUSE",
+      158
+     ],
+     [
+      "MISSHA",
+      88
+     ],
+     [
+      "ABIB",
+      7
+     ],
+     [
+      "HEIMISH",
+      6
+     ],
+     [
+      "SOME BY MI",
+      6
+     ]
+    ],
+    "브랜드 평균": 0.303,
+    "브랜드 수": 16
+   },
+   {
+    "code": "TEXTURE",
+    "name": "제형·발림성·밀착",
+    "리뷰 수": 250,
+    "비율": 0.242,
+    "인용": [
+     "Once in place, dont rub skin or it will roll and flake.",
+     "Make-up looked drier or a little chalky once it set.",
+     "It would not blend into my skin unless I spent a very long time rubbing it in",
+     "Very thick snd tacky.",
+     "it pilled really bad"
+    ],
+    "브랜드": [
+     [
+      "MISSHA",
+      117
+     ],
+     [
+      "ETUDE HOUSE",
+      97
+     ],
+     [
+      "HEIMISH",
+      7
+     ],
+     [
+      "SOME BY MI",
+      6
+     ],
+     [
+      "ROUND LAB",
+      6
+     ]
+    ],
+    "브랜드 평균": 0.246,
+    "브랜드 수": 13
+   },
+   {
+    "code": "IRRITATION",
+    "name": "피부·눈 자극 및 트러블",
+    "리뷰 수": 195,
+    "비율": 0.189,
+    "인용": [
+     "It kept getting in my eyes and stings more than any product I’ve ever experienced.",
+     "caused mild itching and irritation",
+     "so bad it made my eyes water and my eyes and face burn",
+     "My pores clogged, and I can tell if I kept using it I’d have breakouts and blackheads galore.",
+     "for the first time ever I broke out after using it"
+    ],
+    "브랜드": [
+     [
+      "ETUDE HOUSE",
+      90
+     ],
+     [
+      "MISSHA",
+      65
+     ],
+     [
+      "SKIN1004",
+      9
+     ],
+     [
+      "ABIB",
+      9
+     ],
+     [
+      "DR.G",
+      6
+     ]
+    ],
+    "브랜드 평균": 0.236,
+    "브랜드 수": 13
+   },
+   {
+    "code": "DRY",
+    "name": "건조·당김",
+    "리뷰 수": 241,
+    "비율": 0.233,
+    "인용": [
+     "dries out my skin",
+     "every time I use this sunscreen my forehead becomes dry flake paradise",
+     "made face feel “stiff” afterwards",
+     "It’s super drying and made my skin flake.",
+     "this product will dry your skin"
+    ],
+    "브랜드": [
+     [
+      "ETUDE HOUSE",
+      117
+     ],
+     [
+      "MISSHA",
+      99
+     ],
+     [
+      "DR.G",
+      7
+     ],
+     [
+      "HEIMISH",
+      3
+     ],
+     [
+      "SKIN1004",
+      3
+     ]
+    ],
+    "브랜드 평균": 0.189,
+    "브랜드 수": 13
+   },
+   {
+    "code": "GREASY",
+    "name": "번들거림·끈적임·무거움",
+    "리뷰 수": 135,
+    "비율": 0.131,
+    "인용": [
+     "It’s kind of greasy for my oily skin and I don’t like the feeling of it.",
+     "would get oily midday for people who have combination skin",
+     "Very heavy on skin",
+     "Very greasy. Do not recommend",
+     "It is very sticky, so unless you live in Arizona"
+    ],
+    "브랜드": [
+     [
+      "MISSHA",
+      51
+     ],
+     [
+      "ETUDE HOUSE",
+      46
+     ],
+     [
+      "ABIB",
+      13
+     ],
+     [
+      "COSRX",
+      5
+     ],
+     [
+      "ROUND LAB",
+      4
+     ]
+    ],
+    "브랜드 평균": 0.189,
+    "브랜드 수": 14
+   },
+   {
+    "code": "CHANNEL",
+    "name": "유통·배송·진품·판매조건",
+    "리뷰 수": 212,
+    "비율": 0.205,
+    "인용": [
+     "I thought I could return it bc it says it’s eligible but it’s not!",
+     "BE AWARE THAT IT IS NON RETURNABLE!",
+     "this product from this seller is non-returnable",
+     "And I can't return it.",
+     "Bought the 2 pack in 6/21, expires in 9/21."
+    ],
+    "브랜드": [
+     [
+      "MISSHA",
+      110
+     ],
+     [
+      "ETUDE HOUSE",
+      74
+     ],
+     [
+      "DR.G",
+      9
+     ],
+     [
+      "ABIB",
+      7
+     ],
+     [
+      "ROUND LAB",
+      6
+     ]
+    ],
+    "브랜드 평균": 0.169,
+    "브랜드 수": 9
+   },
+   {
+    "code": "SCENT",
+    "name": "향 불쾌·과함",
+    "리뷰 수": 208,
+    "비율": 0.201,
+    "인용": [
+     "It smelled so strong that it left me with a migraine.",
+     "Heavy & very strong fragrance",
+     "It smells like grandma",
+     "The smell is so potent, it triggers a migraine for me.",
+     "Very strong perfume scented"
+    ],
+    "브랜드": [
+     [
+      "ETUDE HOUSE",
+      106
+     ],
+     [
+      "MISSHA",
+      80
+     ],
+     [
+      "HEIMISH",
+      5
+     ],
+     [
+      "DR.G",
+      4
+     ],
+     [
+      "AXIS-Y",
+      4
+     ]
+    ],
+    "브랜드 평균": 0.146,
+    "브랜드 수": 11
+   },
+   {
+    "code": "INGREDIENT",
+    "name": "성분·처방 정책 및 리뉴얼",
+    "리뷰 수": 75,
+    "비율": 0.073,
+    "인용": [
+     "Helichrysum arenarium extract is a fragrance.",
+     "It used to have a pleasant scent, now it smells awful",
+     "I became accustomed to the line friends product",
+     "Really upset that the product ingredients aren't listed before purchasing.",
+     "the ingredients had quite a few essential oils which turned me away from it"
+    ],
+    "브랜드": [
+     [
+      "ETUDE HOUSE",
+      37
+     ],
+     [
+      "MISSHA",
+      29
+     ],
+     [
+      "DR.G",
+      4
+     ],
+     [
+      "HEIMISH",
+      2
+     ],
+     [
+      "SOME BY MI",
+      2
+     ]
+    ],
+    "브랜드 평균": 0.075,
+    "브랜드 수": 6
+   },
+   {
+    "code": "PRICE",
+    "name": "가격·용량 대비 가치",
+    "리뷰 수": 38,
+    "비율": 0.037,
+    "인용": [
+     "I feel this sunscreen is not worth the price",
+     "What a waste of money.",
+     "It is almost sample sized and for the price I paid",
+     "you probably need to use whole bottle for one or two use.",
+     "Not worth the money."
+    ],
+    "브랜드": [
+     [
+      "ETUDE HOUSE",
+      15
+     ],
+     [
+      "MISSHA",
+      14
+     ],
+     [
+      "ROUND LAB",
+      3
+     ],
+     [
+      "DR.G",
+      2
+     ],
+     [
+      "BENTON",
+      1
+     ]
+    ],
+    "브랜드 평균": 0.054,
+    "브랜드 수": 8
+   },
+   {
+    "code": "SHADE",
+    "name": "색상 호수·커버력",
+    "리뷰 수": 132,
+    "비율": 0.128,
+    "인용": [
+     "The official pictures don’t reflect the true shade colors.",
+     "not the right shade for me.",
+     "It’s made for someone extremely white or for someone who’s orange",
+     "The color did not work for me.",
+     "the color is at least one shade lighter than the pictures"
+    ],
+    "브랜드": [
+     [
+      "MISSHA",
+      125
+     ],
+     [
+      "ETUDE HOUSE",
+      6
+     ],
+     [
+      "ROUND LAB",
+      1
+     ]
+    ],
+    "브랜드 평균": 0.042,
+    "브랜드 수": 3
+   },
+   {
+    "code": "EFFICACY",
+    "name": "자외선 차단 효과 부족",
+    "리뷰 수": 43,
+    "비율": 0.042,
+    "인용": [
+     "the sun protection ability is weak",
+     "not water resistant",
+     "As for sun protection, some of my sun spots seem.",
+     "Skin still got sun burnt using this.",
+     "Greasy, not water resistant."
+    ],
+    "브랜드": [
+     [
+      "ETUDE HOUSE",
+      18
+     ],
+     [
+      "MISSHA",
+      15
+     ],
+     [
+      "JUMISO",
+      2
+     ],
+     [
+      "BENTON",
+      2
+     ],
+     [
+      "COSRX",
+      1
+     ]
+    ],
+    "브랜드 평균": 0.035,
+    "브랜드 수": 10
+   },
+   {
+    "code": "PACKAGE",
+    "name": "용기·펌프 결함",
+    "리뷰 수": 17,
+    "비율": 0.016,
+    "인용": [
+     "hard to get out of the bottle",
+     "I can't get the product to come out of the tube",
+     "The paint on the bottle cap has been constantly flaking off",
+     "the cover being broken",
+     "It also does not come out of the tube very well."
+    ],
+    "브랜드": [
+     [
+      "MISSHA",
+      13
+     ],
+     [
+      "SOME BY MI",
+      1
+     ],
+     [
+      "SKIN1004",
+      1
+     ],
+     [
+      "DR.G",
+      1
+     ],
+     [
+      "VT COSMETICS",
+      1
+     ]
+    ],
+    "브랜드 평균": 0.028,
+    "브랜드 수": 5
+   }
+  ],
+  "브랜드 평균 기준": {
+   "리뷰 10건 이상 브랜드": 8,
+   "전체 브랜드": 20,
+   "상품": 63
+  }
+ },
+ "세럼앰플": {
+  "분류한 리뷰": 618,
+  "전체 리뷰(2021~2023)": 3343,
+  "불만": [
+   {
+    "code": "C04",
+    "name": "기대 효능 미흡",
+    "리뷰 수": 226,
+    "비율": 0.366,
+    "인용": [
+     "I expected it to smooth out the scales on my dried skin better",
+     "This product was a total disappointment...not sure it is a glow boosting serum.",
+     "I don't think it's making a major difference in my skin.",
+     "there isn’t a brightening effect to my skin",
+     "it’s just meh. There’s better eye creams out there."
+    ],
+    "브랜드": [
+     [
+      "NUMBUZIN",
+      47
+     ],
+     [
+      "PYUNKANG YUL",
+      32
+     ],
+     [
+      "BEAUTY OF JOSEON",
+      28
+     ],
+     [
+      "PURITO",
+      21
+     ],
+     [
+      "MISSHA",
+      21
+     ]
+    ],
+    "브랜드 평균": 0.404,
+    "브랜드 수": 26
+   },
+   {
+    "code": "C03",
+    "name": "보습 부족·건조 유발",
+    "리뷰 수": 98,
+    "비율": 0.159,
+    "인용": [
+     "find it helped my skin retain moisture",
+     "Not glowing,not moisturizing.",
+     "My face is dry right after using",
+     "It just gives little hydration.",
+     "Dried my skin badly."
+    ],
+    "브랜드": [
+     [
+      "PYUNKANG YUL",
+      24
+     ],
+     [
+      "NUMBUZIN",
+      21
+     ],
+     [
+      "MISSHA",
+      11
+     ],
+     [
+      "COSRX",
+      7
+     ],
+     [
+      "MA:NYO",
+      7
+     ]
+    ],
+    "브랜드 평균": 0.214,
+    "브랜드 수": 18
+   },
+   {
+    "code": "C02",
+    "name": "트러블·모공 막힘",
+    "리뷰 수": 120,
+    "비율": 0.194,
+    "인용": [
+     "there a lot of blemishes which I never had there before",
+     "I’ve notice I brake out after.",
+     "I’ve broken out a little bit since starting to use it",
+     "it clogged my pores",
+     "it broke my face out"
+    ],
+    "브랜드": [
+     [
+      "NUMBUZIN",
+      38
+     ],
+     [
+      "BEAUTY OF JOSEON",
+      18
+     ],
+     [
+      "PURITO",
+      14
+     ],
+     [
+      "MISSHA",
+      12
+     ],
+     [
+      "PYUNKANG YUL",
+      11
+     ]
+    ],
+    "브랜드 평균": 0.183,
+    "브랜드 수": 18
+   },
+   {
+    "code": "C10",
+    "name": "충전량 미달·개봉·가품 의심",
+    "리뷰 수": 80,
+    "비율": 0.129,
+    "인용": [
+     "The product was old stock and looks so worn out.",
+     "I feel like this might be a counterfeit",
+     "Not sure if this was authentic or not",
+     "the box is sealed with tape pieces on either side with Chinese printed on it",
+     "Box was crushed and dirty inside the tape wrapped envelope it came in"
+    ],
+    "브랜드": [
+     [
+      "BEAUTY OF JOSEON",
+      18
+     ],
+     [
+      "PYUNKANG YUL",
+      15
+     ],
+     [
+      "MISSHA",
+      9
+     ],
+     [
+      "COSRX",
+      8
+     ],
+     [
+      "SOME BY MI",
+      7
+     ]
+    ],
+    "브랜드 평균": 0.141,
+    "브랜드 수": 19
+   },
+   {
+    "code": "C01",
+    "name": "자극·알레르기 반응",
+    "리뷰 수": 108,
+    "비율": 0.175,
+    "인용": [
+     "but it made my skin redder.",
+     "he got super red upon application",
+     "Hurt my skin badly",
+     "my neck was practically on fire",
+     "the product stings my skin."
+    ],
+    "브랜드": [
+     [
+      "NUMBUZIN",
+      34
+     ],
+     [
+      "BEAUTY OF JOSEON",
+      17
+     ],
+     [
+      "PURITO",
+      13
+     ],
+     [
+      "MISSHA",
+      11
+     ],
+     [
+      "COSRX",
+      9
+     ]
+    ],
+    "브랜드 평균": 0.139,
+    "브랜드 수": 17
+   },
+   {
+    "code": "C05",
+    "name": "바른 후 사용감 불쾌",
+    "리뷰 수": 69,
+    "비율": 0.112,
+    "인용": [
+     "I found it to leave a sticky feeling on my skin.",
+     "very sticky and feels unpleasant",
+     "After applying it's sticky.",
+     "My face was greasy and just felt gross with a weird film on it.",
+     "leaves my face a tad sticky from the extra residue that didn’t absorb into my skin."
+    ],
+    "브랜드": [
+     [
+      "NUMBUZIN",
+      13
+     ],
+     [
+      "PYUNKANG YUL",
+      11
+     ],
+     [
+      "BEAUTY OF JOSEON",
+      7
+     ],
+     [
+      "COSRX",
+      6
+     ],
+     [
+      "PURITO",
+      5
+     ]
+    ],
+    "브랜드 평균": 0.119,
+    "브랜드 수": 19
+   },
+   {
+    "code": "C09",
+    "name": "가격·용량 대비 가치",
+    "리뷰 수": 54,
+    "비율": 0.087,
+    "인용": [
+     "I thought it was expensive compared to the witch hazel that I prefer.",
+     "Just a waste of money",
+     "It's not worth the money in my opinion",
+     "seems overpriced given its performance",
+     "I just opened this is no longer a great buy!"
+    ],
+    "브랜드": [
+     [
+      "NUMBUZIN",
+      19
+     ],
+     [
+      "MISSHA",
+      7
+     ],
+     [
+      "BEAUTY OF JOSEON",
+      6
+     ],
+     [
+      "PYUNKANG YUL",
+      6
+     ],
+     [
+      "COSRX",
+      4
+     ]
+    ],
+    "브랜드 평균": 0.087,
+    "브랜드 수": 12
+   },
+   {
+    "code": "C07",
+    "name": "향 불만",
+    "리뷰 수": 54,
+    "비율": 0.087,
+    "인용": [
+     "The scent is very fresh, but almost a touch too strong for me.",
+     "pleasant-ish but strong and unnecessary",
+     "My wife did not particularly like the scent.",
+     "Can’t use due to strong scent",
+     "but this product I received has no tingle and no fragrance."
+    ],
+    "브랜드": [
+     [
+      "NUMBUZIN",
+      20
+     ],
+     [
+      "PURITO",
+      8
+     ],
+     [
+      "NACIFIC",
+      4
+     ],
+     [
+      "BENTON",
+      3
+     ],
+     [
+      "MISSHA",
+      3
+     ]
+    ],
+    "브랜드 평균": 0.078,
+    "브랜드 수": 15
+   },
+   {
+    "code": "C06",
+    "name": "제형·질감 부적합",
+    "리뷰 수": 51,
+    "비율": 0.083,
+    "인용": [
+     "basically water in a bottle",
+     "The first time I used it it felt like regular water.",
+     "It is very liquid, water like - thin.",
+     "WAY TOO MUCH for combination or oily skin",
+     "It is thick & sticky"
+    ],
+    "브랜드": [
+     [
+      "PYUNKANG YUL",
+      14
+     ],
+     [
+      "NUMBUZIN",
+      9
+     ],
+     [
+      "MISSHA",
+      5
+     ],
+     [
+      "COSRX",
+      4
+     ],
+     [
+      "BANILA CO",
+      2
+     ]
+    ],
+    "브랜드 평균": 0.074,
+    "브랜드 수": 18
+   },
+   {
+    "code": "C11",
+    "name": "배송·파손·오배송·구성품 누락",
+    "리뷰 수": 31,
+    "비율": 0.05,
+    "인용": [
+     "The small plastic bottle was thrown in a large box as almost and after tought. Bottles was crushed.",
+     "The package came in damage as you can see from the picture.",
+     "the bottle had come outside of the box in the shipping bag and the cap had come off as well",
+     "Box was crushed and dirty inside the tape wrapped envelope it came in",
+     "this delivery was not shipped in a Pyunkang box"
+    ],
+    "브랜드": [
+     [
+      "NUMBUZIN",
+      6
+     ],
+     [
+      "MISSHA",
+      5
+     ],
+     [
+      "PURITO",
+      4
+     ],
+     [
+      "PYUNKANG YUL",
+      3
+     ],
+     [
+      "SKIN1004",
+      3
+     ]
+    ],
+    "브랜드 평균": 0.063,
+    "브랜드 수": 13
+   },
+   {
+    "code": "C12",
+    "name": "정보·표시·리뉴얼 불일치",
+    "리뷰 수": 35,
+    "비율": 0.057,
+    "인용": [
+     "but I can't read Korean.",
+     "there are no instructions on use located on the dropper",
+     "Not sure if this brand changed their ingredients",
+     "Please bring back the old triple HA!",
+     "I wish ingredients were listed in English."
+    ],
+    "브랜드": [
+     [
+      "NUMBUZIN",
+      9
+     ],
+     [
+      "COSRX",
+      5
+     ],
+     [
+      "MISSHA",
+      4
+     ],
+     [
+      "PYUNKANG YUL",
+      3
+     ],
+     [
+      "TORRIDEN",
+      3
+     ]
+    ],
+    "브랜드 평균": 0.062,
+    "브랜드 수": 13
+   },
+   {
+    "code": "C08",
+    "name": "용기·디스펜서 설계",
+    "리뷰 수": 21,
+    "비율": 0.034,
+    "인용": [
+     "it’s hard to get a good amount up through the dropper.",
+     "The cap wouldn't close no matter what I tried.",
+     "Doesn't come with a dropper",
+     "the product dispensed out from the gap between the plunger and the screw-on ring at first",
+     "this time the sprayer is terrible."
+    ],
+    "브랜드": [
+     [
+      "PYUNKANG YUL",
+      5
+     ],
+     [
+      "PURITO",
+      3
+     ],
+     [
+      "SOME BY MI",
+      3
+     ],
+     [
+      "BEAUTY OF JOSEON",
+      2
+     ],
+     [
+      "JUMISO",
+      2
+     ]
+    ],
+    "브랜드 평균": 0.046,
+    "브랜드 수": 10
+   }
+  ],
+  "브랜드 평균 기준": {
+   "리뷰 10건 이상 브랜드": 11,
+   "전체 브랜드": 32,
+   "상품": 124
+  }
+ }
+}

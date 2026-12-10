@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<!-- 나라별 화장품 광고 문구 검사와 리뷰 불만 시연 화면 -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>화장품 광고 문구 검사</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  color-scheme: light dark;
+  --bg: light-dark(#fbfaf8, #17181a);
+  --panel: light-dark(#ffffff, #1f2023);
+  --line: light-dark(#e6e2dc, #33353a);
+  --ink: light-dark(#1e1f22, #ecebe8);
+  --soft: light-dark(#6b6a66, #a3a19c);
+  --mark: light-dark(#ffe58a, #6b5a12);
+  --fix: light-dark(#d7f0dc, #1f4a2b);
+  --seal: light-dark(#b8322a, #ff8a7a);
+  --sel: light-dark(#f2eee7, #2a2c30);
+  --bar: light-dark(#c9b9a6, #7d6e5d);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;font-size:16px;line-height:1.6}
+header{display:flex;align-items:center;gap:24px;padding:14px 24px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:2}
+header h1{font-size:17px;margin:0;font-weight:700;white-space:nowrap}
+nav{display:flex;gap:4px}
+nav button{font:inherit;font-size:15px;border:0;background:none;color:var(--soft);padding:6px 12px;border-radius:6px;cursor:pointer}
+nav button[aria-selected=true]{color:var(--ink);background:var(--sel);font-weight:600}
+nav button:focus-visible,.row:focus-visible,summary:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:260px 1fr;min-height:calc(100vh - 57px)}
+aside{border-right:1px solid var(--line);background:var(--panel);overflow-y:auto;max-height:calc(100vh - 57px);position:sticky;top:57px}
+aside h2{font-size:13px;color:var(--soft);font-weight:600;margin:18px 16px 6px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;text-align:left;font:inherit;font-size:14.5px;
+  border:0;background:none;color:var(--ink);padding:8px 16px;cursor:pointer}
+.row[aria-current=true]{background:var(--sel);font-weight:600}
+.nat{display:none}
+.lbl{display:flex;flex-direction:column;min-width:0}
+.snip{font-size:12.5px;color:var(--soft);font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .n{font-size:13px;color:var(--soft);white-space:nowrap}
+.row .n.hit{color:var(--seal)}
+main{padding:32px 40px 56px;max-width:900px;width:100%;margin:0 auto}
+.meta{font-size:14px;color:var(--soft);margin:0 0 6px}
+h3{font-size:15px;margin:32px 0 10px;font-weight:700}
+.copy{font-size:19px;line-height:1.75;margin:0;padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+mark{background:var(--mark);color:inherit;padding:1px 2px;border-radius:2px}
+ins{background:var(--fix);text-decoration:none;padding:1px 2px;border-radius:2px}
+.code{font-weight:700;color:var(--seal);font-size:13.5px;border:1.5px solid var(--seal);border-radius:4px;padding:0 5px;margin-right:8px;white-space:nowrap}
+ol.hits{list-style:none;padding:0;margin:0}
+ol.hits li{padding:14px 0;border-top:1px solid var(--line)}
+ol.hits li:first-child{border-top:0}
+.q{font-weight:600}
+.basis{font-size:13.5px;color:var(--soft);margin-top:2px}
+.why{margin-top:6px;font-size:15px}
+.ok{font-size:17px;color:var(--soft)}
+ul.lost{margin:0;padding-left:18px;font-size:14px;color:var(--soft)}
+ul.lost li+li{margin-top:4px}
+ul.lost li.miss{color:var(--seal)}
+.dec{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;color:var(--soft)}
+.dec button{font:inherit;font-size:14px;padding:6px 16px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.dec button[aria-pressed=true]{border-color:var(--ink);font-weight:700}
+.dec span{margin-left:6px}
+.bars{display:grid;gap:8px}
+.brow{display:grid;grid-template-columns:minmax(120px,190px) 1fr 52px;gap:12px;align-items:center}
+.brow .track{grid-column:2;grid-row:1}
+.brow .pct{grid-column:3;grid-row:1}
+.bars button{font:inherit;font-size:14.5px;text-align:left;border:0;background:none;color:var(--ink);padding:2px 0;cursor:pointer}
+.bars button[aria-pressed=true]{font-weight:700}
+.track{height:12px;background:var(--sel);border-radius:3px;overflow:hidden}
+.fill{height:100%;background:var(--bar)}
+.brow:has(button[aria-pressed=true]) .fill{background:var(--seal)}
+.pct{font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+blockquote{margin:0;padding:8px 0 8px 14px;border-left:3px solid var(--line);font-size:15px;color:var(--soft)}
+blockquote+blockquote{margin-top:6px}
+.idea{padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-top:14px}
+.idea h4{margin:0 0 4px;font-size:17px}
+.solves{font-size:13.5px;color:var(--soft);margin-bottom:8px}
+.cond{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--seal)}
+.en{font-size:15px;margin:10px 0 0}
+details{margin-top:10px;font-size:14.5px}
+summary{cursor:pointer;color:var(--soft)}
+details p{margin:8px 0 0}
+footer{margin-top:48px;font-size:13px;color:var(--soft)}
+footer a{color:inherit}
+@media (max-width:760px){
+  header{flex-direction:column;align-items:flex-start;gap:8px;padding:12px 16px}
+  .wrap{grid-template-columns:1fr}
+  aside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);display:flex;overflow-x:auto;padding:4px 8px}
+  aside h2{display:none}
+  .nat{display:inline;color:var(--soft)}
+  .snip{display:none}
+  aside .grp{display:contents}
+  .row{width:auto;flex:none;padding:8px 10px;white-space:nowrap}
+  main{padding:20px 16px 40px}
+  .copy{font-size:17px;padding:14px}
+  .brow{grid-template-columns:1fr 44px;gap:2px 8px}
+  .brow .track{grid-column:1 / -1;grid-row:2}
+  .brow .pct{grid-column:2;grid-row:1}
+}
+@media (prefers-reduced-motion:no-preference){.fill{transition:width .3s}}
+</style>
+</head>
+<body>
+<header>
+  <h1>화장품 광고 문구 검사</h1>
+  <nav role="tablist">
+    <button role="tab" id="t-ad" aria-selected="true">광고 문구</button>
+    <button role="tab" id="t-rv" aria-selected="false">리뷰 불만</button>
+  </nav>
+</header>
+<div class="wrap">
+  <aside id="list"></aside>
+  <main id="view"></main>
+</div>
+<script>
+const D = /*DATA*/null;
+const KIND = {"cosmetic":"화장품","化粧品":"화장품"};
+const NATION = {KR:"한국",JP:"일본",US:"미국",UK:"영국",GB:"영국",EU:"영국"};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const list = document.getElementById("list"), view = document.getElementById("view");
+let tab = "ad", cur = 0, cat = null, code = null; const DEC = {};
+
+function markText(text, spans, tag){
+  const iv = [];
+  for (const s of spans){ if(!s) continue; let i = text.indexOf(s); if (i >= 0) iv.push([i, i + s.length]); }
+  iv.sort((a,b)=>a[0]-b[0]);
+  const m = [];
+  for (const v of iv){ if (m.length && v[0] <= m[m.length-1][1]) m[m.length-1][1] = Math.max(m[m.length-1][1], v[1]); else m.push(v.slice()); }
+  let out = "", p = 0;
+  for (const [a,b] of m){ out += esc(text.slice(p,a)) + `<${tag}>` + esc(text.slice(a,b)) + `</${tag}>`; p = b; }
+  return out + esc(text.slice(p));
+}
+function itemOf(n, c){ const g = D.items[n] || {}; return g[c] || ["",""]; }
+
+function drawAdList(){
+  const groups = {};
+  D.examples.forEach((e,i) => (groups[e["나라"]] ||= []).push(i));
+  list.innerHTML = Object.entries(groups).map(([n, idx]) =>
+    `<div class="grp"><h2>${NATION[n]||n}</h2>` + idx.map(i => {
+      const e = D.examples[i], k = (e["걸린 것"]||[]).length;
+      return `<button class="row" data-i="${i}" aria-current="${i===cur}"><span class="lbl"><span><span class="nat">${NATION[n]||n} </span>${esc(e["제품"])}</span><span class="snip">${esc(e["원문"])}</span></span><span class="n${k?" hit":""}">${k?`${k}건`:"통과"}</span></button>`;
+    }).join("") + `</div>`).join("");
+  list.querySelectorAll(".row").forEach(b => b.onclick = () => { cur = +b.dataset.i; drawAdList(); drawAd(); });
+}
+function drawAd(){
+  const e = D.examples[cur], n = e["나라"], hits = e["걸린 것"] || [];
+  const kind = e["구분"] ? [KIND[e["구분"]["구분"]] || e["구분"]["구분"], ...(e["구분"]["기능성"]||[])].filter(Boolean).join(", ") : "";
+  let h = `<p class="meta">${NATION[n]||n}, ${esc(e["브랜드"])} ${esc(e["제품"])}${kind?", "+esc(kind):""}</p>`;
+  h += `<p class="copy">${markText(e["원문"], hits.map(x=>x["구절"]), "mark")}</p>`;
+  if (!hits.length){ h += `<h3>걸린 곳</h3><p class="ok">없음</p>`; }
+  else {
+    h += `<h3>걸린 곳 ${hits.length}</h3><ol class="hits">` + hits.map(x => {
+      const [name, basis] = itemOf(n, x["코드"]);
+      return `<li><span class="code">${esc(x["코드"])}</span><span class="q">${esc(x["구절"])}</span>
+        <div class="basis">${esc(name)}<br>${esc(basis)}</div><div class="why">${esc(x["이유"])}</div></li>`;
+    }).join("") + `</ol>`;
+    if (e["고친 문구"]){
+      const st = DEC[cur] || "";
+      h += `<h3>수정 제안</h3><p class="copy">${markText(e["고친 문구"], (e["바꾼 곳"]||[]).map(c=>c.after), "ins")}</p>`;
+      const lost = e["뺀 강점"] || [];
+      if (lost.length) h += `<h3>빠진 강점</h3><ul class="lost">` + lost.map(x=>`<li${x["불가피"]?"":" class=\"miss\""}>${esc(x["이유"])}</li>`).join("") + `</ul>`;
+      h += `<div class="dec"><button data-d="승인" aria-pressed="${st==="승인"}">승인</button><button data-d="반려" aria-pressed="${st==="반려"}">반려</button><span>${st?esc(st)+"됨":"담당자 확인 대기"}</span></div>`;
+    }
+  }
+  h += `<footer>법령 출처: 화장품법 제13조, 같은 법 시행규칙 별표5, 식약처 화장품 표시·광고 관리 지침(2026-11-30), 일본 의약품등 적정광고기준, 미국 FDA 화장품과 의약품 구분 기준, 영국 Regulation (EC) 655/2013과 CAP Code 12장. <a href="https://github.com/ljhljh0703-cmd/ljhljh0703-cmd.github.io/blob/main/beauty-ad-review/EVAL.md">평가 기록</a></footer>`;
+  view.innerHTML = h;
+  view.querySelectorAll(".dec button").forEach(b => b.onclick = () => { DEC[cur] = DEC[cur]===b.dataset.d ? "" : b.dataset.d; drawAd(); });
+}
+
+function cats(){ return Object.keys(D.summary); }
+function drawRvList(){
+  if (!cat) cat = cats()[0];
+  list.innerHTML = `<div class="grp"><h2>제품군</h2>` + cats().map(c =>
+    `<button class="row" data-c="${esc(c)}" aria-current="${c===cat}"><span>${esc(c)}</span><span class="n">${D.summary[c]["분류한 리뷰"]}건</span></button>`).join("") + `</div>`;
+  list.querySelectorAll(".row").forEach(b => b.onclick = () => { cat = b.dataset.c; code = null; drawRvList(); drawRv(); });
+}
+function drawRv(){
+  const s = D.summary[cat], comp = s["불만"];
+  if (!code) code = comp[0].code;
+  const nameOf = c => (comp.find(x=>x.code===c)||{}).name || c;
+  const bb = s["브랜드 평균 기준"];
+  let h = `<p class="meta">아마존 K뷰티 ${esc(cat)} 별점 3 이하 리뷰 ${s["분류한 리뷰"]}건, 2021~2023. 리뷰 10건 이상 브랜드 ${bb["리뷰 10건 이상 브랜드"]}곳의 평균</p>`;
+  h += `<h3>불만 종류</h3><div class="bars">` + comp.map(x =>
+    `<div class="brow"><button aria-pressed="${x.code===code}" data-k="${esc(x.code)}">${esc(x.name)}</button>
+     <div class="track"><div class="fill" style="width:${Math.round(x["브랜드 평균"]*100)}%"></div></div>
+     <span class="pct">${Math.round(x["브랜드 평균"]*100)}%</span></div>`).join("") + `</div>`;
+  const pick = comp.find(x=>x.code===code);
+  h += `<h3>${esc(pick.name)} ${pick["리뷰 수"]}건, 브랜드 ${pick["브랜드 수"]}곳</h3>` + (pick["인용"]||[]).slice(0,5).map(q=>`<blockquote lang="en">${esc(q)}</blockquote>`).join("");
+  const ids = D.ideas[cat] || [];
+  h += `<h3>다음 신제품 후보</h3>` + ids.map(x => {
+    const chk = x["문구 검사"] || {}, hits = chk["걸린 것"] || [];
+    const otc = hits.some(t=>t["코드"]==="U3");
+    return `<div class="idea"><h4>${esc(x.name)}</h4>
+      <div class="solves">${(x.solves||[]).map(nameOf).map(esc).join(" / ")}</div>
+      <div>${esc(x.concept)}</div>
+      <p class="en" lang="en">${markText(x.copy_us||"", hits.map(t=>t["구절"]), "mark")}</p>
+      ${otc ? `<span class="cond">미국 판매는 OTC 선스크린 요건부터</span>` : (hits.length ? `<span class="cond">${hits.map(t=>esc(t["코드"])).join(", ")}</span>` : ``)}
+      <details><summary>만드는 법과 확인할 것</summary><p>${esc(x.how)}</p><p>${esc(x.check)}</p></details></div>`;
+  }).join("");
+  h += `<footer>리뷰 출처: Amazon Reviews 2023 (McAuley Lab, UC San Diego)</footer>`;
+  view.innerHTML = h;
+  view.querySelectorAll(".bars button").forEach(b => b.onclick = () => { code = b.dataset.k; drawRv(); });
+}
+
+function show(t){
+  tab = t;
+  document.getElementById("t-ad").setAttribute("aria-selected", t==="ad");
+  document.getElementById("t-rv").setAttribute("aria-selected", t==="rv");
+  if (t==="ad"){ drawAdList(); drawAd(); } else { drawRvList(); drawRv(); }
+  window.scrollTo(0,0);
+}
+document.getElementById("t-ad").onclick = () => show("ad");
+document.getElementById("t-rv").onclick = () => show("rv");
+show("ad");
+</script>
+</body>
+</html>

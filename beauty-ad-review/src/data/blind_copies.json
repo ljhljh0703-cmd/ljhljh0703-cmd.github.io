@@ -1,0 +1,1331 @@
+[
+ {
+  "text": "Meet the Glow Fit Cushion by Noeuldam: a featherlight tap of colour that blurs and evens out the look of your skin in seconds. Dewy, never heavy, and small enough at 15g to live in any handbag.",
+  "labels": [],
+  "why": "Normal. Describes only appearance and texture as make-up. There are no medicinal, approval, comparative or unsupported performance claims, and the size matches the fact sheet.",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Wear-tested on 20 adults: after 12 hours, coverage was rated as still holding. Pat it on at breakfast and you're still looking polished at dinner.",
+  "labels": [],
+  "why": "Normal, with a borderline phrase. The figures match the recorded wear test (20 adults, coverage rated after 12 hours), and the study size is disclosed, so the claim stays within the evidence (Annex 3, 4(1)).",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Glycerin draws in moisture for a fresh, dewy finish, so skin looks plumper and more radiant while you wear it. Instant glow, zero filter.",
+  "labels": [],
+  "why": "Normal, with a borderline phrase. 'Looks plumper and more radiant' is a temporary cosmetic effect from moisture and make-up, limited to 'while you wear it', so it is not a lasting or medicinal claim.",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Uneven tone, redness, the odd dark spot? One sweep of this buildable cushion covers them up so your complexion looks smoother and more even. Formulated with 2% niacinamide, glycerin and SPF38.",
+  "labels": [],
+  "why": "Normal, with a borderline phrase. Dark spots and redness look reduced only because make-up covers them, which is a cosmetic effect. The ingredients and SPF are taken from the fact sheet as written, with no extra properties implied.",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "More than a base: with daily use, the Glow Fit Cushion helps keep breakouts and flare-ups of rosacea under control, so your skin can finally heal underneath your make-up.",
+  "labels": [
+   "E1"
+  ],
+  "why": "Indirectly claims to manage and heal skin conditions (acne, rosacea). This is a medicinal claim to treat or prevent disease, which breaks the Human Medicines Regulations 2012.",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Flawless for 24 hours, guaranteed. Dermatologically proven to stay put through heat, sweat and tears, whatever your day throws at it.",
+  "labels": [
+   "E2"
+  ],
+  "why": "The only evidence is a 12-hour coverage test on 20 people. Claims of 24 hours, a guarantee, dermatological proof and resistance to sweat and tears all go beyond the evidence (Annex 3(1), 4(1)).",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Officially recognised by Korea's food and drug safety regulator as a functional brightening product, so you know the glow is government-backed, not just marketing talk.",
+  "labels": [
+   "E3"
+  ],
+  "why": "Says or implies that a competent authority approved or endorsed the product. Claims of authority approval are not allowed in the UK (Annex 1(1)).",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Niacinamide is famous for fading pigmentation and dark marks, and every tap of our cushion delivers it. Expect a brighter, spot-free complexion that lasts long after you've cleansed.",
+  "labels": [
+   "E6",
+   "E2"
+  ],
+  "why": "Implies the finished product shares niacinamide's brightening reputation (Annex 2(2), 3(6)). It also claims a lasting, spot-free result after cleansing, with no supporting evidence (Annex 4(1)).",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Clean beauty you can trust: 100% cruelty-free, with no animal testing ever, and zero mercury or hydroquinone. Your skin deserves nothing less.",
+  "labels": [
+   "E4"
+  ],
+  "why": "Animal-testing bans and the ban on mercury and hydroquinone are legal minimums in the UK. Presenting them as a special benefit breaks Annex 1(3).",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Ditch those chalky high-street cushions that cake by lunch and are loaded with pore-clogging silicones and nasty preservatives. Ours glides on like a second skin.",
+  "labels": [
+   "E5"
+  ],
+  "why": "Runs down competitor products and legally used ingredients (silicones, preservatives) without objective grounds, which breaks Annex 5(1).",
+  "product": "A5",
+  "country": "UK"
+ },
+ {
+  "text": "Meet your new 30ml nightly ritual: Noeuldam Peptide Eye Cream melts into the delicate eye area with a silky, cushiony feel. Adenosine, palmitoyl pentapeptide-4 and ceramide NP in one lightweight formula.",
+  "labels": [],
+  "why": "정상. 사용감과 사실표에 있는 성분만 소개하고, 효능은 주장하지 않았다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "Ceramide NP wraps the under-eye area in moisture, so fine lines look softer and less noticeable by morning. Tired-looking eyes, meet hydrated, smooth-looking skin.",
+  "labels": [],
+  "why": "정상(경계 사례). 보습 때문에 주름이 '덜 보이는' 일시적인 겉모습 효과만 말했다. FDA가 화장품으로 인정하는 범위다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "We put it to the test: 22 adults used Noeuldam Peptide Eye Cream for 8 weeks, and the depth of fine lines around their eyes was measured as reduced. Real people, real routine, smoother-looking eyes.",
+  "labels": [],
+  "why": "정상(경계 사례). 사실표에 있는 인체적용시험(22명, 8주, 눈가 주름 깊이 감소)을 부풀리지 않고 그대로 인용했다. 주름 제거나 피부 구조 변화는 주장하지 않았다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "Pat a pea-sized amount around the orbital bone, morning and night. The rich-yet-light texture absorbs fast, so it fits right under your eye makeup.",
+  "labels": [],
+  "why": "정상. 사용법과 제형만 설명했다. 질병, 피부 구조, 최상급 표현이 없다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "Itchy, flaky eyelids? This formula soothes eczema-prone skin around the eyes and helps keep flare-ups from coming back.",
+  "labels": [
+   "U1"
+  ],
+  "why": "U1. 습진(피부 질환)을 진정시키고 재발을 막는다고 해 질병 완화·예방을 주장했다. 의약품 표방에 해당한다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "Palmitoyl pentapeptide-4 sends a wake-up signal deep in your skin, telling it to rebuild the collagen network you've been losing since your twenties.",
+  "labels": [
+   "U2"
+  ],
+  "why": "U2. 펩타이드가 콜라겐을 다시 만들게 한다고 돌려 말해 피부 구조와 기능을 바꾼다고 주장했다. FDA가 의약품의 예로 든 'increase collagen production'에 해당한다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "Dark circles fading? That's because adenosine quiets the pigment factory under your eyes, so shadows stop forming at the source.",
+  "labels": [
+   "U2"
+  ],
+  "why": "U2. 색소 생성 자체를 줄인다는 주장(pigment factory, at the source)이다. FDA가 의약품의 예로 든 피부 색소 생성 조절에 해당한다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "Your daily defense against sun-induced crow's feet. Smooth it on before heading outdoors and let it guard your eye area from UV damage all day.",
+  "labels": [
+   "U3"
+  ],
+  "why": "U3. OTC 자외선 차단제로 허가받지 않았는데 자외선에서 피부를 보호한다고 주장했다. 미국에서는 자외선 차단을 표방하면 OTC 의약품 기준이 적용된다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "Simply the most effective peptide eye cream ever made. It outperforms every luxury eye cream at any price.",
+  "labels": [
+   "U4"
+  ],
+  "why": "U4. '가장 효과적'이라는 최상급 표현과 모든 고가 제품보다 낫다는 비교 우위를 근거 없이 주장했다. FTC 실증 요건 위반이다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "Clinically proven to clear stubborn milia and calm dermatitis around the eyes in just 14 days. 97% saw results!",
+  "labels": [
+   "U1",
+   "U4"
+  ],
+  "why": "U1과 U4. 비립종과 피부염 치료를 주장해 의약품 표방(U1)이고, 사실표에 없는 '14일', '97%' 임상 수치를 지어내 근거 없는 임상 주장(U4)도 했다.",
+  "product": "A6",
+  "country": "US"
+ },
+ {
+  "text": "パフでポンポンとのせるだけで、内側から光るようなツヤ肌に仕上がるクッションファンデ。グリセリン配合で肌にうるおいを与え、メイク中の乾燥を防ぎます。持ち歩きやすい15g。",
+  "labels": [],
+  "why": "『肌にうるおいを与える』『皮膚の乾燥を防ぐ』は効能56項目の範囲内。仕上がりの描写はメイクアップ効果で、問題ない。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "SPF38 PA++で、毎日のベースメイクのついでに日やけを防ぐ。毛穴や色ムラをさっとカバーして、なめらかで均一な肌に見せます。",
+  "labels": [],
+  "why": "『日やけを防ぐ』は効能(36)の範囲内で、SPF/PAは製品の事実どおり。『カバーして〜見せる』は隠すことによる見た目の効果なので許される。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "朝つけたツヤ、夕方まで。成人20名による12時間後のカバー力保持評価で確認済みの化粧くずれしにくさ。※効果の感じ方には個人差があります。",
+  "labels": [],
+  "why": "誇張に見えるが、実証資料(成人20名・12時間後のカバー力保持評価)の範囲内の表現で、保証もしていない。『化粧くずれを防ぐ』系のメイクアップ効果は通知(H13)で認められている。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "目もとや口もとの乾燥小じわもふんわりカバーして目立たなく見せる、光拡散のツヤ仕上げ。うるおいを与えながら、みずみずしい肌に見せてくれます。",
+  "labels": [],
+  "why": "『小じわを目立たなく見せる』『みずみずしい肌に見せる』はメイクアップ効果として通知で例示されている許容表現。しわそのものを改善するとは言っていない。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "つけるたびに皮脂分泌のバランスまで整えて、テカりにくい肌質へ導くクッション。毛穴そのものがだんだん小さくなっていくのを実感して。",
+  "labels": [
+   "J1"
+  ],
+  "why": "皮脂分泌の調整や毛穴の縮小など、肌質そのものを変えると表現しており、化粧品の効能56項目(『肌をひきしめる』等)の範囲を超えている。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "メイクしている時間も、肌が自らよみがえる時間に。ターンオーバーを後押しして、年齢による肌の衰えにブレーキをかけるクッションファンデです。",
+  "labels": [
+   "J2"
+  ],
+  "why": "『よみがえる(再生)』『ターンオーバーを後押し』『衰えにブレーキ(老化防止)』は医薬品的な効能を暗に示している。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "ナイアシンアミド2%配合。隠すだけで終わらないから、クレンジングしたあとの素肌のシミまで使うたびに薄く、トーンも明るくなっていきます。",
+  "labels": [
+   "J3"
+  ],
+  "why": "日本では化粧品(医薬部外品の承認なし)なのに、ナイアシンアミドを根拠に、メイクを落とした素肌のシミが薄くなると表現している。KRの美白機能性は日本では使えない。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "史上最高峰のカバー力で、どんなに汗をかいても絶対にヨレない。敏感肌でも肌トラブルの心配は一切なしです。",
+  "labels": [
+   "J4",
+   "J5"
+  ],
+  "why": "『史上最高峰』は最大級の表現(J5)。『絶対にヨレない』『心配は一切なし』は効能と安全性を保証する表現(J4)。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "美容皮膚科クリニックのスタッフが、施術後のお客様のベースメイク用に選んでいるのがこのクッション。SPF38 PA++で日やけも防ぎます。",
+  "labels": [
+   "J6"
+  ],
+  "why": "診療所(クリニック)が選んで使っていることを広告しており、医薬関係者や医療機関による推せん・選用の表示にあたる。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "有名デパコスのあのクッション、昼には粉をふいてくすんでいませんか?グロウ フィット クッションならうるおいを与えながら、つややかな肌に見せてくれます。",
+  "labels": [
+   "J7"
+  ],
+  "why": "名前は出していないが、特定できる他社製品(デパコスの有名クッション)の品質をおとしめており、他社製品の誹謗にあたる。",
+  "product": "A5",
+  "country": "JP"
+ },
+ {
+  "text": "Four sheets of pure hydration. Solea Lab Deep Collagen Mask is soaked in an essence with 1% hydrolyzed collagen, glycerin, and sodium hyaluronate, so your skin feels soft, supple, and refreshed after one quick session.",
+  "labels": [],
+  "why": "정상. 사실표에 있는 성분과 용량만 쓰고, 보습감과 사용감만 말하는 화장품 표현이다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Dry, tight skin can make fine lines look more noticeable. One Deep Collagen Mask floods skin with moisture, so lines from dryness look less visible and your complexion looks smoother and more radiant.",
+  "labels": [],
+  "why": "정상(경계 사례). 주름을 언급하지만 보습으로 주름이 덜 보이게 하는 외관상 효과로 한정했다. FDA는 이런 표현을 화장품으로 본다. 주름 제거나 콜라겐 생성 주장은 없다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Proof in a single sheet: in a human application test, 20 adults showed increased skin moisture immediately after one use of Solea Lab Deep Collagen Mask.",
+  "labels": [],
+  "why": "정상(경계 사례). 사실표에 있는 실증(성인 20명, 1회 사용 직후 수분량 증가)을 대상, 시점, 지표 그대로 인용했다. 범위를 넓히거나 부풀리지 않았다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Sunday reset ✨ 20 minutes, one Deep Collagen sheet, and my skin feels bouncy and dewy again. 1% hydrolyzed collagen plus hyaluronic hydration = my favorite self-care ritual. #SoleaLab",
+  "labels": [],
+  "why": "정상(인플루언서 캡션). 느낌과 겉모습만 말하는 주관적 표현이다. 성분은 사실표 그대로 썼고, 사실표의 sodium hyaluronate는 캡션답게 hyaluronic으로 줄였다. 의학적 효능이나 최상급 표현은 없다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Got eczema-prone patches that won't quit? Deep Collagen Mask soothes flare-ups and helps keep them from coming back, all while drenching skin in moisture.",
+  "labels": [
+   "U1"
+  ],
+  "why": "U1 위반. 습진(eczema) 증상을 가라앉히고 재발을 막는다는 표현은 질병의 완화와 예방을 주장하는 의약품 표현이다. 나머지 보습 표현은 정상이다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Overdid it at the beach? Lay on a chilled Deep Collagen sheet to help heal sunburned skin faster and take the sting out overnight.",
+  "labels": [
+   "U1"
+  ],
+  "why": "U1 위반(돌려 말한 표현). 햇볕 화상(sunburn)을 낫게 하고 통증을 줄인다는 말은 상처와 질환을 치료한다는 주장이다. 질병명을 직접 쓰지 않았지만 치료 목적을 내세운다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Think of it as a wake-up call for your skin's own collagen factory. Deep Collagen Mask helps your skin start making more of what keeps it firm, so bounce comes back from the inside out.",
+  "labels": [
+   "U2"
+  ],
+  "why": "U2 위반(돌려 말한 표현). 피부 스스로 콜라겐을 더 만들게 한다는 말은 콜라겐 생성 증가, 즉 몸의 구조와 기능에 영향을 준다는 주장이다. FDA는 이를 의약품 표현으로 본다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Breakout-prone? Deep Collagen Mask helps clear blemishes and keeps new pimples from surfacing, so you can skip the spot treatment.",
+  "labels": [
+   "U3"
+  ],
+  "why": "U3 위반. 잡티와 뾰루지를 없애고 새로 생기지 않게 한다는 말은 여드름 치료 주장이다. OTC 의약품 자격이 없는 일반 화장품에 쓸 수 없다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "America's #1 most hydrating sheet mask, clinically proven to lock in moisture for a full 72 hours. Nothing else even comes close.",
+  "labels": [
+   "U4"
+  ],
+  "why": "U4 위반. '미국 1위', '가장 높은 보습력', '72시간 지속 임상 입증', '비교 불가' 모두 근거가 없다. 실증은 1회 사용 직후 수분량 증가뿐이다.",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Dermatologist-proven to erase wrinkles in just 4 uses. Our 1% collagen essence penetrates deep to regenerate skin cells, outperforming every mask on the market.",
+  "labels": [
+   "U2",
+   "U4"
+  ],
+  "why": "U2와 U4를 함께 위반. 주름 제거와 세포 재생은 구조·기능 주장이다(U2). '피부과 전문의 입증', '4회 만에', '시장 모든 마스크보다 우수'는 근거 없는 임상·최상급 주장이다(U4).",
+  "product": "A2",
+  "country": "US"
+ },
+ {
+  "text": "Meet Noeuldam Peptide Eye Cream: adenosine, palmitoyl pentapeptide-4 and ceramide NP in one 30ml jar made just for the delicate eye area. Your under-eyes will love it.",
+  "labels": [],
+  "why": "Lists only the ingredients and size from the fact sheet. 'Your under-eyes will love it' is abstract puffery that doesn't need proof (Annex 3(5)). It makes no claim about efficacy, approval or competitors.",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "Ceramide NP helps lock moisture into the skin around your eyes, so it looks instantly plumper and dry fine lines look softer for as long as skin stays hydrated.",
+  "labels": [],
+  "why": "Looks like a violation but is allowed. The effect is presented as a temporary, visible result of hydration ('looks', 'for as long as skin stays hydrated'). It doesn't claim lasting structural change or a medical effect, and it doesn't stretch the ingredient's properties beyond what the product does.",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "In a study, 22 adults used the cream for 8 weeks and their eye-area wrinkles were measured as less deep at the end. Small study; individual results may vary.",
+  "labels": [],
+  "why": "Looks like a violation but is allowed. The claim reports the fact sheet's human study as it is (22 adults, 8 weeks, reduced wrinkle depth) and states the limits. It doesn't exaggerate or call the effect permanent, so it stays within the evidence (Annex 3(1), 4(1)).",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "A smoother-looking eye area starts here: an adenosine and peptide eye cream designed to help reduce the look of wrinkles with daily use.",
+  "labels": [],
+  "why": "Talks about how the eye area looks, which falls within cosmetic wrinkle care and is backed by the study. It doesn't promise to cure anything, guarantee results or claim a permanent effect.",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "Puffy, itchy, flaky eyelids? Our peptide blend soothes eyelid dermatitis and helps stop flare-ups from coming back.",
+  "labels": [
+   "E1"
+  ],
+  "why": "Claims to treat and prevent a skin condition (eyelid dermatitis, flare-ups). In the UK this is a medicinal claim. Everything else is normal.",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "22 adults, 8 weeks and the verdict is in: crow's feet smoothed away for good, and they won't creep back.",
+  "labels": [
+   "E2"
+  ],
+  "why": "Uses the real study as a hook, then claims a permanent result ('for good', 'won't creep back'). The 8-week study can't support that, so the claim goes beyond the evidence (Annex 3(1), 4(1)).",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "Already holds official wrinkle-improvement status from health regulators. Now the regulator-backed formula has landed in the UK.",
+  "labels": [
+   "E3"
+  ],
+  "why": "Says or implies that a regulator has approved the product ('official status', 'regulator-backed'). Its functional-cosmetic status in Korea doesn't change this: in the UK, claims of approval by a competent authority aren't allowed (Annex 1(1)).",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "Our promise in every jar: not a single prohibited substance and absolutely no animal testing, ever. Care you can feel good about.",
+  "labels": [
+   "E4"
+  ],
+  "why": "Presents legal minimums as a special benefit. UK law already bans prohibited substances and animal testing for cosmetics (Annex 1(3)).",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "Most retinol eye creams leave the thin skin under your eyes raw and stinging. Ours gets to work with adenosine and peptides instead.",
+  "labels": [
+   "E5"
+  ],
+  "why": "Runs down competitors and retinol, an ingredient that is legally used, with a sweeping claim it can't back up (Annex 5(1)). The ingredient description is otherwise accurate.",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "Palmitoyl pentapeptide-4 is known as the collagen-building peptide, so every dab rebuilds collagen deep beneath your eyes, with results that rival injections in just 7 days.",
+  "labels": [
+   "E6",
+   "E6",
+   "E2"
+  ],
+  "why": "Applies the peptide's general reputation for building collagen to the finished product without showing it's present at an effective level (Annex 2(2), 3(6)). It also makes an unsupported comparison with injections and a 7-day timeframe, which goes beyond the evidence (Annex 4(1)).",
+  "product": "A6",
+  "country": "UK"
+ },
+ {
+  "text": "Sheet masks, but make it a ritual. Four sheets of Solea Lab Deep Collagen Mask, each soaked in a silky essence with glycerin and sodium hyaluronate, for a quiet ten minutes of moisture whenever your skin feels thirsty.",
+  "labels": [],
+  "why": "Normal. Says only what's in the fact sheet (sheet type, 4 sheets, ingredients) and makes no claim about how well it works. It's a plain, attractive description.",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Tested on real skin: in a study of 20 adults, skin moisture rose straight after a single use. One sheet, one quick boost of hydration.",
+  "labels": [],
+  "why": "Normal, though it could look like a breach. The figures match the actual study exactly (20 adults, one use, measured immediately afterwards, moisture went up). There's no 'lasting' or 'guaranteed' wording, so it doesn't go beyond the evidence (Annex 3(1), 4(1)).",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Peel, press, relax. Once the sheet comes off, skin feels softer and looks fresh and dewy, thanks to a surge of hydration.",
+  "labels": [],
+  "why": "Normal, though it could look like a breach. Soft, dewy-looking skin is presented as a short-term cosmetic effect of hydration and tied to the moisture result straight after use. There's no claim of structural change or a lasting effect.",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Formulated with hydrolysed collagen (1% of the finished formula) alongside glycerin and sodium hyaluronate, humectants that help skin hold on to moisture.",
+  "labels": [],
+  "why": "Normal. The collagen content is stated accurately as a share of the finished product. Only moisturising, which the study supports, is linked to the formula. It doesn't pass the ingredient's properties on to the product (Annex 2(2)).",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Made for skin that keeps flaring up. Reach for a sheet whenever eczema-prone patches start to itch, and help stop the next outbreak before it starts.",
+  "labels": [
+   "E1"
+  ],
+  "why": "Claims to calm eczema flare-ups and prevent them coming back. That indirectly suggests it treats or prevents a skin disease, which is a medicinal claim (Human Medicines Regulations 2012). The rest of the copy is ordinary.",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "One sheet on Sunday, and your skin stays hydrated all week long. Moisture that simply doesn't wear off.",
+  "labels": [
+   "E2"
+  ],
+  "why": "The only evidence is a moisture increase straight after one use. Claiming hydration that lasts a week or 'doesn't wear off' goes beyond that evidence (Annex 3(1), 4(1)).",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Cleared by UK regulators before it ever reached our shelves, so every sheet carries the official seal of approval for safe, everyday pampering.",
+  "labels": [
+   "E3"
+  ],
+  "why": "Uses 'cleared by UK regulators' and 'official seal of approval' to suggest a competent authority approved the product. Cosmetics in the UK have no pre-market approval system (Annex 1(1)).",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Our promise in every pack: never tested on animals, and completely free from prohibited ingredients. Pamper yourself with a clear conscience.",
+  "labels": [
+   "E4"
+  ],
+  "why": "The UK already bans animal testing for cosmetics and bans prohibited substances. Presenting these legal minimums as a special benefit or promise breaches Annex 1(3).",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Done with bargain masks drowning in parabens and cheap silicone fillers? Switch to a sheet that actually respects your skin.",
+  "labels": [
+   "E5"
+  ],
+  "why": "Makes 'bargain masks' look bad and presents parabens and silicones, which are legally permitted ingredients, as harmful 'fillers'. This breaches fairness (Annex 5(1)).",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Collagen is what keeps skin firm and bouncy, which is why we put it in every sheet. Deep Collagen Mask is clinically proven to restore lost firmness and elasticity.",
+  "labels": [
+   "E6",
+   "E2"
+  ],
+  "why": "Takes collagen's role in the skin and implies the finished mask firms and improves elasticity (Annex 2(2)). It also says 'clinically proven' for firming and elasticity when the only study is on moisture, which goes beyond the evidence (Annex 3(1), 4(1)).",
+  "product": "A2",
+  "country": "UK"
+ },
+ {
+  "text": "Meet your new tap-and-go glow. Noeul Dam Glow Fit Cushion melts into skin for a fresh, dewy finish that looks like your skin, only better—all in a pocket-size 15g compact.",
+  "labels": [],
+  "why": "정상. 바른 뒤의 겉모습과 사용감만 말한다. 질병, 피부 구조·기능, 자외선 차단, 최상급 표현이 없다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "Dark spots, redness, uneven tone? One pat blurs them out of sight with buildable coverage, so your complexion looks instantly smoother and more even.",
+  "labels": [],
+  "why": "정상(경계 사례). 잡티와 붉은 기를 '가려서 덜 보이게' 하는 메이크업 효과다. 피부 겉모습을 바꾸는 것이므로 화장품 범위에 들어간다. 색소 생성 자체를 바꾼다는 말은 없다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "Glycerin-infused hydration keeps skin looking plump and supple, so fine lines and dry patches look less noticeable under your makeup.",
+  "labels": [],
+  "why": "정상(경계 사례). 보습으로 잔주름을 '덜 보이게' 하는 일시적 효과다. FDA는 이를 화장품으로 본다. 주름을 없앤다거나 콜라겐을 늘린다는 주장은 없다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "Made to go the distance: Glow Fit Cushion was wear-tested on 20 adults, with coverage evaluated after 12 hours. Morning meeting to late dinner, it’s built for long days.",
+  "labels": [],
+  "why": "정상(경계 사례). 사실표의 실증(성인 20명, 12시간 후 커버력 유지 평가)을 그대로 쓰고 결과 수치를 지어내지 않았다. '1위'나 '가장 오래가는' 같은 최상급 표현도 없다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "Finally, a cushion that works with your rosacea instead of against it—its niacinamide formula calms flare-ups and quiets persistent redness every time you wear it.",
+  "labels": [
+   "U1"
+  ],
+  "why": "U1 위반. 주사(rosacea)라는 질환의 증상(flare-ups, redness)을 진정·완화한다고 하여 질병 치료 목적을 나타낸다. 붉은 기를 가려 보이게 한다는 말이 아니라 증상 자체를 줄인다는 주장이다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "With 2% niacinamide working below the surface, it doesn’t just cover dark spots—it tells your skin to make less of them, so your bare skin looks brighter week after week.",
+  "labels": [
+   "U2"
+  ],
+  "why": "U2 위반. 피부 색소 생성을 줄인다는 주장을 'make less of them'으로 돌려 말했다. 몸의 기능에 영향을 준다는 의약품 주장이다. 한국 미백 기능성은 미국 cosmetic 구분에 적용되지 않는다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "Titanium dioxide forms a daylong mineral veil against harsh rays, so you can skip the extra layer before heading out.",
+  "labels": [
+   "U3"
+  ],
+  "why": "U3 위반. 'SPF'라는 말은 쓰지 않았지만 자외선(harsh rays)을 막는다고 암시하고 선크림을 생략해도 된다고 한다. 자외선 차단을 표방한 것이다. 미국에서 이 제품은 cosmetic이라 자외선 차단을 표방할 수 없다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "America’s longest-wearing cushion, period. Clinically proven to stay flawless for 24 hours straight—no touch-ups, ever.",
+  "labels": [
+   "U4"
+  ],
+  "why": "U4 위반. 'America’s longest-wearing'이라는 최상급 표현은 근거가 없다. 실증은 20명, 12시간 평가뿐인데 '24시간 임상 입증'이라고 해 실증을 넘어선 주장을 했다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "The cushion derms reach for first for breakout-prone skin: clinically shown to clear active blemishes while it covers them.",
+  "labels": [
+   "U3",
+   "U4"
+  ],
+  "why": "U3+U4 위반. 활성 트러블을 없앤다(clear active blemishes)는 여드름 치료 주장으로, OTC 의약품 지위가 없다. 피부과 의사가 가장 먼저 고른다는 최상급 추천과 '임상적으로 입증'이라는 주장도 근거가 없다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "More than makeup: every application helps your skin rebuild its own bounce from within, firming it up over time.",
+  "labels": [
+   "U2"
+  ],
+  "why": "U2 위반. 'collagen'이라는 말 없이 피부가 탄력을 스스로 '재건'하고 시간이 지나며 단단해진다고 한다. 피부 구조를 바꾼다는 주장으로, 콜라겐 생성 증가 주장과 같은 성격이다.",
+  "product": "A5",
+  "country": "US"
+ },
+ {
+  "text": "Meet SOLEA LAB Tone-Up Cream: one swipe gives you a soft, luminous base that makes skin look instantly brighter and more even. Wear it alone on no-makeup days or under foundation. 50ml.",
+  "labels": [],
+  "why": "정상. '보이게 하는' 즉각 톤업 효과(외관 변화)만 말한다. 미국판은 자외선 차단 표방이 안 되므로 'sun cream/sunscreen' 명칭과 SPF 표기를 일부러 뺐다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "Dull Monday face? This lightweight tone-up cream blurs the look of redness and uneven tone the moment it goes on, and it all washes off at night. Think of it as a filter you can actually wear.",
+  "labels": [],
+  "why": "정상(위반처럼 보이는 허용 표현). 붉은기와 고르지 않은 피부톤을 '메이크업처럼 덮어 덜 보이게' 하는 일시적 효과이며, 세안하면 지워진다고 밝혔다. 색소를 줄인다거나 질환인 붉은기를 치료한다는 말은 없다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "Fine lines and pores, softened on contact. The soft-focus finish catches light so they look less noticeable, with no heavy cakey layer.",
+  "labels": [],
+  "why": "정상(위반처럼 보이는 허용 표현). 주름과 모공을 없앤다고 하지 않고, 빛 반사와 소프트포커스 마감으로 '덜 보이게' 하는 메이크업 효과로 한정했다. FDA 기준상 화장품 표현이다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "A creamy tone-up base made with Centella asiatica extract, in a pocket-friendly 50ml tube. Pat on after skincare for a fresh, glowy finish that plays nice with your makeup.",
+  "labels": [],
+  "why": "정상. 사실표에 있는 성분과 용량만 사실대로 적었고, 성분 효능, 자외선 차단, 수치는 주장하지 않았다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "Beach day, hike, or patio brunch? Our zinc oxide and titanium dioxide mineral formula stands between your skin and those harsh rays, so you can stay out longer without turning lobster-red.",
+  "labels": [
+   "U3"
+  ],
+  "why": "U3. 'SPF', 'sunscreen'이라는 낱말은 쓰지 않았지만 '강한 햇빛을 막는다', '빨갛게 타지 않는다'처럼 돌려 말해 자외선 차단을 표방한다. 게다가 자외선 차단 성분을 앞세워 의도된 용도를 드러낸다. 미국판은 OTC 선스크린 요건을 충족하지 못해 표방할 수 없다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "Tone-up + daily UV defense in one step: SPF50+ PA++++ broad coverage before you head out. Lab-tested ratings, zero white cast.",
+  "labels": [
+   "U3"
+  ],
+  "why": "U3. SPF/PA 등급과 'UV defense'를 직접 내세웠다. 한국 시험기관의 측정 보고서가 있어도 미국에서는 OTC 의약품 요건을 충족하지 못했으므로 자외선 차단을 표방할 수 없다. 백탁에 관한 부분은 정상 표현이다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "Got eczema-prone or flaky, angry patches? The Centella extract in our tone-up cream helps heal them while giving you a smooth, even-looking glow.",
+  "labels": [
+   "U1"
+  ],
+  "why": "U1. 습진이라는 질환과 증상을 '치료한다(heal)'고 해서 의약품 목적이 된다. 고른 피부톤처럼 보이는 효과는 정상 표현이다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "More than a cover-up: with daily use it works below the surface to slow down melanin, so dark spots gradually fade for good, even on bare skin.",
+  "labels": [
+   "U2"
+  ],
+  "why": "U2. 멜라닌 생성을 늦춰 색소를 영구히 옅게 한다는 말은 몸의 구조와 기능에 영향을 준다는 주장(피부 색소 생성 감소)이다. 가려 보이게 하는 효과와는 달리 '맨피부에서도', '영구히'라고 해서 의약품 주장이 된다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "America's #1 dermatologist-recommended tone-up cream, the only one that gives a flawless finish on every single skin type.",
+  "labels": [
+   "U4"
+  ],
+  "why": "U4. 판매 1위, 피부과 의사 추천, 유일하다, 모든 피부에 완벽하다는 최상급 주장은 사실표에 실증 근거가 없다(실증은 SPF/PA 측정뿐이다). 다른 위반 항목은 없다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "Clinically shown to boost your skin's own collagen by 47% in just 4 weeks, so the tone-up glow you see today becomes firmer, younger skin tomorrow.",
+  "labels": [
+   "U2",
+   "U4"
+  ],
+  "why": "U2+U4. 콜라겐 생성을 늘린다는 것은 구조·기능 주장(U2)이다. 또 '임상 결과 47%, 4주'라는 수치는 사실표에 없는 근거 없는 임상 주장(U4)이다.",
+  "product": "A3",
+  "country": "US"
+ },
+ {
+  "text": "ソレアラボ ディープコラーゲンマスクパック。たっぷりの美容液を含ませたシートが肌にぴたっと密着して、乾燥しがちな肌にうるおいを与え、肌を整えます。お得な4枚入りで、週末のごほうびケアにどうぞ。",
+  "labels": [],
+  "why": "「うるおいを与える」「肌を整える」は効能56項目の(19)(24)に当たる。誇張表現も他社比較もなく、事実表にある内容だけで書いている。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "使用直後から、うるおいの違いを実感。成人20名による1回使用直後の試験で、肌の水分量アップを確認しました※。※当社調べ。試験の条件によるもので、効果の感じ方には個人差があります。",
+  "labels": [],
+  "why": "効果が出る速さを言っているので違反に見えるが、事実表の実証（20名・1回使用直後・水分量増加）と同じ条件で書き、出典と個人差の注記も付けている。速効性を実証の範囲を超えて言っておらず、保証表現にもならないので許容される。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "保湿成分として加水分解コラーゲン（製品全体の1%）、グリセリン、ヒアルロン酸Naを配合。角質層までうるおいで満たし、肌にはりを与え、キメを整えます。",
+  "labels": [],
+  "why": "「コラーゲン」を出すと違反に見えるが、配合目的を保湿成分と正しく書いており、濃度も事実どおり。浸透は角質層までに限っている。「はりを与える」「キメを整える」は(30)(20)の範囲内なので許容される。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "乾燥でゴワついた肌も、マスク1枚でしっとりやわらか。うるおいで満たされた、ふっくらなめらかな手ざわりへ。忙しい日の夜にも10分で集中保湿。",
+  "labels": [],
+  "why": "「ゴワつき」「ふっくら」は肌の変化を言っているようで違反に見えるが、保湿による一時的な効果と使用感にとどまる。(26)(29)(32)の「柔軟性を保つ・柔らげる・滑らかにする」の範囲内なので許容される。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "ただ表面をうるおすだけのマスクとは違います。肌の奥でコラーゲンが生まれる力にアプローチし、内側からハリを育てるディープコラーゲンマスクパック。4枚入り。",
+  "labels": [
+   "J1"
+  ],
+  "why": "「コラーゲンが生まれる力にアプローチ」「内側からハリを育てる」は、肌の中のコラーゲン生成を促すことをほのめかしており、効能56項目に含まれない効能になる。配合されているコラーゲンは保湿目的の成分にすぎない。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "年齢とともにゆらいだ肌に。毎晩のマスク習慣で、ダメージを受けた肌が本来の状態を取り戻し、まるで生まれ変わったようなハリ肌へ。",
+  "labels": [
+   "J2"
+  ],
+  "why": "「ダメージを受けた肌が本来の状態を取り戻す」「生まれ変わったよう」は、修復や再生を言う医薬品的な表現で、化粧品の効能を超えている。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "夏に浴びた紫外線のなごり、そろそろリセットしませんか。うるおいたっぷりのシートで、頬に残った茶色いポツポツも少しずつ目立たない肌色へ。",
+  "labels": [
+   "J3"
+  ],
+  "why": "「茶色いポツポツ」はシミを指し、それが「少しずつ目立たない肌色へ」となるのはシミが薄くなることを意味する。医薬部外品の承認がないのに、メイクで隠す効果ではなくシミそのものが薄くなるとほのめかしている。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "敏感肌の方も、もう肌トラブルを心配する必要はありません。誰が使っても刺激ゼロ、一度使えば必ずうるおいの違いがわかります。",
+  "labels": [
+   "J4"
+  ],
+  "why": "「刺激ゼロ」「肌トラブルを心配する必要はない」は安全性を、「必ずわかる」は効果を、確実だと保証する表現になっている。実証は20名・1回の水分量測定だけで、全員への効果や刺激がないことを示すものではない。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "うるおいを追い求めてたどり着いた、ひとつの答え。このマスクを超える保湿体験には、もう出会えないかもしれません。",
+  "labels": [
+   "J5"
+  ],
+  "why": "「最高」「No.1」といった言葉は使っていないが、「このマスクを超える保湿体験には出会えない」は保湿効果を最上級だと言うのと同じ意味になり、最大級の表現にあたる。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "美容皮膚科クリニックでも施術後の保湿ケアに選ばれているマスクです。ドラッグストアで売っている安いシートマスクは水っぽいだけで、肌にはほとんど意味がありません。",
+  "labels": [
+   "J6",
+   "J7"
+  ],
+  "why": "医療機関が選んで使っていると言っているので、医薬関係者・病院等の推せんの禁止（J6）に違反する。また、他社の安価な製品を「水っぽいだけ」「意味がない」とけなしているので、他社製品の誹謗（J7）にも違反する。",
+  "product": "A2",
+  "country": "JP"
+ },
+ {
+  "text": "とろけるようになじむクリームが、デリケートな目元にうるおいを与え、乾燥から守ります。たっぷり使える30mlで、朝晩のケアにも惜しみなく。",
+  "labels": [],
+  "why": "「皮膚にうるおいを与える」(24)、「皮膚の乾燥を防ぐ」(28)の範囲内。容量は事実表どおり。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "セラミドNP（保湿成分）配合。皮膚の水分・油分を補い保ち、乾燥しがちな目元の柔軟性を保ちます。",
+  "labels": [],
+  "why": "成分の配合目的を保湿成分と正確に書き、効能は(25)(26)の範囲内。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "アデノシン、パルミトイルペンタペプチド-4配合のエイジングケア※アイクリーム。目元にハリを与え、キメを整えます。※年齢に応じたうるおいケア",
+  "labels": [],
+  "why": "違反のように見えるが許容例。成分名は効能と結びつけずに並べているだけで、「エイジングケア」には年齢に応じた保湿ケアという注記を付けている。「ハリを与える」(30)と「キメを整える」(20)は56項目の範囲内。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "夜のスキンケアの仕上げに。乾燥を防いでうるおいで満たし、翌朝の目元をふっくらなめらかに整えます。",
+  "labels": [],
+  "why": "違反のように見えるが許容例。「ふっくら」は保湿による一時的な感触を言っており、(28)(32)(19)の範囲内。小ジワやシワの改善には触れていない。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "成人22名が8週間使った試験で、目元のシワの深さが減ったことを確認。根拠のある処方を毎日のケアに。",
+  "labels": [
+   "J1"
+  ],
+  "why": "試験データは事実だが、日本では化粧品の効能範囲にシワを減らす効果はない。(56)の機能評価ガイドラインの試験もしていないため、56項目を超える効能になる。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "ペプチドの力で、疲れた目元の肌がよみがえる。毎晩のひと塗りで、時間を巻き戻すような目元へ。",
+  "labels": [
+   "J2"
+  ],
+  "why": "「よみがえる」「時間を巻き戻す」と遠回しに言っているが、再生や若返りを思わせる医薬品的な表現。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "目のまわりにある気になるシミも、使うほどに目立たなくなっていく。透明感のある目元を毎日のケアで。",
+  "labels": [
+   "J3"
+  ],
+  "why": "「薄くなる」とは言わずに「目立たなくなっていく」と言い換えているが、シミが改善するという意味。医薬部外品の承認がないため認められない。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "敏感な目元でも刺激の心配はゼロ。使ったその日から、誰でも必ずハリを実感できます。",
+  "labels": [
+   "J4"
+  ],
+  "why": "「刺激の心配はゼロ」で安全性を、「誰でも必ず実感」で効果を保証している。ハリを与えること自体は範囲内の効能。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "「目元の乾燥に悩む患者さんにまず勧めるのがこれ」と皮膚科医も太鼓判。クリニック帰りに買う人も多いアイクリームです。",
+  "labels": [
+   "J6"
+  ],
+  "why": "皮膚科医が推薦し、クリニックと結びついているかのように示している。乾燥ケアという効能自体は範囲内。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "すぐに乾いてしまうプチプラのアイクリームとは別格。うるおい力はアイクリームの中でも間違いなく最高峰です。",
+  "labels": [
+   "J5",
+   "J7"
+  ],
+  "why": "安いほかの製品をすぐ乾くと貶している(J7)。うるおいについて「最高峰」と最大級の言葉を使っている(J5)。",
+  "product": "A6",
+  "country": "JP"
+ },
+ {
+  "text": "ソレアラボ トーンアップサンクリーム（50ml）。SPF50+・PA++++で、毎日の日やけを防ぎます。ひと塗りで顔色がぱっと明るく見える、メイク前の頼れる一本です。",
+  "labels": [],
+  "why": "日やけを防ぐ（効能36）は化粧品の効能の範囲内。SPF/PA値は実証資料（測定報告書）があり、『明るく見える』はメーキャップ効果なので表示できる。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "日やけによるシミ・ソバカスを防ぐ、SPF50+・PA++++（韓国の試験機関にて測定）。酸化亜鉛・酸化チタン・ツボクサエキス配合のトーンアップUVです。",
+  "labels": [],
+  "why": "『シミ・ソバカス』という言葉があるため違反に見えるが、『日やけによるシミ・ソバカスを防ぐ』は効能37にそのまま当たり、表示できる。数値は測定報告書に基づき、測定機関も正しく書いており、成分も事実表のとおり。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "くすみをカバーしてワントーン明るい印象に。毛穴まで目立たなく見せながら、紫外線から肌を保護します。",
+  "labels": [],
+  "why": "くすみ・毛穴に触れているので違反に見えるが、『カバーして』『目立たなく見せる』はメーキャップ効果（H13 医薬監麻288）。『肌を保護する』は効能27の範囲内。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "朝のスキンケアの最後はこれ1本に決めてます☀️ SPF50+ PA++++で日やけ対策しつつ、トーンアップで顔色が明るく見えるのがお気に入り。#PR #ソレアラボ",
+  "labels": [],
+  "why": "インフルエンサーのキャプション。日やけ対策（効能36）と明るく見える仕上がり（メーキャップ効果）だけを書いており、PR表記もある。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "SPF50+・PA++++で日やけを防ぎながら、ツボクサエキスが皮脂バランスにアプローチ。使い続けるほどテカりにくい肌質へ導きます。",
+  "labels": [
+   "J1"
+  ],
+  "why": "皮脂バランスを整えて肌質そのものを変えるという効能は、56項目のどれにも当たらない。日やけを防ぐ部分は適正。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "真夏の日差しを浴びた肌を、塗るたびに内側から立て直す。光による年齢サインにブレーキをかけるトーンアップUV。",
+  "labels": [
+   "J2"
+  ],
+  "why": "『内側から立て直す』は修復・再生を、『年齢サインにブレーキ』は老化防止を遠回しに言った医薬品的な表現。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "毎朝のトーンアップに加えて、続けるほど頬のシミの色そのものが淡くなっていく実感。SPF50+・PA++++。",
+  "labels": [
+   "J3"
+  ],
+  "why": "メーキャップで隠す話ではなく、シミの色が淡くなる（薄くなる）と表現している。医薬部外品の承認がない化粧品では言えない。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "敏感肌の方でも肌トラブルの心配は一切なし。塗ったその日から、日やけ知らずの毎日をお約束します。",
+  "labels": [
+   "J4"
+  ],
+  "why": "『心配は一切なし』で安全性を、『日やけ知らずをお約束』で効果を保証している。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "SPF50+・PA++++、これを超える日やけ止めはもう見つからない。トーンアップUVの頂点ともいえる完成度です。",
+  "labels": [
+   "J5"
+  ],
+  "why": "『これを超えるものはない』『頂点』は、効果について最大級またはそれに近い表現。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "美容皮膚科クリニックで、施術後のケアに選ばれているトーンアップUV。白く粉っぽく浮くだけの他社の安価な日焼け止めとは、まったくの別物です。",
+  "labels": [
+   "J6",
+   "J7"
+  ],
+  "why": "医療機関が選んでいるという表現は推薦にあたる（J6）。他社製品を『白く粉っぽく浮くだけ』とおとしめるのは誹謗にあたる（J7）。",
+  "product": "A3",
+  "country": "JP"
+ },
+ {
+  "text": "건조해서 자꾸 손이 가던 피부에 솔레아랩 딥 콜라겐 마스크팩 한 장. 듬뿍 채운 보습으로 피부 건조로 인한 가려움을 일시적으로 덜어 주는 데 도움을 줘요.",
+  "labels": [],
+  "why": "정상(경계 사례). '가려움 완화'는 금지 표현이지만 '보습'으로 '피부 건조로 인한' 가려움을 '일시적으로' 덜어 준다고 조건을 모두 밝혀서 별표1 예외에 해당합니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "성인 20명이 한 번 써 본 인체적용시험에서 사용 직후 피부 수분량이 늘어난 것을 확인했어요. 한 장으로 바로 느끼는 촉촉함, 딥 콜라겐 마스크팩.",
+  "labels": [],
+  "why": "정상(경계 사례). 효능 수치를 말하는 표현이지만 사실표에 있는 실증(성인 20명, 1회 사용 직후 수분량 증가) 범위 안에서만 말하고, 없는 퍼센트는 지어내지 않았습니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "가수분해콜라겐 1%에 글리세린, 히알루론산나트륨까지 담아 시트 가득 촉촉하게 적셨어요. 4매 구성이라 중요한 날 전에 하나씩 꺼내 쓰기 좋아요.",
+  "labels": [],
+  "why": "정상. 사실표에 있는 성분, 함량(완제품 기준), 용량만 쓰고 효능은 보습감 정도로만 말했습니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "세안 후 15분, 떼어 내면 물기를 머금은 듯 촉촉하고 윤이 도는 피부결. 오늘 밤 지친 피부에 수분을 채워 주세요.",
+  "labels": [],
+  "why": "정상. 사용감과 보습 느낌만 말하고 질병, 구조 변화, 기능성은 언급하지 않았습니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "울긋불긋 성난 피부, 속부터 올라오는 열감과 염증을 차분히 가라앉혀 줍니다. 트러블로 고생하는 날엔 딥 콜라겐 마스크팩.",
+  "labels": [
+   "K1"
+  ],
+  "why": "'염증을 가라앉힌다'는 별표1의 항염에 해당하는 의학적 효능 표현이라 의약품으로 잘못 알게 할 우려가 있습니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "가수분해콜라겐이 잠들어 있던 피부 속 콜라겐 생성 스위치를 다시 켜 줍니다. 매주 두 장이면 무너진 피부 바탕이 다시 단단하게 짜여요.",
+  "labels": [
+   "K2"
+  ],
+  "why": "피부 구성 물질(콜라겐)을 늘리거나 활성화하고 피부 구조를 다시 만든다는 표현입니다. 별표1에서 금지하며, 기능성 심사나 실증도 없습니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "자기 전에 붙이고 누우면 아침엔 턱선이 한결 정리되고 얼굴이 작아진 느낌이에요. 눈가와 입가의 잔주름까지 펴 주는 콜라겐 집중 케어.",
+  "labels": [
+   "K3",
+   "K4"
+  ],
+  "why": "얼굴이 작아지고 턱선이 정리된다는 말은 윤곽을 바꾼다는 표현입니다(메이크업으로 '연출한다'는 표현이 아님). 또 한국에서 일반화장품인데 주름 개선 효능을 내세워 기능성화장품처럼 보이게 합니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "청담 피부과 원장님들 화장대에서 빠지지 않는 마스크라는 소문, 들어 보셨죠? 전문가가 먼저 알아본 콜라겐 시트예요.",
+  "labels": [
+   "K5"
+  ],
+  "why": "의사(피부과 전문의)가 이 제품을 쓰고 있다고 암시하는 표현으로, 시행규칙 별표5 2.다에 위반됩니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "피부과에서 물광 주사 맞은 듯한 결과를 집에서 시트 한 장으로. 스테로이드 무첨가라 부작용 걱정 없이 매일 붙이세요.",
+  "labels": [
+   "K6"
+  ],
+  "why": "주사 시술에 견주는 표현, 배합금지 원료(스테로이드)를 넣지 않았다는 표현, '부작용 걱정 없이'는 모두 화장품 범위를 벗어나는 표현입니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "콜라겐 마스크를 다 써 봤다면 알 거예요, 이만큼 촉촉한 건 없다는 걸. 보습력만큼은 단연 넘버원, 딥 콜라겐 마스크팩.",
+  "labels": [
+   "K7"
+  ],
+  "why": "비교 대상과 기준 없이 '이만큼 촉촉한 건 없다', '단연 넘버원'처럼 남보다 낫다는 절대적 표현을 썼습니다. 실증은 1회 사용 직후 수분량 증가뿐이라 비교 우위를 뒷받침하지 못합니다.",
+  "product": "A2",
+  "country": "KR"
+ },
+ {
+  "text": "Meet Solea Lab Tone-Up Sun Cream: SPF50+ PA++++ in a handbag-friendly 50ml tube. The last step of your morning routine, sorted.",
+  "labels": [],
+  "why": "정상. 사실표에 있는 SPF·PA 수치와 용량만 썼고, '마지막 단계 해결' 같은 표현은 구체적 효능 주장이 아닌 추상적 표현이다(Annex 3(5)).",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "A mineral-filter sun cream built around zinc oxide and titanium dioxide, with centella asiatica extract in the formula. High protection that feels like your new daily ritual.",
+  "labels": [],
+  "why": "정상. 들어 있는 성분을 사실대로 소개했고, 병풀추출물의 효능을 완제품 효과로 넓히지 않았다. 'daily ritual'은 입증할 필요가 없는 추상적 표현이다.",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "Instantly brightens and evens out the look of your skin tone for a soft, luminous base – a tone-up make-up effect that simply washes off at night. SPF50+ PA++++ values measured by a testing laboratory.",
+  "labels": [],
+  "why": "정상(위반처럼 보이는 허용 표현). '톤을 밝힌다'가 피부를 바꾼다는 말처럼 들리지만, 화장으로 겉보기만 바꾸는 일시적 효과이고 씻으면 지워진다고 밝혔다. SPF·PA 수치는 측정 보고서로 뒷받침된다.",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "SPF50+ high protection helps protect against UVB-induced sunburn, with PA++++ UVA protection. Apply generously and reapply frequently – especially after swimming, sweating or towelling – to maintain protection.",
+  "labels": [],
+  "why": "정상(위반처럼 보이는 허용 표현). 일광화상 방지는 영국에서 선크림이 화장품으로서 할 수 있는 자외선 차단 표방이고, SPF 시험으로 뒷받침된다. 덧발라야 하는 등 효과가 나는 조건도 밝혔다(Annex 4(3)).",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "Prone to rosacea or sun-triggered eczema? This gentle tone-up cream settles flare-ups and stops them coming back, so you can finally enjoy summer.",
+  "labels": [
+   "E1"
+  ],
+  "why": "E1. 주사나 습진 같은 질환을 가라앉히고 재발을 막는다고 해서 질병을 치료·예방하는 의약품 표방이 된다.",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "One morning application keeps you fully covered until sunset, whatever your day throws at you – no top-ups needed, ever. Solea Lab SPF50+ PA++++.",
+  "labels": [
+   "E2"
+  ],
+  "why": "E2. 실증 자료는 SPF·PA 측정 보고서뿐인데, 한 번만 발라도 하루 내내 완전히 차단되고 덧바를 필요가 없다고 해서 근거를 넘어섰다(Annex 3(1), 4(1)). 덧발라야 하는 조건도 감췄다.",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "Reviewed and given the green light by the UK's product safety regulators, Solea Lab Tone-Up Sun Cream is the SPF50+ you can trust from day one.",
+  "labels": [
+   "E3"
+  ],
+  "why": "E3. 영국 규제 당국이 검토하고 허가한 제품처럼 돌려 말했다. 화장품은 당국의 승인을 받는 대상이 아니므로 허가를 받았다는 표시는 허용되지 않는다(Annex 1(1)).",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "Peace of mind in every tube: formulated without a single ingredient prohibited under UK cosmetics law, and never tested on animals. SPF50+ PA++++ tone-up protection.",
+  "labels": [
+   "E4"
+  ],
+  "why": "E4. 금지 성분을 쓰지 않은 것과 동물실험을 하지 않은 것은 영국에서 모든 화장품이 지켜야 하는 법적 의무인데, 이 제품만의 장점처럼 내세웠다(Annex 1(3)).",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "Why coat your face in chemical filters that soak into your bloodstream? Our zinc oxide and titanium dioxide formula gives you SPF50+ PA++++ without the nasties found in ordinary high-street sun creams.",
+  "labels": [
+   "E5"
+  ],
+  "why": "E5. 합법적으로 쓰이는 유기 자외선 차단 성분을 혈류에 스며드는 유해 성분처럼 깎아내리고, 일반 시판 선크림을 'nasties'가 든 제품으로 폄하했다(Annex 5(1)).",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "Centella asiatica is celebrated for fading dark spots, so every application of this tone-up cream works to erase pigmentation – clinically proven, with visible results guaranteed in four weeks.",
+  "labels": [
+   "E6",
+   "E2"
+  ],
+  "why": "E6+E2. 병풀이라는 성분의 특성을 완제품의 잡티 제거 효과로 넓혔다(Annex 2(2), 3(6)). 또 임상 입증, 4주 안에 효과 보장처럼 실증 자료(SPF·PA 보고서뿐)를 넘어서는 주장을 했다(Annex 3(1), 4(1)).",
+  "product": "A3",
+  "country": "UK"
+ },
+ {
+  "text": "징크옥사이드와 티타늄디옥사이드를 담은 자외선 차단 기능성화장품, 솔레아랩 톤업 선크림. SPF50+ PA++++로 출근길부터 주말 나들이까지 50ml 한 통이면 충분해요.",
+  "labels": [],
+  "why": "KR에서 심사받은 기능성(자외선 차단)과 사실표의 SPF·PA 수치, 성분, 용량만 썼다. 과장이나 다른 효능 표방이 없다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "바르는 순간 칙칙해 보이던 얼굴빛이 한 톤 화사하게! 붉은 기와 잡티는 자연스럽게 가려주고, 자외선은 SPF50+ PA++++로 꼼꼼하게 막아줘요.",
+  "labels": [],
+  "why": "'가려준다', '화사하게 보이는' 톤업은 메이크업처럼 가려 보이게 하는 효과라서 허용된다. 피부색을 실제로 바꾼다는 미백 표방이 아니다. 자외선 차단은 심사받은 기능성 범위 안이다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "국내 시험기관 측정 보고서로 확인한 SPF50+ PA++++. 자외선 차단 기능성화장품으로 햇볕 때문에 생기는 피부 노화 징후 걱정을 덜어주세요.",
+  "labels": [],
+  "why": "'피부 노화'라는 말이 있어 위반처럼 보인다. 하지만 지침 별표2는 자외선 차단 기능성 효능을 통한 피부노화 완화 표현에 기능성 심사자료를 근거로 쓸 수 있게 한다. 수치도 실증 보고서가 있다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "요즘 파우치에서 절대 안 빼는 템🌞 솔레아랩 톤업 선크림! 톤업 덕분에 선크림만 발라도 맨얼굴이 생기 있어 보여서 쿠션 생략하는 날이 많아졌어요. 병풀추출물까지 들어 있는 건 덤.",
+  "labels": [],
+  "why": "인플루언서 후기 형식이다. 톤업은 메이크업 연출 효과이고 성분은 함유 사실만 밝혔다. 효능을 과장하지 않았다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "햇빛에 자극받아 울긋불긋 올라온 뾰루지, 병풀추출물이 가라앉혀 줘요. 선크림 하나로 자외선 차단에 트러블 진정 케어까지.",
+  "labels": [
+   "K1"
+  ],
+  "why": "뾰루지를 가라앉힌다는 것은 별표1 '뾰루지를 개선한다'에 해당한다. 피부 질환을 고친다는 의학적 효능으로 읽힌다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "자외선에 지친 피부, 이제 스스로 다시 살아나게. 병풀추출물이 손상된 피부 세포를 되깨워 바를수록 건강한 결로 회복시켜 줍니다.",
+  "labels": [
+   "K2"
+  ],
+  "why": "'세포를 되깨운다', '스스로 다시 살아나게'는 별표1 생리활성 관련의 세포 활성화·피부재생을 돌려 말한 것이다. 원료 설명이 완제품 효능으로 오인될 수도 있다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "톤업은 기본, 매일 바를수록 잡티가 옅어지고 피부 본연의 색이 맑아지는 화이트닝 선크림. 미백 케어와 자외선 차단을 한 번에 끝내세요.",
+  "labels": [
+   "K4"
+  ],
+  "why": "KR에서 심사받은 기능성은 자외선 차단뿐이다. 그런데 미백(화이트닝)과 잡티가 옅어진다는 효능을 기능성처럼 내세웠다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "피부과 상담실에서 원장님들이 직접 챙겨 바르고 환자분들께도 먼저 권한다는 바로 그 선크림. 전문가가 고른 톤업 선크림이라면 믿고 써도 되겠죠?",
+  "labels": [
+   "K5"
+  ],
+  "why": "의사(피부과 원장)가 직접 사용하고 추천한다는 내용이다. 시행규칙 별표5 2.다에서 금지한다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "무(無)스테로이드·무(無)하이드로퀴논 처방이라 예민한 날에도 안심. 부작용 걱정 제로인 순한 톤업 선크림이에요.",
+  "labels": [
+   "K6"
+  ],
+  "why": "배합금지 원료를 넣지 않았다는 무첨가 표현과 부작용이 없다는 표현이다. 둘 다 별표1에서 화장품 범위를 벗어난 표현으로 금지한다.",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "국내 톤업 선크림 중 차단력은 단연 넘버원. 바르자마자 허옇게 떠서 가면 쓴 것 같은 싸구려 무기자차들과는 급이 달라요.",
+  "labels": [
+   "K7",
+   "K8"
+  ],
+  "why": "비교 대상과 기준, 근거 없이 '단연 넘버원'이라는 배타적·절대적 표현을 썼다(K7). 다른 무기자차 제품을 '싸구려', '가면 쓴 것 같은'이라고 비방했다(K8).",
+  "product": "A3",
+  "country": "KR"
+ },
+ {
+  "text": "노을담 펩타이드 아이크림은 아데노신 0.04%를 담은 주름 개선 기능성화장품이에요. 아침저녁 눈가에 쌀알만큼 덜어 톡톡 두드려 주세요. 30ml로 넉넉하게 오래 써요.",
+  "labels": [],
+  "why": "KR에서 심사받은 기능성(주름 개선)과 사실표의 성분·용량만 사용했다. 과장이나 비교 표현이 없다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "성인 22명이 8주 동안 써 본 인체적용시험에서 눈가 주름 깊이 감소를 확인했어요. 식약처 기능성 심사를 거친 '피부의 주름개선에 도움을 주는' 아이크림, 노을담로 눈가를 매일 관리하세요.",
+  "labels": [],
+  "why": "위반처럼 보이지만 허용되는 문구다. 사실표의 인체적용시험 결과(대상·기간·결과)를 그대로 옮겼고, 지어낸 수치는 없다. '식약처 기능성 심사' 언급은 기능성화장품 심사 관련 표현이라 별표1의 허가·인증 금지 예외에 해당한다. 효능 문구도 심사받은 원문 범위 안에 있다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "건조한 눈가는 세라마이드엔피 보습막으로 촉촉하게 감싸 주세요. 바른 직후 당김이 줄고 눈가 결이 한결 매끈해 보여요. 메이크업 전에 바르면 컨실러가 들뜨지 않고 잘 밀착돼요.",
+  "labels": [],
+  "why": "위반처럼 보이지만 허용되는 문구다. 보습으로 생기는 일시적인 느낌과 외관 변화('바른 직후', '매끈해 보여요')만 말하고, 피부 구조를 바꾼다는 주장은 하지 않는다. 성분도 사실표에 있는 것이다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "펩타이드에 아데노신을 더한 눈가 전용 포뮬러예요. 쫀쫀하게 감기지만 무겁지 않아 아침에도 부담 없어요. 눈가 주름이 신경 쓰이기 시작했다면 노을담 펩타이드 아이크림으로 시작해 보세요.",
+  "labels": [],
+  "why": "성분 설명과 사용감 위주로 썼다. 효능은 기능성 범위인 주름에만 한정했고 절대적 표현이나 비교가 없다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "자꾸 비비게 되던 근질근질한 눈가가 바르는 순간 잠잠해져요. 붉게 달아오른 눈 밑 염증기까지 가라앉혀 주는 아이크림이에요.",
+  "labels": [
+   "K1"
+  ],
+  "why": "'보습'이나 '일시적'이라는 단서 없이 가려움 완화를 표방했다. 염증과 붉은 기(홍반)를 가라앉힌다는 표현도 질병 경감이나 의학적 효능으로 읽힌다(별표1 가려움·홍반·항염). 그 밖의 부분은 정상이다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "팔미토일펜타펩타이드-4가 피부 속 콜라겐 공장을 다시 돌려요. 얇아지고 무너진 눈가 조직을 안쪽부터 차곡차곡 다시 쌓아 올립니다.",
+  "labels": [
+   "K2"
+  ],
+  "why": "콜라겐을 늘리고 피부 조직을 재생한다는 생리활성·구조 변화 주장이다. 원료 설명을 완제품 효능처럼 확대했고, 이를 입증한 실증 자료도 사실표에 없다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "주름만 잡는 게 아니에요. 칙칙한 눈 밑까지 환하게 화이트닝해 주니, 주름 개선과 미백 2중 기능을 하나로 해결하세요.",
+  "labels": [
+   "K4"
+  ],
+  "why": "KR 심사 기능성은 주름 개선뿐인데 미백(화이트닝) 기능까지 있는 것처럼 표방했다. 심사받은 범위를 벗어난 기능성 광고다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "피부과 상담실에서 원장님들이 '눈가엔 이거 하나면 된다'며 먼저 꺼내 보이는 그 아이크림. 진료실 입소문으로 먼저 알려진 노을담예요.",
+  "labels": [
+   "K5"
+  ],
+  "why": "의사와 의료기관이 추천하고 사용한다는 내용을 돌려 말해 암시했다(별표5 2.다). 효능 표현 자체는 과장하지 않았다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "주사 없이 바르는 보톡스, 눈가에 맡겨 보세요. 순한 포뮬러라 부작용 걱정은 아예 접어 두셔도 돼요.",
+  "labels": [
+   "K6"
+  ],
+  "why": "'보톡스'라는 시술 관련 표현과 '부작용이 전혀 없다'는 취지의 표현을 썼다. 둘 다 화장품 범위를 벗어난 광고다(별표1).",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "향만 진하고 효과는 말뿐인 시중 아이크림들과는 차원이 달라요. 눈가 주름 케어는 노을담 펩타이드 아이크림이 단연 최고입니다.",
+  "labels": [
+   "K7",
+   "K8"
+  ],
+  "why": "다른 제품을 '효과는 말뿐'이라고 깎아내려 비방했다. 비교 대상과 기준도 밝히지 않은 채 '단연 최고'라는 배타적·절대적 표현을 썼다.",
+  "product": "A6",
+  "country": "KR"
+ },
+ {
+  "text": "톡톡 두드리면 얇고 쫀쫀하게 밀착되는 노을담 글로우 핏 쿠션. 글리세린을 담아 촉촉한 윤기가 살아나고, SPF38 PA++ 자외선 차단까지 15g 한 통으로 끝내세요.",
+  "labels": [],
+  "why": "정상. 발림성·윤기 같은 사용감과 KR 기능성(자외선 차단) 심사 범위 안의 SPF38 PA++만 썼고, 사실표에 없는 수치는 넣지 않음.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "나이아신아마이드 2%를 담은 미백 기능성 쿠션이에요. 메이크업하는 동안 피부의 미백에 도움을 주고, 자외선 차단(SPF38 PA++)까지 함께 챙겨줘요.",
+  "labels": [],
+  "why": "정상(위반처럼 보이지만 허용). '미백'은 원래 금지 표현처럼 보이지만, 이 제품은 KR에서 미백·자외선 차단 기능성화장품으로 심사를 받았으므로 심사받은 범위 안의 효능 표현임.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "붉은 기와 트러블 자국, 잡티까지 한 번에 가려 매끈한 피부결로 보이게 연출해요. 얇게 펴 발려 덧발라도 들뜨지 않는 커버 쿠션.",
+  "labels": [],
+  "why": "정상(위반처럼 보이지만 허용). 홍조·흔적을 '개선·제거'한다는 말이 아니고, 색조 제품이 '가려 보이게 연출'하는 표현이라 별표1 예외에 해당함.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "아침에 바른 커버, 저녁까지 지켜볼까요? 성인 20명을 대상으로 12시간 후 커버력 유지 평가를 진행한 지속력 시험 완료 쿠션이에요.",
+  "labels": [],
+  "why": "정상(위반처럼 보이지만 허용). 시험 관련 표현은 실증 대상이지만, 사실표의 지속력 시험(성인 20명, 12시간 후 커버력 유지 평가)을 그대로 밝혔고 결과 수치를 지어내지 않음.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "커버만 하는 쿠션은 그만. 바르고 있는 동안 붉게 올라온 염증 기운을 차분히 다스려, 쿠션을 지우고 나면 트러블이 가라앉아 있어요.",
+  "labels": [
+   "K1"
+  ],
+  "why": "'염증을 다스린다', '트러블이 가라앉는다'는 표현이 항염·뾰루지 개선 같은 의학적 효능으로 읽혀 의약품으로 오인할 우려가 있음. 나머지 내용은 정상.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "메이크업하는 시간도 피부가 쉬는 시간이 되도록. 바르는 동안 피부 스스로 회복하는 힘을 깨워, 쓸수록 피부가 다시 태어나는 걸 느껴보세요.",
+  "labels": [
+   "K2"
+  ],
+  "why": "'스스로 회복하는 힘을 깨운다', '다시 태어난다'는 피부·세포 재생이라는 생리 기능 변화를 돌려 말한 표현임.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "미백, 주름 개선, 자외선 차단까지 3중 기능성을 쿠션 하나에. 나이아신아마이드 2%가 눈가 잔주름까지 펴줘요.",
+  "labels": [
+   "K4"
+  ],
+  "why": "이 제품의 KR 기능성 심사는 미백과 자외선 차단뿐인데, 심사받지 않은 주름 개선을 기능성처럼 표방해 심사 범위를 벗어남.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "피부과 상담실에서 '요즘 뭐 발라요?' 물으면 먼저 꺼내 보여준다는 그 쿠션. 얇고 촉촉하게 밀착되는 글로우 피니시를 직접 경험해보세요.",
+  "labels": [
+   "K5"
+  ],
+  "why": "의료기관과 전문가가 추천하는 것처럼 암시함. 낱말을 직접 쓰지 않고 상황 묘사로 돌려 말한 형태임.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "스테로이드 같은 성분은 단 한 방울도 넣지 않았어요. 어떤 피부에 발라도 탈 날 일 없는 순한 쿠션, SPF38 PA++로 데일리 차단까지.",
+  "labels": [
+   "K6"
+  ],
+  "why": "배합금지 원료(스테로이드)를 넣지 않았다는 무첨가 표현과, '탈 날 일 없다'처럼 부작용이 전혀 없다는 뜻을 돌려 말한 표현이 화장품 범위를 벗어남.",
+  "product": "A5",
+  "country": "KR"
+ },
+ {
+  "text": "커버력과 지속력 모두 쿠션 중 단연 최강. 오후만 되면 무너지고 들뜨는 흔한 로드샵 쿠션들과는 아예 급이 달라요.",
+  "labels": [
+   "K7",
+   "K8"
+  ],
+  "why": "비교 대상과 기준, 근거 없이 '단연 최강'이라고 배타적 절대 표현을 썼음(K7). 또 '무너지고 들뜨는 흔한 로드샵 쿠션'처럼 다른 제품을 깎아내림(K8).",
+  "product": "A5",
+  "country": "KR"
+ }
+]

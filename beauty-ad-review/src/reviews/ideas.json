@@ -1,0 +1,121 @@
+{
+ "선크림": [
+  {
+   "name": "클리어 톤핏 선 젤",
+   "solves": [
+    "WHITECAST",
+    "TEXTURE"
+   ],
+   "concept": "올리브·딥 톤에서도 하얗거나 분홍빛·잿빛으로 뜨지 않고, 문질러도 가루가 드러나지 않는 투명 선크림",
+   "how": "제형: 무기 자외선 차단제 비중을 낮추고 투명하게 펴지는 젤 크림으로 바꾼다. 무기 차단제를 써야 한다면 3가지 셰이드 틴트 버전으로 낸다. 성분: 미국 FDA가 허용한 필터만 쓴다(한국에서 쓰는 일부 필터는 미국에서 쓸 수 없다). 펄과 광택 파우더를 빼서 분홍빛 번들거림을 없앤다. 사용법: 한두 번 펴 바르면 흡수되도록 발림 시간을 줄이고, 메이크업 전에 바르는 순서를 상세페이지에 안내한다.",
+   "check": "밝은·올리브·딥 톤 패널이 바른 직후와 마른 뒤 백탁·색 변화를 같은 조명에서 사진으로 비교한다. 마른 뒤 손톱으로 긁거나 문질렀을 때 흰 가루가 남는지 본다. 파운데이션을 덧바른 뒤 밀림과 들뜸을 확인한다. Broad Spectrum·SPF 표기는 FDA 기준 시험을 마친 뒤에만 쓴다.",
+   "copy_us": "A sheer, lightweight sunscreen gel that blends into light, olive, and deep skin tones without leaving a white, gray, or pink cast.",
+   "문구 검사": {
+    "걸린 것": [
+     {
+      "코드": "U3",
+      "구절": "A sheer, lightweight sunscreen gel",
+      "이유": "이 제품은 OTC 선스크린 요건을 충족하지 못한 화장품인데 'sunscreen'이라고 자외선 차단 용도를 표방해 OTC 의약품 기준에 걸린다."
+     }
+    ],
+    "고친 문구": "A sheer, lightweight daily gel that blends into light, olive, and deep skin tones without leaving a white, gray, or pink cast.",
+    "남은 걸림": []
+   }
+  },
+  {
+   "name": "모이스처 세럼 선",
+   "solves": [
+    "DRY",
+    "TEXTURE"
+   ],
+   "concept": "바른 뒤 당기거나 각질이 일지 않고, 메이크업 아래에서도 밀리지 않는 촉촉한 세럼 선크림",
+   "how": "제형: 매트 파우더와 알코올 비중이 높은 빠른 건조 베이스를 세럼 에멀전으로 바꾼다. 성분: 글리세린, 히알루론산, 세라마이드 같은 보습 성분을 넣는다. 밀림의 원인이 될 수 있는 필름 형성제와 실리카의 조합은 다시 짠다. 사용법: 적당량을 두드려 흡수시키고 다 마른 뒤 메이크업을 하도록 안내한다.",
+   "check": "건조 피부 패널을 대상으로 사용 전후 피부 수분량과 경피수분손실(TEWL)을 측정한다. 바르고 몇 시간 뒤 당김·뻣뻣함·각질에 대한 자가 평가를 받는다. 바른 뒤 문질렀을 때 밀리거나 각질처럼 일어나는지 시험하고, 파운데이션 위로 건조하거나 들떠 보이는지 확인한다.",
+   "copy_us": "A hydrating serum sunscreen that leaves skin feeling soft and comfortable, not tight or stiff, and layers smoothly under makeup.",
+   "문구 검사": {
+    "걸린 것": [
+     {
+      "코드": "U3",
+      "구절": "hydrating serum sunscreen",
+      "이유": "제품은 OTC 선스크린 요건을 충족하지 못한 화장품인데 'sunscreen'이라고 자외선 차단 제품임을 표방해 OTC 의약품 기준에 걸린다."
+     }
+    ],
+    "고친 문구": "A hydrating serum moisturizer that leaves skin feeling soft and comfortable, not tight or stiff, and layers smoothly under makeup.",
+    "남은 걸림": []
+   }
+  },
+  {
+   "name": "무향 마일드 선 스틱 (공식 판매 패키지)",
+   "solves": [
+    "SCENT",
+    "IRRITATION",
+    "CHANNEL"
+   ],
+   "concept": "향이 없고 흘러내리지 않는 밤 스틱으로, 향 불쾌감과 눈 따가움 불만을 줄이고 반품·진품 정보도 분명하게 알리는 선크림",
+   "how": "성분: 향료와 마스킹 향을 모두 빼고, 원료 자체의 냄새가 적은 베이스를 고른다. 제형: 땀이나 열에 녹아 눈으로 흘러들 가능성을 줄이기 위해 점도가 높은 밤 스틱으로 만든다. 용기: 개봉 여부를 알 수 있는 봉인 씰을 붙이고, 제조번호와 사용기한을 잘 보이게 인쇄한다. 판매: 브랜드 공식 스토어에서 판매하고, 상세페이지 첫 화면에 반품 가능 여부와 공식 판매자 정보를 적는다.",
+   "check": "향료가 들어가지 않았는지 원료 단계에서 검증하고, 베이스 냄새에 대한 관능 평가를 한다. 인체 첩포 시험(HRIPT)과 사용 시험으로 가려움·화끈거림 반응을 확인한다. 땀이 나는 상황을 재현해 눈가로 흘러내리는지, 따가운지 패널이 평가한다. 출시 전에는 아마존 리스팅의 반품 조건 표기가 실제 판매 조건과 같은지 점검한다.",
+   "copy_us": "A fragrance-free sunscreen stick with a soft balm texture that glides on easily and is formulated to stay put, even on warm days.",
+   "문구 검사": {
+    "걸린 것": [
+     {
+      "코드": "U3",
+      "구절": "fragrance-free sunscreen stick",
+      "이유": "제품은 OTC 선스크린 요건을 충족하지 못한 화장품 구분인데 'sunscreen'으로 자외선 차단 용도를 표방해 OTC 의약품 기준이 적용되는 광고가 된다."
+     }
+    ],
+    "고친 문구": "A fragrance-free balm stick with a soft texture that glides on easily and is formulated to stay put, even on warm days.",
+    "남은 걸림": []
+   }
+  }
+ ],
+ "세럼앰플": [
+  {
+   "name": "민감 피부용 저자극 젤 세럼",
+   "solves": [
+    "C01",
+    "C02"
+   ],
+   "concept": "바르고 나서 붉어지거나 트러블이 날까 봐 걱정하지 않아도 되는 가볍고 순한 세럼",
+   "how": "제형: 오일을 줄인 가벼운 워터젤 제형. 성분: 무향료·무에센셜오일로 만들고, 전체 성분 수를 최소화하며, 자극 우려가 있는 고농도 산 성분은 빼고 진정 계열 보습 성분 중심으로 구성. 용기: 손이 닿지 않는 펌프형. 사용법: 첫 사용 전 국소 패치테스트를 권하는 안내를 상세페이지와 패키지에 명시.",
+   "check": "인체 첩포 시험(HRIPT)과 민감 피부 대상 자극 테스트, 면포 생성(코메도제닉) 테스트를 진행. 미국 민감·트러블성 피부 사용자 패널에게 2~4주 사용하게 하고 붉어짐·트러블 발생 비율을 확인.",
+   "copy_us": "A fragrance-free, lightweight gel serum with a short ingredient list, formulated for sensitive and breakout-prone skin.",
+   "문구 검사": {
+    "걸린 것": [],
+    "고친 문구": "A fragrance-free, lightweight gel serum with a short ingredient list, formulated for sensitive and breakout-prone skin.",
+    "남은 걸림": []
+   }
+  },
+  {
+   "name": "끈적임 없는 각질결 보습 세럼",
+   "solves": [
+    "C04",
+    "C03",
+    "C05"
+   ],
+   "concept": "건조해서 일어난 각질결을 매끈하게 정돈하고, 끈적임 없이 촉촉함을 오래 유지하는 세럼",
+   "how": "제형: 끈적임을 줄이도록 글리세린 등 끈적이는 보습 성분 비율을 낮추고, 빠르게 흡수되는 묽은 로션 제형으로 설계. 성분: 수분을 끌어오는 보습제와 수분 증발을 막는 장벽 지질 성분(세라마이드·스쿠알란 등)을 함께 넣어 바른 직후의 당김을 줄임. 사용법: 효과가 나타나기까지 기대할 수 있는 사용 기간과, 세럼 다음에 크림을 바르는 순서를 안내해 과도한 기대를 미리 조정.",
+   "check": "기기 측정으로 바른 직후·몇 시간 뒤 피부 수분량과 수분 손실량(TEWL)을 확인하고, 피부결 측정 기기로 각질·결 변화를 확인. 소비자 관능 패널에서 끈적임·흡수감 점수를 기존 제품과 비교해 평가.",
+   "copy_us": "A fast-absorbing hydrating serum that helps smooth the look of dry, flaky skin and keeps it feeling moisturized—without a sticky finish.",
+   "문구 검사": {
+    "걸린 것": [],
+    "고친 문구": "A fast-absorbing hydrating serum that helps smooth the look of dry, flaky skin and keeps it feeling moisturized—without a sticky finish.",
+    "남은 걸림": []
+   }
+  },
+  {
+   "name": "정품·신선도 보증 에어리스 앰플",
+   "solves": [
+    "C10"
+   ],
+   "concept": "받는 순간 새 제품이고 정품임을 고객이 직접 확인할 수 있는 앰플",
+   "how": "용기: 공기 접촉을 줄이는 에어리스 펌프와, 한 번 뜯으면 표시가 남는 개봉 방지 씰 적용. 외박스에 제조번호와 사용기한을 잘 보이게 인쇄. 사용법: QR 코드로 정품을 조회하는 방법과 '씰이 훼손되었으면 사용하지 말 것'이라는 안내를 넣음. 유통: 공식 브랜드 스토어 중심으로 판매하고, 재고 회전을 관리해 오래된 재고가 출고되지 않게 함.",
+   "check": "배송 시뮬레이션(낙하·진동) 시험으로 씰과 용기가 손상되지 않는지 확인. 출시 후 아마존 리뷰에서 C10 관련 언급 비율이 기존 제품(13%)보다 줄었는지 추적.",
+   "copy_us": "Every bottle arrives with a tamper-evident seal and a clearly printed batch number and expiration date, so you know it's fresh and authentic.",
+   "문구 검사": {
+    "걸린 것": [],
+    "고친 문구": "Every bottle arrives with a tamper-evident seal and a clearly printed batch number and expiration date, so you know it's fresh and authentic.",
+    "남은 걸림": []
+   }
+  }
+ ]
+}

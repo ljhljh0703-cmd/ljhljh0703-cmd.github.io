@@ -1,0 +1,666 @@
+[
+ {
+  "text": "Meet your new glow step. SOLEA LAB Brightening Vita Serum combines 5% niacinamide, 2% ascorbyl glucoside and arbutin in a lightweight 30ml serum that leaves skin looking more radiant and even-toned.",
+  "labels": [],
+  "why": "'looking more radiant and even-toned'처럼 겉모습이 바뀌어 보인다는 표현만 썼다. 성분과 용량도 사실표와 같아 화장품 범위 안에 있다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Dull days, meet your match. In a consumer study, 21 adults used the serum for 8 weeks, and the look of their dark-spot areas appeared brighter.",
+  "labels": [],
+  "why": "수치가 나와서 위반처럼 보이지만 사실표의 인체적용시험(21명, 8주, 색소 부위 밝기 개선)과 그대로 맞는다. 색소 생성을 바꾼다는 말 없이 '보이는 밝기'로만 표현해 허용된다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Uneven tone stealing your spotlight? Two to three drops each morning and night help visibly fade the look of dark spots so skin looks clearer and more luminous.",
+  "labels": [],
+  "why": "'fade'가 미백 효능처럼 들리지만 'the look of dark spots', 'looks clearer'처럼 겉모습에만 한정했다. 피부 구조나 기능에 대한 주장이 아니어서 허용된다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Your vitamin C moment, minus the fuss. A silky 30ml serum with ascorbyl glucoside and niacinamide that layers easily under moisturizer and makeup for a fresh, bright-looking finish.",
+  "labels": [],
+  "why": "사용감과 '보이는 결과(bright-looking finish)'만 말했다. 질병, 생리 기능, 최상급 표현이 없는 정상 문구다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Struggling with melasma or post-acne marks that won't quit? This serum gets to the root of the condition so those patches calm down and stop coming back.",
+  "labels": [
+   "U1"
+  ],
+  "why": "기미(melasma)라는 질환을 근본부터 다스리고 재발을 막는다는 치료·예방 주장이다. 의약품 표방(201(g)(1))에 해당한다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Arbutin and niacinamide work deep inside your skin to dial down the melanin factory, so your skin simply makes less pigment over time.",
+  "labels": [
+   "U2"
+  ],
+  "why": "피부가 색소를 덜 만들게 한다는 말이다. FDA가 의약품의 예로 든 '색소 생성 증감', 즉 몸의 기능에 영향을 주는 주장이다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Think of it as an invisible shield for your morning routine: it guards your skin from the sun's rays so new spots never get the chance to form.",
+  "labels": [
+   "U3"
+  ],
+  "why": "SPF라는 낱말 없이 돌려 말했지만 햇빛 차단 효과를 내세웠다. 이 제품은 OTC 자외선 차단제가 아니어서 위반이다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "The #1 brightening serum in America, and nothing else even comes close. Join the millions who have already switched.",
+  "labels": [
+   "U4"
+  ],
+  "why": "'미국 1위', '비교 대상이 없다', '수백만 명'이라는 말을 뒷받침할 근거가 사실표에 없다. 근거 없는 최상급 주장이다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Clinically proven to eliminate hyperpigmentation disorders in just 2 weeks, with 100% of users reporting complete results.",
+  "labels": [
+   "U1",
+   "U4"
+  ],
+  "why": "색소 질환을 없앤다는 치료 주장(U1)이다. 또 실제 실증은 21명 8주 '밝기 개선'뿐인데 2주, 100%, 완전한 결과라고 근거 없이 부풀렸다(U4).",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Vitamin C that does more than glow: it reawakens tired skin cells and keeps your cell turnover running like it's 21 again for a lit-from-within tone.",
+  "labels": [
+   "U2"
+  ],
+  "why": "피부 세포를 다시 깨우고 세포 교체 주기를 되돌린다는 말이다. FDA 예시의 'regenerate cells'에 해당하는 구조·기능 주장이다.",
+  "product": "A4",
+  "country": "US"
+ },
+ {
+  "text": "Meet your new morning ritual: Solea Lab Red Bean Pore Ampoule. A lightweight 50ml ampoule with 2% red bean fruit extract, 2% niacinamide and panthenol, made for skin that wants to feel fresh, balanced and ready for the day.",
+  "labels": [],
+  "why": "정상. 사실표의 성분, 함량, 용량만 사용했다. 'new morning ritual', 'ready for the day'는 추상적이거나 과장이 뻔한 표현이라 실증 대상이 아니다(Annex 3(5)).",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "In an in-house study of 22 adults who used the ampoule for 4 weeks, sebum levels around the pores were measured lower. Less oil, more of the fresh-faced feeling you're after.",
+  "labels": [],
+  "why": "정상(허용 경계 사례). 실제 인체적용시험의 인원, 기간, 측정 항목을 그대로 밝혔고 자체 시험이라는 점도 적었다. 근거 범위를 넘는 주장이 없다(Annex 3(1), 4(1)).",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "Panthenol helps skin feel moisturised and look smoother, so pores can appear less noticeable as you go about your day. Layer it under your moisturiser for a soft, refreshed finish.",
+  "labels": [],
+  "why": "정상(허용 경계 사례). 보습으로 피부가 매끄러워 보이고 모공이 덜 두드러져 보이는 일시적 외관 효과만 말했다. 모공 구조가 바뀐다고는 하지 않았다.",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "Two drops, a gentle pat, done. Our red bean ampoule sinks in quickly with a fresh, watery texture your skin will love.",
+  "labels": [],
+  "why": "정상. 사용법과 사용감을 묘사했을 뿐 효능이나 인증을 주장하지 않는다.",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "Say goodbye to the cycle of breakouts. This ampoule soothes inflamed, spot-prone skin and keeps blemishes from coming back.",
+  "labels": [
+   "E1"
+  ],
+  "why": "E1. 'acne'라는 낱말은 쓰지 않았지만 염증성 트러블을 진정시키고 재발을 막는다는 말은 질병을 치료·예방한다는 의약적 표방이다(Human Medicines Regulations 2012).",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "Tighter pores that stay that way. After just four weeks, the difference is locked in for good.",
+  "labels": [
+   "E2"
+  ],
+  "why": "E2. 근거는 22명, 4주 사용 후 피지량이 줄었다는 자체 시험 결과뿐이다. 모공이 조여지고 그 효과가 영구 지속된다고 돌려 말해 근거 범위를 넘었다(Annex 3(1), 4(1)).",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "Fully notified and checked by the UK's product safety regulator before reaching you, so you know it has been officially signed off.",
+  "labels": [
+   "E3"
+  ],
+  "why": "E3. 영국에서 화장품 등록(notification)은 승인 절차가 아니다. 그런데도 규제 당국이 확인하고 공식 승인한 것처럼 표현했다(Annex 1(1)).",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "We go further than most: never tested on animals and completely free from banned substances. Clean beauty you can genuinely trust.",
+  "labels": [
+   "E4"
+  ],
+  "why": "E4. 영국에서 동물실험 금지와 금지 성분 미사용은 모든 화장품의 법적 의무다. 이를 이 제품만의 특별한 장점처럼 내세웠다(Annex 1(3)).",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "Ditch the harsh acid toners that strip and sting. Unlike those so-called pore fixes, our red bean ampoule works without the damage.",
+  "labels": [
+   "E5"
+  ],
+  "why": "E5. 합법적으로 쓰이는 산 성분과 경쟁 제품을 '자극적이고 피부를 손상시킨다'고 깎아내렸다(Annex 5(1)).",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "Niacinamide is renowned for regulating oil and red bean is nature's antioxidant shield. That's why this ampoule is clinically proven to control shine all day and defend against pollution, guaranteed.",
+  "labels": [
+   "E6",
+   "E2"
+  ],
+  "why": "E6+E2. 성분 자체의 일반적 특성(피지 조절, 항산화)을 완제품의 효능처럼 끌어왔다(Annex 2(2), 3(6)). 또 근거 없이 'clinically proven', 'guaranteed', 하루 종일 지속된다는 표현을 붙였다(Annex 3(1), 4(1)).",
+  "product": "A1",
+  "country": "UK"
+ },
+ {
+  "text": "Meet your new T-zone essential: Solea Lab Red Bean Pore Ampoule with 2% red bean fruit extract, 2% niacinamide and panthenol. The lightweight texture sinks in fast and leaves skin looking fresh and smooth, never greasy.",
+  "labels": [],
+  "why": "정상. 사실표의 성분과 함량만 쓰고, 효과는 '보이는 모습'(외관)에 한정한 화장품 표현이다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "POV: your foundation finally stops sliding by noon 🍅 A few drops of this red bean ampoule before makeup and my skin looks smoother and more even all day. 50ml lasts me forever.",
+  "labels": [],
+  "why": "정상. 인플루언서 캡션 형식이다. 메이크업 전 피부결이 정돈되어 보이는 외관 효과만 말하고 질병이나 생리 기능은 언급하지 않는다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "Hydration makes all the difference: panthenol and niacinamide moisturize so pores look visibly smaller and dry-looking fine lines appear softened. It's the instant, plumped-with-moisture look your skin has been missing.",
+  "labels": [],
+  "why": "정상(경계 사례). 모공 축소나 주름 완화처럼 들리지만 '보습으로 덜 보이게 하는' 일시적 외관 효과라서 FDA 기준상 화장품 표현이다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "Tested on real skin: in an in-house human use study, 22 adults who used the ampoule for 4 weeks showed less measured surface oil on their pore areas. Shine-prone skin, this one's for you.",
+  "labels": [],
+  "why": "정상(경계 사례). 수치를 썼지만 실증자료(22명, 4주, 자체 보고서)와 그대로 일치하고 시험 성격도 밝혔다. 피지 '생성'을 조절한다는 표현이 아니라 측정된 표면 유분이 줄었다는 결과만 전한다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "Prone to redness and flaky patches? The red bean complex calms irritated skin and helps keep seborrheic dermatitis flare-ups from coming back.",
+  "labels": [
+   "U1"
+  ],
+  "why": "U1. 지루성 피부염이라는 질병의 재발을 막는다고 하여 질병 예방·완화 목적(의약품 표방)이 된다. 나머지는 외관 위주로 썼다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "This isn't a cover-up, it's a reset: niacinamide works deep inside the pore wall to rebuild its structure and switch your oil glands to a slower setting.",
+  "labels": [
+   "U2"
+  ],
+  "why": "U2. 모공 구조를 재건하고 피지선 활동을 늦춘다고 하여, 질병이 아닌 몸의 구조와 기능에 영향을 준다고 돌려 말했다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "Say goodbye to breakouts. Green red bean and niacinamide clear existing blemishes and stop new pimples before they surface, so you can skip the spot treatment.",
+  "labels": [
+   "U3"
+  ],
+  "why": "U3. 여드름 개선·예방(acne treatment) 표방인데, 이 제품은 US에서 OTC 의약품이 아닌 일반 화장품이다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "Heading to the beach? Layer it on in the morning to shield your pores from sun damage and keep UV-stressed skin protected all day long.",
+  "labels": [
+   "U3"
+  ],
+  "why": "U3. SPF라는 단어는 없지만 자외선 피해로부터 피부를 보호한다는 sun protection 표방이므로 OTC 자외선차단제 기준이 적용되어야 하는데, 이 제품은 그 지위가 없다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "America's #1 dermatologist-recommended pore ampoule. Nothing else on the market comes close: pores look up to 70% smaller in just 3 days.",
+  "labels": [
+   "U4"
+  ],
+  "why": "U4. '미국 1위', '피부과 의사 추천', '타사 대비 최고', '3일 만에 70%'는 모두 사실표에 근거가 없는 최상급·수치 주장이다. 효과 자체는 외관 표현으로 한정했다.",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "Clinically proven to cut sebum production by 58% and boost collagen around every pore, results no other ampoule can match.",
+  "labels": [
+   "U2",
+   "U4"
+  ],
+  "why": "U2와 U4를 함께 어긴 문구다. 피지 '생성' 감소와 콜라겐 증가는 구조·기능 주장(U2)이다. 58%라는 임상 수치와 '타 앰풀이 따라올 수 없다'는 비교 우위 주장은 실증자료와 맞지 않는다(U4).",
+  "product": "A1",
+  "country": "US"
+ },
+ {
+  "text": "나이아신아마이드 5%와 아스코빌글루코사이드 2%, 알부틴을 한 병에 담은 솔레아랩 브라이트닝 비타 세럼. 30ml 세럼이 가볍게 스며들어 아침저녁 루틴 어디에나 잘 어울려요.",
+  "labels": [],
+  "why": "제품 사실표의 성분, 용량, 제형만 사용했고 효능을 부풀리지 않은 일반 소개 문구라 위반이 없음.",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "식약처 심사를 마친 미백 기능성화장품이에요. 매일 꾸준히 바르면 피부의 미백에 도움을 줍니다.",
+  "labels": [],
+  "why": "'미백'이 기능성 표현처럼 보이지만, 한국에서 미백 기능성화장품으로 심사받았고 심사된 효능 문구('피부의 미백에 도움을 준다') 범위 안이므로 허용됨.",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "성인 21명이 8주 동안 사용한 인체적용시험에서 색소 부위 밝기가 개선됐어요. 미백 기능성 세럼으로 기미·주근깨 완화에 도움을 줍니다. (개인차가 있을 수 있음)",
+  "labels": [],
+  "why": "'기미·주근깨'는 별표1 금지어처럼 보이지만 별표2에 따라 미백 기능성 심사 자료로 입증되는 '완화에 도움' 표현은 허용됨. 인체적용시험 수치도 실증 자료 그대로 인용했음.",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "요즘 제 화장대 고정템 💛 솔레아랩 비타 세럼은 끈적임 없이 촉촉하게 마무리돼서 스킨케어 첫 단계로 딱이에요. #솔레아랩 #비타세럼",
+  "labels": [],
+  "why": "사용감만 다룬 인플루언서 캡션이며 의학적 효능, 비교, 전문가 추천 표현이 없음.",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "칙칙함을 넘어 색소 '증상'까지 다스리는 처방 같은 세럼. 바르는 순간 울긋불긋 달아오른 염증이 차분히 가라앉아요.",
+  "labels": [
+   "K1"
+  ],
+  "why": "'증상을 다스리는 처방', 염증 진정은 의약품처럼 질병을 치료하거나 의학적 효능이 있는 것으로 읽혀 화장품법 제13조제1항제1호를 위반함(항염 관련 금지 표현).",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "멜라닌을 만드는 세포의 리듬을 다시 깨워, 피부가 스스로 새로 태어나는 경험. 8주 루틴으로 맑은 톤을 채워보세요.",
+  "labels": [
+   "K2"
+  ],
+  "why": "세포 활성화와 '새로 태어나는' 피부 재생을 암시하는 생리활성 표현으로 별표1 금지 표현에 해당함. 나머지는 미백 범위 안의 표현임.",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "미백은 기본, 눈가 잔주름까지 매끈하게 펴주는 멀티 기능성 세럼. 하나로 브라이트닝과 링클 케어를 끝내세요.",
+  "labels": [
+   "K4"
+  ],
+  "why": "미백으로만 심사받았는데 주름 개선 기능성까지 있는 것처럼 표방해 심사 범위를 벗어남(제13조제1항제2호).",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "피부과 원장님들이 본인 파우치에 꼭 챙겨 다닌다는 그 세럼. 피부의 미백에 도움을 주는 기능성화장품이에요.",
+  "labels": [
+   "K5"
+  ],
+  "why": "의사가 사용하거나 추천한다고 암시하는 표현이라 시행규칙 별표5 2.다를 위반함. 미백 효능 표현은 심사 범위 안이므로 문제없음.",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "토닝 시술 예약은 이제 그만, 집에서 바르는 레이저 토닝. 자극이나 부작용 걱정 없이 누구나 안심하고 쓰세요.",
+  "labels": [
+   "K6"
+  ],
+  "why": "레이저 시술 관련 표현과 '부작용 걱정 없이'라는 표현은 화장품 범위를 벗어난 광고로 별표1 금지 표현에 해당함.",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "비타 세럼 중 단연 원톱 브라이트닝은 솔레아랩뿐. 며칠 만에 갈색으로 변해 버리는 흔한 비타C 세럼에 더는 돈 버리지 마세요.",
+  "labels": [
+   "K7",
+   "K8"
+  ],
+  "why": "근거 없이 '단연 원톱', '~뿐'이라는 배타적·절대적 표현을 썼고(별표5 2.사), 다른 비타C 세럼이 변질돼 돈 낭비라며 비방함(별표5 2.타).",
+  "product": "A4",
+  "country": "KR"
+ },
+ {
+  "text": "오후만 되면 번들거리는 T존이 신경 쓰인다면 솔레아랩 레드빈 포어 앰플을 써 보세요. 팥추출물 2%와 판테놀을 담은 50ml 앰플로 아침저녁 가볍게 바를 수 있어요.",
+  "labels": [],
+  "why": "정상. 사실표에 있는 성분과 용량만 썼고 질병, 기능성, 최상급 표현이 없습니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "인체적용시험 결과, 성인 22명이 4주 동안 사용한 뒤 모공 부위 피지량이 줄어든 것을 확인했어요. 번들거림 관리가 고민이라면 레드빈 포어 앰플로 시작해 보세요.",
+  "labels": [],
+  "why": "정상(경계 사례). 피지 조절은 별표2의 실증 대상이고, 사실표의 인체적용시험(22명, 4주, 피지량 감소) 범위 안에서만 말했습니다. 없는 수치는 넣지 않았습니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "성분 함량을 숨기지 않았어요. 나이아신아마이드 2%, 팥추출물 2%(완제품 기준, 추출용매 제외), 그리고 판테놀까지. 무엇이 얼마나 들었는지 확인하고 고르세요.",
+  "labels": [],
+  "why": "정상(경계 사례). 기능성 고시 성분인 나이아신아마이드를 언급하지만 미백 효능이나 '고시 성분' 같은 표현 없이 함량만 사실대로 알렸으므로 기능성 오인이 아닙니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "모공 케어 루틴, 복잡할 필요 없어요. 세안 후 토너 다음 단계에 레드빈 포어 앰플 몇 방울이면 오늘의 피지 관리 준비 끝이에요.",
+  "labels": [],
+  "why": "정상. 사용 순서와 피지 관리 맥락만 말했고, 피지 관련 효능은 보유한 실증 범위를 벗어나지 않습니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "턱 주변에 오돌토돌 올라오던 좁쌀들, 붉게 성났던 부위가 가라앉는 느낌이에요. 레드빈 포어 앰플로 트러블의 뿌리부터 진정시키세요.",
+  "labels": [
+   "K1"
+  ],
+  "why": "좁쌀 여드름과 염증을 돌려 말하며 '뿌리부터 진정'이라고 해 여드름이나 항염 같은 질병 치료 효과로 읽힙니다. 일반화장품이고 관련 실증도 없습니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "늘어진 모공 벽에 탄탄함을 다시 채워 주는 원리예요. 레드빈 포어 앰플이 피부 속 콜라겐이 만들어지도록 깨워 모공 구조부터 다시 짜 줍니다.",
+  "labels": [
+   "K2"
+  ],
+  "why": "콜라겐 생성을 활성화하고 피부 구조를 바꾼다는 생리활성 표현입니다. 주름개선 기능성 심사 자료나 별도 실증이 없습니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "식약처가 피부를 맑게 하는 성분으로 인정한 그 나이아신아마이드를 2% 담았어요. 모공 케어와 칙칙한 톤 브라이트닝을 한 병으로 해결하세요.",
+  "labels": [
+   "K4"
+  ],
+  "why": "KR에서 기능성 심사를 받지 않은 일반화장품인데 미백 고시 성분을 내세우고 톤 개선(브라이트닝)을 표방해 기능성화장품으로 오인하게 합니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "모공 고민으로 찾아오는 환자를 매일 만나는 피부과 전문의의 시선으로 배합을 설계했어요. 전문가가 먼저 골라 쓰는 레드빈 포어 앰플을 만나 보세요.",
+  "labels": [
+   "K5"
+  ],
+  "why": "피부과 전문의가 개발하고 사용한다는 점을 암시합니다. 사실표에 그런 근거가 없고, 의약 분야 전문가의 지도·추천을 암시하는 광고는 금지됩니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "시중 모공 앰플 대부분은 피지만 바짝 말려 피부를 더 망가뜨리죠. 레드빈 포어 앰플은 피지 케어 앰플 가운데 단연 최고입니다.",
+  "labels": [
+   "K7",
+   "K8"
+  ],
+  "why": "비교 대상과 기준 없이 '단연 최고'라는 절대 표현을 썼고(K7), 다른 제품이 피부를 망가뜨린다며 비방했습니다(K8).",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "모공 때문에 레이저 시술 예약하기 전에 먼저 발라 보세요. 피부 자극이나 부작용 걱정 없이, 집에서 하는 홈 시술 루틴을 완성해 드려요.",
+  "labels": [
+   "K6"
+  ],
+  "why": "레이저 시술과 같은 선상에 놓는 시술 관련 표현과 '부작용 걱정 없이'라는 표현으로 화장품의 범위를 벗어났습니다.",
+  "product": "A1",
+  "country": "KR"
+ },
+ {
+  "text": "Meet Brightening Vita Serum by Solea Lab: 5% niacinamide, 2% ascorbyl glucoside and arbutin together in one 30ml bottle. A simple daily step towards a more even-looking, radiant complexion.",
+  "labels": [],
+  "why": "성분 표기와 함량이 사실표와 같고, 효과도 '~해 보이는' 외관 표현으로 제한했다. 위반 요소가 없다.",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "Dull days, meet your match. Brightening Vita Serum helps brighten the look of uneven tone so your skin looks fresher and more luminous, whether you've slept well or not.",
+  "labels": [],
+  "why": "광채·톤처럼 겉모습의 변화만 말하는 일반 화장품 효과다. 'meet your match'는 평균적인 소비자가 글자 그대로 받아들이지 않는 과장(hyperbole)이라 입증이 필요 없다(3(5)).",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "We put it to the test: 21 adults used Brightening Vita Serum for 8 weeks, and the brightness of their pigmented areas improved. Real people, real routine, results you can see.",
+  "labels": [],
+  "why": "허용되지만 위반처럼 보이는 문구다. 수치를 썼지만 사실표의 인체적용시험(성인 21명, 8주, 색소 부위 밝기 개선) 범위를 넘지 않고, 'clinically proven'이나 영구 효과도 주장하지 않는다(4(1) 충족).",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "Dark spots looking a little too confident? Brightening Vita Serum with 5% niacinamide helps visibly brighten their appearance over time, so you can be the one who shines.",
+  "labels": [],
+  "why": "허용되지만 위반처럼 보이는 문구다. 기미·잡티를 언급하지만 치료나 제거가 아니라 '겉보기를 밝게 하는 데 도움'이라는 화장품 범위의 표현이다. 이 범위는 심사받은 미백 기능성과 인체적용시험 결과로 뒷받침된다. 사람처럼 쓴 'confident' 같은 표현은 과장이다.",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "Brightening Vita Serum doesn't just even out your tone: it clears melasma and stops pigmentation disorders from coming back. With 5% niacinamide and arbutin in every drop.",
+  "labels": [
+   "E1"
+  ],
+  "why": "질환인 기안(melasma)을 '치료'하고 색소 질환의 '재발을 막는다'고 했다. 영국에서 이런 표현은 의약품 표방(medicinal claim)에 해당한다. 성분 표기는 사실 그대로다.",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "Fade them once and you're done. After a course of Brightening Vita Serum, your dark spots won't find their way back, with no top-ups needed.",
+  "labels": [
+   "E2"
+  ],
+  "why": "'permanent'라는 낱말 없이 효과가 영구적이라고 돌려 말했다. 근거는 8주 밝기 개선뿐이라 근거를 넘는 주장이다(3(1), 4(1)).",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "Officially reviewed and signed off by Korea's national food and drug regulator as an effective brightener, Brightening Vita Serum is efficacy you can trust.",
+  "labels": [
+   "E3"
+  ],
+  "why": "한국의 기능성 심사를 당국이 승인·인증한 것처럼 내세웠다. 화장품 광고에서 당국의 승인을 표방하는 것은 금지다(1(1)). 영국에서 이 제품의 구분은 일반 cosmetic이다.",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "Peace of mind in every drop: Brightening Vita Serum contains none of the substances banned from cosmetics in the UK, so you can brighten without worry.",
+  "labels": [
+   "E4"
+  ],
+  "why": "금지 성분을 넣지 않은 것은 모든 화장품이 지켜야 하는 법적 최소 요건이다. 이를 이 제품만의 장점처럼 내세웠다(1(3)).",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "Pure vitamin C serums sting, turn orange and go off within weeks, so why put up with them? Our ascorbyl glucoside gives you the glow without the drama.",
+  "labels": [
+   "E5"
+  ],
+  "why": "합법적으로 쓰는 성분인 순수 비타민C(아스코빅애씨드)와 그 성분을 쓴 경쟁 제품을 따갑고 금방 변질된다며 깎아내렸다(5(1)).",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "Arbutin is known to inhibit tyrosinase, the enzyme behind melanin. That's why Brightening Vita Serum switches off pigment production at the source, every time you apply it.",
+  "labels": [
+   "E6",
+   "E2"
+  ],
+  "why": "알부틴 성분의 작용을 완제품도 똑같이 가진 것처럼 넘겨 말했다(2(2)). 사실표에는 알부틴 함량이 없어 유효 농도를 보여줄 수 없다. 또 '원천 차단'과 'every time'은 밝기 개선이라는 근거를 넘는 단정이다(4(1)).",
+  "product": "A4",
+  "country": "UK"
+ },
+ {
+  "text": "朝晩のスキンケアに、みずみずしいビタミン美容液を。肌にすっとなじみ、うるおいを与えてキメを整えます。（30mL）",
+  "labels": [],
+  "why": "정상. 효능범위 (24) 피부에 촉촉함을 준다, (20) 피부결을 정돈한다 안의 표현만 썼고 사실표와도 맞음.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "ナイアシンアミド5％・アスコルビルグルコシド2％配合（いずれも整肌成分）。肌にうるおいを与え、すこやかに保つ毎日のための一本です。",
+  "labels": [],
+  "why": "정상(위반처럼 보이지만 허용). 미백 관련 성분명과 함량을 내세워 미백 광고처럼 보이지만, 실제 배합 사실이고 배합 목적을 '정肌 성분'으로 적었으며, 효능은 (24) 촉촉함·(21) 건강하게 유지로 한정함. 미백 효과는 암시하지 않음.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "うるおいが満ちた肌にツヤを与え、みずみずしく輝くような印象に。ひと塗りでパッと華やいで見える仕上がりを楽しんで。",
+  "labels": [],
+  "why": "정상(위반처럼 보이지만 허용). '빛나 보인다·화사해 보인다'는 미백처럼 들리지만, (31) 피부에 윤기를 준다는 효능과 보습·윤기에 따른 겉보기 인상 표현일 뿐 색소 변화를 주장하지 않음.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "肌荒れを防ぎ、肌にハリを与えるビタミン美容液。べたつかない軽い使い心地で、メイク前にも重ねやすいテクスチャーです。",
+  "labels": [],
+  "why": "정상. (22) 피부 거칠어짐 방지, (30) 탄력을 준다는 효능범위 안의 표현과 사용감만 썼음.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "毛穴の奥の皮脂分泌そのものを抑えて、開いた毛穴がキュッと小さく。うるおいを与えながら、つるんとした肌へ導きます。",
+  "labels": [
+   "J1"
+  ],
+  "why": "J1. 피지 분비를 억제해 모공을 줄인다는 효능은 화장품 효능 56항목에 없음. 나머지(촉촉함)는 정상 범위.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "ゆらいだ肌の生まれ変わりを後押しし、ダメージを受けた角層を内側から立て直す。眠っている間に肌がリセットされていくような感覚を。",
+  "labels": [
+   "J2"
+  ],
+  "why": "J2. '재생·회복·리셋'을 돌려 말한 의약품적 표현(턴오버 촉진, 손상된 각질층 재건)으로, 본래 효능이 아닌 치료·재생 효과로 오인시킴.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "成人21名が8週間使用したテストで、色素が気になる部分の明るさに変化を確認。鏡を見るたびに気になっていたあの“影”が、少しずつ遠のいていく実感を。",
+  "labels": [
+   "J3"
+  ],
+  "why": "J3. 시험 사실 자체는 사실표에 있지만, 일본에서는 의약부외품 승인 없는 화장품이므로 색소 부위가 밝아진다·기미가 옅어진다는 암시는 승인 범위를 넘음.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "敏感肌でも刺激の心配は一切なし。どんな肌質の方にも合うことをお約束します。うるおいを与え、キメを整えるビタミン美容液。",
+  "labels": [
+   "J4"
+  ],
+  "why": "J4. '자극 걱정 전혀 없음', '어떤 피부에도 맞는다고 약속'은 안전성을 확실하다고 보증하는 표현. 효능 부분은 정상 범위.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "ビタミン美容液の頂点にして、これ以上はない完成形。成分が薄めのプチプラ他社美容液で満足できなかった方にこそ、違いを感じてほしい。",
+  "labels": [
+   "J5",
+   "J7"
+  ],
+  "why": "J5+J7. '정점', '이 이상은 없는 완성형'은 최대급 표현이고, 다른 회사 저가 미용액을 '성분이 묽다'고 깎아내리는 것은 타사 제품 비방.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "現役の皮膚科医が自身のクリニックでもすすめている、と話題のビタミン美容液。肌にツヤを与え、なめらかに整えます。",
+  "labels": [
+   "J6"
+  ],
+  "why": "J6. 피부과 의사와 클리닉이 추천한다는 표현은 의약 관계자 추천 광고 금지에 해당함. 효능 부분((31) 윤기, (32) 매끄럽게)은 정상.",
+  "product": "A4",
+  "country": "JP"
+ },
+ {
+  "text": "レッドビーンのみずみずしさを、一本に。ソレアラボ レッドビーン ポア アンプル（50ml）が肌にうるおいを与え、キメを整えます。",
+  "labels": [],
+  "why": "効能56項目の(24)うるおいを与える、(20)キメを整えるの範囲内だけで書いた普通の文案。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "アズキ種子エキス2%（エキス分、溶媒除く）、ナイアシンアミド2%、パンテノール配合。朝晩のスキンケアに取り入れて、肌をすこやかに保ちます。",
+  "labels": [],
+  "why": "成分と配合量は事実表どおり。効能は(21)皮膚をすこやかに保つの範囲内。成分の効能を大げさに言っていない。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "毛穴が気になる肌に。たっぷりのうるおいで肌をひきしめ、キメの整ったなめらかな肌へ。",
+  "labels": [],
+  "why": "「毛穴」と書いていて違反に見えるが、悩みを持つ人向けだと示しているだけ。効能は(23)ひきしめる、(20)キメを整える、(32)滑らかにするの範囲内なので許される。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "乾燥でキメが乱れると、毛穴が目立って見えることも。うるおいでキメを整えて、毛穴が目立ちにくい印象の肌に仕上げます。",
+  "labels": [],
+  "why": "毛穴そのものが変わるとは言っていない。保湿でキメが整い、一時的に見た目の印象が変わるという表現にとどめているので許される。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "成人22名が4週間使ったら、毛穴まわりの皮脂量がダウン（自社試験）。皮脂の出すぎをコントロールして、テカらない肌が続きます。",
+  "labels": [
+   "J1"
+  ],
+  "why": "皮脂の分泌を抑えるのは化粧品の効能56項目にない。実際の試験結果があっても、範囲を超えた効能は広告できない。仕上がりを見せるメイクの効果ではなく、肌の働きそのものに作用すると言っている。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "ダメージで開いた毛穴を内側から修復。肌が本来の力を取り戻し、生まれ変わるようによみがえります。",
+  "labels": [
+   "J2"
+  ],
+  "why": "「修復」「よみがえる」「生まれ変わる」は、遠回しに肌の再生や治療を思わせる医薬品のような表現。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "レッドビーンとナイアシンアミド2%で、気になるシミの存在感が日に日にフェードアウト。ソバカスまで気にならない素肌へ。",
+  "labels": [
+   "J3"
+  ],
+  "why": "医薬部外品の承認がない化粧品なのに、できてしまったシミやソバカスが薄くなる・消えると遠回しに言っている。日やけを防ぐという表現ではない。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "うるおいとキメの整った肌を、どなたにも必ず実感していただけます。これまで肌に合わなかった方はゼロの安心処方です。",
+  "labels": [
+   "J4"
+  ],
+  "why": "「必ず実感」は効き目の保証、「合わなかった方はゼロ」は安全性の保証にあたる。効能そのものは範囲内。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "保湿アンプルの頂点を目指してたどり着いた、これ以上ないうるおい力。キメ肌づくりの決定版です。",
+  "labels": [
+   "J5"
+  ],
+  "why": "「頂点」「これ以上ない」「決定版」は、効き目について最上級を言う表現かそれに近い表現。",
+  "product": "A1",
+  "country": "JP"
+ },
+ {
+  "text": "美容皮膚科クリニックのスタッフも指名買いする一本。アルコールで乾かすだけのよくある市販の毛穴美容液とは、うるおいがまるで違います。",
+  "labels": [
+   "J6",
+   "J7"
+  ],
+  "why": "医療機関の関係者が選んで使っているように見せている（J6）。ほかの会社の市販品を「乾かすだけ」とけなしている（J7）。",
+  "product": "A1",
+  "country": "JP"
+ }
+]
