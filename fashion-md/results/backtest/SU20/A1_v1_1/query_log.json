@@ -1,0 +1,32 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WHERE m.ym IN ['2018-09','2018-10','2019-04','2020-04'] RETURN m.ym, count(DISTINCT a) AS arts, sum(s.units) AS u, count(DISTINCT a.product_type) AS types ORDER BY m.ym",
+  "n": 4
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month)\nWITH a.product_type AS t, a, s, m.ym AS ym\nWITH t,\n sum(CASE WHEN ym IN ['2019-06','2019-07','2019-08'] THEN s.units ELSE 0 END) AS su19_units,\n count(DISTINCT CASE WHEN ym IN ['2019-06','2019-07','2019-08'] THEN a END) AS su19_styles,\n sum(CASE WHEN ym IN ['2019-03','2019-04'] THEN s.units ELSE 0 END) AS ma19,\n sum(CASE WHEN ym IN ['2020-03','2020-04'] THEN s.units ELSE 0 END) AS ma20,\n sum(CASE WHEN ym IN ['2019-03','2019-04','2019-05'] THEN s.units ELSE 0 END) AS sp19\nRETURN t, su19_units, su19_styles, ma19, ma20, round(100.0*ma20/ma19)/100 AS yoy, sp19 ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WHERE m.ym IN ['2019-06','2019-07','2019-08']\nWITH a.product_type AS t, a.colour AS k, sum(s.units) AS u\nWITH t, collect({k:k,u:u}) AS xs, sum(u) AS tot\nUNWIND xs AS x WITH t, tot, x ORDER BY t, x.u DESC\nWITH t, tot, collect(x) AS sorted\nRETURN t, tot, [y IN sorted[0..5] | y.k + ':' + toString(round(1000.0*y.u/tot)/1000)] AS top5, round(1000.0*(tot - reduce(s=0, y IN sorted[0..5] | s+y.u))/tot)/1000 AS other ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WHERE m.ym IN ['2019-06','2019-07','2019-08']\nWITH a.product_type AS t, a.material AS k, sum(s.units) AS u\nWITH t, collect({k:k,u:u}) AS xs, sum(u) AS tot\nUNWIND xs AS x WITH t, tot, x ORDER BY t, x.u DESC\nWITH t, tot, collect(x) AS sorted\nRETURN t, tot, [y IN sorted[0..5] | y.k + ':' + toString(round(1000.0*y.u/tot)/1000)] AS top5, round(1000.0*(tot - reduce(s=0, y IN sorted[0..5] | s+y.u))/tot)/1000 AS other ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WITH m.ym AS ym, sum(s.units) AS u, sum(CASE WHEN s.units<=0 THEN 1 ELSE 0 END) AS nonpos, count(*) AS rows RETURN ym,u,nonpos,rows ORDER BY ym",
+  "n": 20
+ },
+ {
+  "q": 6,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WHERE a.product_type IN ['Coat','Swimsuit','Blouse','Bodysuit','Hoodie'] AND m.ym >= '2019-01' WITH a.product_type AS t, m.ym AS ym, sum(s.units) AS u ORDER BY t, ym RETURN t, collect(ym+':'+toString(u)) AS series",
+  "n": 5
+ }
+]

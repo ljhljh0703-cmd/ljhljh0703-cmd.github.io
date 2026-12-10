@@ -1,0 +1,93 @@
+{
+ "통과": true,
+ "문제": {},
+ "근거 유효": 63,
+ "근거 전체": 63,
+ "근거 유효율": 1.0,
+ "수량": {
+  "Bikini top": {
+   "units": 241825,
+   "styles": 489
+  },
+  "Blazer": {
+   "units": 26165,
+   "styles": 222
+  },
+  "Blouse": {
+   "units": 146385,
+   "styles": 1254
+  },
+  "Bodysuit": {
+   "units": 15838,
+   "styles": 120
+  },
+  "Cardigan": {
+   "units": 15992,
+   "styles": 160
+  },
+  "Coat": {
+   "units": 2585,
+   "styles": 94
+  },
+  "Dress": {
+   "units": 363135,
+   "styles": 2422
+  },
+  "Hoodie": {
+   "units": 6369,
+   "styles": 65
+  },
+  "Jacket": {
+   "units": 16983,
+   "styles": 398
+  },
+  "Jumpsuit/Playsuit": {
+   "units": 13524,
+   "styles": 79
+  },
+  "Leggings/Tights": {
+   "units": 18149,
+   "styles": 129
+  },
+  "Shirt": {
+   "units": 45670,
+   "styles": 298
+  },
+  "Shorts": {
+   "units": 160221,
+   "styles": 389
+  },
+  "Skirt": {
+   "units": 83093,
+   "styles": 615
+  },
+  "Sweater": {
+   "units": 81401,
+   "styles": 1076
+  },
+  "Swimsuit": {
+   "units": 41469,
+   "styles": 178
+  },
+  "Swimwear bottom": {
+   "units": 231770,
+   "styles": 431
+  },
+  "T-shirt": {
+   "units": 145928,
+   "styles": 700
+  },
+  "Top": {
+   "units": 134456,
+   "styles": 1023
+  },
+  "Trousers": {
+   "units": 246884,
+   "styles": 1568
+  },
+  "Vest top": {
+   "units": 198440,
+   "styles": 592
+  }
+ }
+}

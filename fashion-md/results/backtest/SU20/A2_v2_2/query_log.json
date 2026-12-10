@@ -1,0 +1,27 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (s:Season) RETURN s.id, s.name, s.start_month, s.end_month, s.months_known, s.complete ORDER BY s.start_month",
+  "n": 7
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (l:Lesson)-[:ABOUT]->(p:ProductType) RETURN l.id, l.text, l.learned_from, l.error_before, l.status, p.name",
+  "n": 0
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (p:ProductType)\nOPTIONAL MATCH (p)-[a:SOLD_IN]->(:Season {id:'SU19'})\nOPTIONAL MATCH (p)-[b:SOLD_IN]->(:Season {id:'SP19'})\nOPTIONAL MATCH (p)-[c:SOLD_IN]->(:Season {id:'SP20'})\nOPTIONAL MATCH (p)-[m1:SOLD_MONTH]->(:Month {ym:'2019-03'})\nOPTIONAL MATCH (p)-[m2:SOLD_MONTH]->(:Month {ym:'2019-04'})\nOPTIONAL MATCH (p)-[n1:SOLD_MONTH]->(:Month {ym:'2020-03'})\nOPTIONAL MATCH (p)-[n2:SOLD_MONTH]->(:Month {ym:'2020-04'})\nRETURN p.name AS type, a.units AS su19_units, a.styles AS su19_styles, b.units AS sp19_units, b.styles AS sp19_styles, c.units AS sp20_units, c.styles AS sp20_styles, m1.units+m2.units AS sp19_m34, n1.units+n2.units AS sp20_m34, round(100.0*(n1.units+n2.units)/(m1.units+m2.units))/100.0 AS yoy_ratio ORDER BY type",
+  "n": 21
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (p:ProductType)-[r:COLOUR_SHARE {season:'SU19'}]->(c:Colour)\nWITH p, r, c ORDER BY r.share DESC\nWITH p, collect(c.name+':'+toString(round(r.share*1000)/1000.0))[0..5] AS cols, sum(r.share) AS tot\nRETURN p.name AS type, cols, tot ORDER BY type",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (p:ProductType)-[r:MATERIAL_SHARE {season:'SU19'}]->(c:Material)\nWITH p, r, c ORDER BY r.share DESC\nWITH p, collect(c.name+':'+toString(round(r.share*1000)/1000.0))[0..5] AS mats, sum(r.share) AS tot\nRETURN p.name AS type, mats, tot ORDER BY type",
+  "n": 21
+ }
+]

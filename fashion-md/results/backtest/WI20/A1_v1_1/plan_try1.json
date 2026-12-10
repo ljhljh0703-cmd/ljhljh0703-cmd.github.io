@@ -1,0 +1,1083 @@
+{
+ "season": "WI20",
+ "summary": "2019-20 겨울은 작년 같은 시즌(2018-12~2019-02) 실적을 기준으로 잡고, 올해 10월 판매가 작년 10월 대비 얼마나 늘거나 줄었는지를 절반만 반영해 배율을 정했다. 한 달치 추세라 과대 반응을 피하려고 변화폭을 절반으로 줄이고 0.7~1.4 안에 묶었다. 원피스·탑·후디·보디수트·점프수트는 최근 상승세라 늘리고, 수영복류와 티셔츠·반바지·셔츠·민소매는 10월 판매가 크게 줄어 줄인다. 스웨터·바지·코트·레깅스·스커트는 작년 수준을 유지한다. 색은 검정 중심이고, 소재는 겨울 니트·울·우븐이 중심이다. 색·소재 비중은 작년 겨울과 올해 9~10월 비중을 50:50으로 섞었다. 그래프에 교훈 데이터는 없어 교훈은 쓰지 않았다.",
+ "items": [
+  {
+   "type": "Bikini top",
+   "units": {
+    "basis": "Q3:0:w_units",
+    "factor": 0.75,
+    "reason": "작년 겨울 76,946장 기준. 10월 판매가 작년 대비 0.503배로 크게 줄어 변화폭의 절반만 반영해 0.75."
+   },
+   "styles": {
+    "basis": "Q3:0:w_styles",
+    "factor": 1.0,
+    "reason": "10월 운영 스타일은 1.28배로 늘었지만 수요가 줄고 있어 스타일 수는 작년 수준으로 유지."
+   },
+   "colour_mix": {
+    "Black": 0.406,
+    "Blue": 0.099,
+    "White": 0.091,
+    "Red": 0.083,
+    "Green": 0.071,
+    "기타": 0.25
+   },
+   "material_mix": {
+    "Swim fabric": 0.965,
+    "Lace": 0.033,
+    "기타": 0.002
+   },
+   "facts": [
+    {
+     "ref": "Q3:0:w_units",
+     "value": 76946,
+     "says": "작년 겨울 비키니 탑 76,946장"
+    },
+    {
+     "ref": "Q3:0:w_styles",
+     "value": 342,
+     "says": "작년 겨울 운영 스타일 342개"
+    },
+    {
+     "ref": "Q3:0:oct_yoy",
+     "value": 0.503,
+     "says": "10월 판매가 작년 10월의 0.503배"
+    },
+    {
+     "ref": "Q3:0:st_yoy",
+     "value": 1.28,
+     "says": "10월 운영 스타일은 작년 10월의 1.28배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Blazer",
+   "units": {
+    "basis": "Q3:1:w_units",
+    "factor": 0.92,
+    "reason": "작년 겨울 42,635장 기준. 10월이 0.844배라 절반 반영해 0.92."
+   },
+   "styles": {
+    "basis": "Q3:1:w_styles",
+    "factor": 0.95,
+    "reason": "10월 스타일 수 0.906배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.449,
+    "Grey": 0.124,
+    "Blue": 0.091,
+    "Beige": 0.075,
+    "Red": 0.054,
+    "기타": 0.207
+   },
+   "material_mix": {
+    "Woven fabric": 0.78,
+    "Jersey": 0.083,
+    "Viscose": 0.059,
+    "Linen": 0.017,
+    "Jacquard": 0.013,
+    "기타": 0.048
+   },
+   "facts": [
+    {
+     "ref": "Q3:1:w_units",
+     "value": 42635,
+     "says": "작년 겨울 블레이저 42,635장"
+    },
+    {
+     "ref": "Q3:1:w_styles",
+     "value": 240,
+     "says": "작년 겨울 스타일 240개"
+    },
+    {
+     "ref": "Q3:1:oct_yoy",
+     "value": 0.844,
+     "says": "10월 판매 작년 대비 0.844배"
+    },
+    {
+     "ref": "Q3:1:st_yoy",
+     "value": 0.906,
+     "says": "10월 스타일 수 작년 대비 0.906배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Blouse",
+   "units": {
+    "basis": "Q3:2:w_units",
+    "factor": 0.89,
+    "reason": "작년 겨울 141,597장 기준. 10월이 0.779배라 절반 반영해 0.89."
+   },
+   "styles": {
+    "basis": "Q3:2:w_styles",
+    "factor": 0.97,
+    "reason": "10월 스타일 수 0.945배의 절반 반영."
+   },
+   "colour_mix": {
+    "White": 0.249,
+    "Black": 0.249,
+    "Beige": 0.112,
+    "Blue": 0.111,
+    "Green": 0.054,
+    "기타": 0.225
+   },
+   "material_mix": {
+    "Woven fabric": 0.554,
+    "Viscose": 0.18,
+    "Crepe": 0.08,
+    "Cotton": 0.05,
+    "Satin": 0.028,
+    "기타": 0.108
+   },
+   "facts": [
+    {
+     "ref": "Q3:2:w_units",
+     "value": 141597,
+     "says": "작년 겨울 블라우스 141,597장"
+    },
+    {
+     "ref": "Q3:2:w_styles",
+     "value": 1380,
+     "says": "작년 겨울 스타일 1,380개"
+    },
+    {
+     "ref": "Q3:2:oct_yoy",
+     "value": 0.779,
+     "says": "10월 판매 작년 대비 0.779배"
+    },
+    {
+     "ref": "Q3:2:st_yoy",
+     "value": 0.945,
+     "says": "10월 스타일 수 작년 대비 0.945배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Bodysuit",
+   "units": {
+    "basis": "Q3:3:w_units",
+    "factor": 1.3,
+    "reason": "작년 겨울 6,084장 기준. 10월이 2.114배로 급증했지만 규모가 작아 상한 근처인 1.3으로 제한."
+   },
+   "styles": {
+    "basis": "Q3:3:w_styles",
+    "factor": 1.3,
+    "reason": "10월 스타일 수가 2.326배로 늘었지만 과대 반응을 피해 1.3으로 제한."
+   },
+   "colour_mix": {
+    "Black": 0.684,
+    "White": 0.071,
+    "Khaki green": 0.057,
+    "Red": 0.049,
+    "Beige": 0.039,
+    "기타": 0.1
+   },
+   "material_mix": {
+    "Jersey": 0.6,
+    "Knit": 0.169,
+    "Lace": 0.111,
+    "Mesh": 0.06,
+    "Crepe": 0.034,
+    "기타": 0.026
+   },
+   "facts": [
+    {
+     "ref": "Q3:3:w_units",
+     "value": 6084,
+     "says": "작년 겨울 보디수트 6,084장"
+    },
+    {
+     "ref": "Q3:3:w_styles",
+     "value": 55,
+     "says": "작년 겨울 스타일 55개"
+    },
+    {
+     "ref": "Q3:3:oct_yoy",
+     "value": 2.114,
+     "says": "10월 판매 작년 대비 2.114배"
+    },
+    {
+     "ref": "Q3:3:st_yoy",
+     "value": 2.326,
+     "says": "10월 스타일 수 작년 대비 2.326배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Cardigan",
+   "units": {
+    "basis": "Q3:4:w_units",
+    "factor": 0.93,
+    "reason": "작년 겨울 28,734장 기준. 10월 0.862배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:4:w_styles",
+    "factor": 1.03,
+    "reason": "10월 스타일 수 1.056배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.237,
+    "Grey": 0.23,
+    "Beige": 0.209,
+    "Blue": 0.077,
+    "Brown": 0.058,
+    "기타": 0.189
+   },
+   "material_mix": {
+    "Knit": 0.806,
+    "Wool": 0.192,
+    "기타": 0.002
+   },
+   "facts": [
+    {
+     "ref": "Q3:4:w_units",
+     "value": 28734,
+     "says": "작년 겨울 가디건 28,734장"
+    },
+    {
+     "ref": "Q3:4:w_styles",
+     "value": 174,
+     "says": "작년 겨울 스타일 174개"
+    },
+    {
+     "ref": "Q3:4:oct_yoy",
+     "value": 0.862,
+     "says": "10월 판매 작년 대비 0.862배"
+    },
+    {
+     "ref": "Q3:4:st_yoy",
+     "value": 1.056,
+     "says": "10월 스타일 수 작년 대비 1.056배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Coat",
+   "units": {
+    "basis": "Q3:5:w_units",
+    "factor": 1.0,
+    "reason": "작년 겨울 14,295장 기준. 10월이 1.001배로 작년과 같아 그대로 유지."
+   },
+   "styles": {
+    "basis": "Q3:5:w_styles",
+    "factor": 1.09,
+    "reason": "10월 스타일 수 1.174배의 절반 반영."
+   },
+   "colour_mix": {
+    "Beige": 0.294,
+    "Black": 0.224,
+    "Grey": 0.137,
+    "Brown": 0.083,
+    "Blue": 0.068,
+    "기타": 0.194
+   },
+   "material_mix": {
+    "Wool": 0.631,
+    "Woven fabric": 0.185,
+    "Faux fur": 0.081,
+    "Cotton": 0.022,
+    "기타": 0.081
+   },
+   "facts": [
+    {
+     "ref": "Q3:5:w_units",
+     "value": 14295,
+     "says": "작년 겨울 코트 14,295장"
+    },
+    {
+     "ref": "Q3:5:w_styles",
+     "value": 126,
+     "says": "작년 겨울 스타일 126개"
+    },
+    {
+     "ref": "Q3:5:oct_yoy",
+     "value": 1.001,
+     "says": "10월 판매 작년과 같은 수준"
+    },
+    {
+     "ref": "Q3:5:st_yoy",
+     "value": 1.174,
+     "says": "10월 스타일 수 작년 대비 1.174배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Dress",
+   "units": {
+    "basis": "Q3:6:w_units",
+    "factor": 1.16,
+    "reason": "작년 겨울 140,504장 기준. 10월이 1.325배로 늘어 절반 반영해 1.16."
+   },
+   "styles": {
+    "basis": "Q3:6:w_styles",
+    "factor": 1.11,
+    "reason": "10월 스타일 수 1.223배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.437,
+    "Blue": 0.092,
+    "Green": 0.087,
+    "Beige": 0.065,
+    "White": 0.057,
+    "기타": 0.262
+   },
+   "material_mix": {
+    "Woven fabric": 0.253,
+    "Viscose": 0.189,
+    "Jersey": 0.174,
+    "Knit": 0.094,
+    "Crepe": 0.088,
+    "기타": 0.202
+   },
+   "facts": [
+    {
+     "ref": "Q3:6:w_units",
+     "value": 140504,
+     "says": "작년 겨울 원피스 140,504장"
+    },
+    {
+     "ref": "Q3:6:w_styles",
+     "value": 1825,
+     "says": "작년 겨울 스타일 1,825개"
+    },
+    {
+     "ref": "Q3:6:oct_yoy",
+     "value": 1.325,
+     "says": "10월 판매 작년 대비 1.325배"
+    },
+    {
+     "ref": "Q3:6:st_yoy",
+     "value": 1.223,
+     "says": "10월 스타일 수 작년 대비 1.223배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Hoodie",
+   "units": {
+    "basis": "Q3:7:w_units",
+    "factor": 1.14,
+    "reason": "작년 겨울 11,988장 기준. 10월 1.275배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:7:w_styles",
+    "factor": 0.94,
+    "reason": "10월 스타일 수 0.887배의 절반 반영."
+   },
+   "colour_mix": {
+    "White": 0.231,
+    "Black": 0.19,
+    "Grey": 0.118,
+    "Beige": 0.105,
+    "Blue": 0.059,
+    "기타": 0.297
+   },
+   "material_mix": {
+    "Sweatshirt fabric": 0.668,
+    "Faux fur": 0.153,
+    "Knit": 0.14,
+    "Wool": 0.031,
+    "기타": 0.008
+   },
+   "facts": [
+    {
+     "ref": "Q3:7:w_units",
+     "value": 11988,
+     "says": "작년 겨울 후디 11,988장"
+    },
+    {
+     "ref": "Q3:7:w_styles",
+     "value": 74,
+     "says": "작년 겨울 스타일 74개"
+    },
+    {
+     "ref": "Q3:7:oct_yoy",
+     "value": 1.275,
+     "says": "10월 판매 작년 대비 1.275배"
+    },
+    {
+     "ref": "Q3:7:st_yoy",
+     "value": 0.887,
+     "says": "10월 스타일 수 작년 대비 0.887배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Jacket",
+   "units": {
+    "basis": "Q3:8:w_units",
+    "factor": 0.93,
+    "reason": "작년 겨울 48,328장 기준. 10월 0.859배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:8:w_styles",
+    "factor": 1.03,
+    "reason": "10월 스타일 수 1.053배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.411,
+    "Beige": 0.121,
+    "Blue": 0.104,
+    "Brown": 0.082,
+    "White": 0.066,
+    "기타": 0.216
+   },
+   "material_mix": {
+    "Faux fur": 0.324,
+    "Woven fabric": 0.183,
+    "Wool": 0.166,
+    "Leather-look": 0.055,
+    "Denim": 0.047,
+    "기타": 0.225
+   },
+   "facts": [
+    {
+     "ref": "Q3:8:w_units",
+     "value": 48328,
+     "says": "작년 겨울 재킷 48,328장"
+    },
+    {
+     "ref": "Q3:8:w_styles",
+     "value": 458,
+     "says": "작년 겨울 스타일 458개"
+    },
+    {
+     "ref": "Q3:8:oct_yoy",
+     "value": 0.859,
+     "says": "10월 판매 작년 대비 0.859배"
+    },
+    {
+     "ref": "Q3:8:st_yoy",
+     "value": 1.053,
+     "says": "10월 스타일 수 작년 대비 1.053배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Jumpsuit/Playsuit",
+   "units": {
+    "basis": "Q3:9:w_units",
+    "factor": 1.4,
+    "reason": "작년 겨울 2,034장 기준. 10월이 4.337배로 급증했지만 규모가 작아 상한 1.4로 제한."
+   },
+   "styles": {
+    "basis": "Q3:9:w_styles",
+    "factor": 1.38,
+    "reason": "10월 스타일 수 1.756배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.518,
+    "Khaki green": 0.165,
+    "White": 0.09,
+    "Blue": 0.06,
+    "Green": 0.045,
+    "기타": 0.122
+   },
+   "material_mix": {
+    "Viscose": 0.287,
+    "Crepe": 0.206,
+    "Woven fabric": 0.131,
+    "Lace": 0.074,
+    "Knit": 0.072,
+    "기타": 0.23
+   },
+   "facts": [
+    {
+     "ref": "Q3:9:w_units",
+     "value": 2034,
+     "says": "작년 겨울 점프수트 2,034장"
+    },
+    {
+     "ref": "Q3:9:w_styles",
+     "value": 50,
+     "says": "작년 겨울 스타일 50개"
+    },
+    {
+     "ref": "Q3:9:oct_yoy",
+     "value": 4.337,
+     "says": "10월 판매 작년 대비 4.337배"
+    },
+    {
+     "ref": "Q3:9:st_yoy",
+     "value": 1.756,
+     "says": "10월 스타일 수 작년 대비 1.756배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Leggings/Tights",
+   "units": {
+    "basis": "Q3:10:w_units",
+    "factor": 0.99,
+    "reason": "작년 겨울 32,499장 기준. 10월 0.976배로 거의 같아 0.99."
+   },
+   "styles": {
+    "basis": "Q3:10:w_styles",
+    "factor": 1.1,
+    "reason": "10월 스타일 수 1.193배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.859,
+    "Grey": 0.068,
+    "Beige": 0.029,
+    "Brown": 0.011,
+    "Blue": 0.009,
+    "기타": 0.024
+   },
+   "material_mix": {
+    "Jersey": 0.387,
+    "Leather-look": 0.047,
+    "Knit": 0.037,
+    "Fleece": 0.03,
+    "Lace": 0.026,
+    "기타": 0.473
+   },
+   "facts": [
+    {
+     "ref": "Q3:10:w_units",
+     "value": 32499,
+     "says": "작년 겨울 레깅스 32,499장"
+    },
+    {
+     "ref": "Q3:10:w_styles",
+     "value": 110,
+     "says": "작년 겨울 스타일 110개"
+    },
+    {
+     "ref": "Q3:10:oct_yoy",
+     "value": 0.976,
+     "says": "10월 판매 작년 대비 0.976배"
+    },
+    {
+     "ref": "Q3:10:st_yoy",
+     "value": 1.193,
+     "says": "10월 스타일 수 작년 대비 1.193배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Shirt",
+   "units": {
+    "basis": "Q3:11:w_units",
+    "factor": 0.88,
+    "reason": "작년 겨울 36,176장 기준. 10월 0.768배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:11:w_styles",
+    "factor": 0.88,
+    "reason": "10월 스타일 수 0.753배의 절반 반영."
+   },
+   "colour_mix": {
+    "White": 0.387,
+    "Blue": 0.232,
+    "Black": 0.151,
+    "Pink": 0.049,
+    "Beige": 0.047,
+    "기타": 0.134
+   },
+   "material_mix": {
+    "Cotton": 0.518,
+    "Woven fabric": 0.172,
+    "Crepe": 0.077,
+    "Twill": 0.064,
+    "Viscose": 0.038,
+    "기타": 0.131
+   },
+   "facts": [
+    {
+     "ref": "Q3:11:w_units",
+     "value": 36176,
+     "says": "작년 겨울 셔츠 36,176장"
+    },
+    {
+     "ref": "Q3:11:w_styles",
+     "value": 290,
+     "says": "작년 겨울 스타일 290개"
+    },
+    {
+     "ref": "Q3:11:oct_yoy",
+     "value": 0.768,
+     "says": "10월 판매 작년 대비 0.768배"
+    },
+    {
+     "ref": "Q3:11:st_yoy",
+     "value": 0.753,
+     "says": "10월 스타일 수 작년 대비 0.753배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Shorts",
+   "units": {
+    "basis": "Q3:12:w_units",
+    "factor": 0.81,
+    "reason": "작년 겨울 14,227장 기준. 10월 0.614배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:12:w_styles",
+    "factor": 1.09,
+    "reason": "10월 스타일 수 1.175배의 절반 반영."
+   },
+   "colour_mix": {
+    "Blue": 0.277,
+    "Black": 0.226,
+    "White": 0.118,
+    "Grey": 0.105,
+    "Beige": 0.073,
+    "기타": 0.201
+   },
+   "material_mix": {
+    "Denim": 0.257,
+    "Sweatshirt fabric": 0.165,
+    "Woven fabric": 0.141,
+    "Viscose": 0.124,
+    "Jersey": 0.111,
+    "기타": 0.202
+   },
+   "facts": [
+    {
+     "ref": "Q3:12:w_units",
+     "value": 14227,
+     "says": "작년 겨울 반바지 14,227장"
+    },
+    {
+     "ref": "Q3:12:w_styles",
+     "value": 238,
+     "says": "작년 겨울 스타일 238개"
+    },
+    {
+     "ref": "Q3:12:oct_yoy",
+     "value": 0.614,
+     "says": "10월 판매 작년 대비 0.614배"
+    },
+    {
+     "ref": "Q3:12:st_yoy",
+     "value": 1.175,
+     "says": "10월 스타일 수 작년 대비 1.175배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Skirt",
+   "units": {
+    "basis": "Q3:13:w_units",
+    "factor": 1.03,
+    "reason": "작년 겨울 39,092장 기준. 10월 1.07배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:13:w_styles",
+    "factor": 1.05,
+    "reason": "10월 스타일 수 1.104배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.392,
+    "Beige": 0.13,
+    "Blue": 0.098,
+    "Red": 0.059,
+    "White": 0.053,
+    "기타": 0.268
+   },
+   "material_mix": {
+    "Woven fabric": 0.295,
+    "Leather-look": 0.122,
+    "Jersey": 0.081,
+    "Viscose": 0.067,
+    "Denim": 0.057,
+    "기타": 0.378
+   },
+   "facts": [
+    {
+     "ref": "Q3:13:w_units",
+     "value": 39092,
+     "says": "작년 겨울 스커트 39,092장"
+    },
+    {
+     "ref": "Q3:13:w_styles",
+     "value": 521,
+     "says": "작년 겨울 스타일 521개"
+    },
+    {
+     "ref": "Q3:13:oct_yoy",
+     "value": 1.07,
+     "says": "10월 판매 작년 대비 1.07배"
+    },
+    {
+     "ref": "Q3:13:st_yoy",
+     "value": 1.104,
+     "says": "10월 스타일 수 작년 대비 1.104배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Sweater",
+   "units": {
+    "basis": "Q3:14:w_units",
+    "factor": 0.97,
+    "reason": "작년 겨울 273,724장 기준. 10월 0.946배의 절반 반영. 겨울 최대 품목이다."
+   },
+   "styles": {
+    "basis": "Q3:14:w_styles",
+    "factor": 0.99,
+    "reason": "10월 스타일 수 0.985배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.168,
+    "Grey": 0.164,
+    "Beige": 0.14,
+    "White": 0.114,
+    "Blue": 0.092,
+    "기타": 0.322
+   },
+   "material_mix": {
+    "Knit": 0.479,
+    "Wool": 0.379,
+    "Sweatshirt fabric": 0.062,
+    "Jersey": 0.048,
+    "Viscose": 0.013,
+    "기타": 0.019
+   },
+   "facts": [
+    {
+     "ref": "Q3:14:w_units",
+     "value": 273724,
+     "says": "작년 겨울 스웨터 273,724장"
+    },
+    {
+     "ref": "Q3:14:w_styles",
+     "value": 1408,
+     "says": "작년 겨울 스타일 1,408개"
+    },
+    {
+     "ref": "Q3:14:oct_yoy",
+     "value": 0.946,
+     "says": "10월 판매 작년 대비 0.946배"
+    },
+    {
+     "ref": "Q3:14:st_yoy",
+     "value": 0.985,
+     "says": "10월 스타일 수 작년 대비 0.985배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Swimsuit",
+   "units": {
+    "basis": "Q3:15:w_units",
+    "factor": 0.68,
+    "reason": "작년 겨울 25,236장 기준. 10월 0.361배로 급감해 절반 반영한 0.68."
+   },
+   "styles": {
+    "basis": "Q3:15:w_styles",
+    "factor": 1.0,
+    "reason": "스타일 수는 10월에 1.228배 늘었지만 수요가 줄고 있어 작년 수준 유지."
+   },
+   "colour_mix": {
+    "Black": 0.449,
+    "Blue": 0.11,
+    "Red": 0.107,
+    "White": 0.104,
+    "Orange": 0.052,
+    "기타": 0.178
+   },
+   "material_mix": {
+    "Swim fabric": 0.924,
+    "Lace": 0.017,
+    "기타": 0.059
+   },
+   "facts": [
+    {
+     "ref": "Q3:15:w_units",
+     "value": 25236,
+     "says": "작년 겨울 수영복 25,236장"
+    },
+    {
+     "ref": "Q3:15:w_styles",
+     "value": 131,
+     "says": "작년 겨울 스타일 131개"
+    },
+    {
+     "ref": "Q3:15:oct_yoy",
+     "value": 0.361,
+     "says": "10월 판매 작년 대비 0.361배"
+    },
+    {
+     "ref": "Q3:15:st_yoy",
+     "value": 1.228,
+     "says": "10월 스타일 수 작년 대비 1.228배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Swimwear bottom",
+   "units": {
+    "basis": "Q3:16:w_units",
+    "factor": 0.76,
+    "reason": "작년 겨울 70,867장 기준. 10월 0.525배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:16:w_styles",
+    "factor": 1.0,
+    "reason": "스타일 수는 10월에 1.269배 늘었지만 수요가 줄고 있어 작년 수준 유지."
+   },
+   "colour_mix": {
+    "Black": 0.41,
+    "Blue": 0.101,
+    "White": 0.097,
+    "Red": 0.085,
+    "Green": 0.074,
+    "기타": 0.233
+   },
+   "material_mix": {
+    "Swim fabric": 0.966,
+    "Lace": 0.023,
+    "기타": 0.011
+   },
+   "facts": [
+    {
+     "ref": "Q3:16:w_units",
+     "value": 70867,
+     "says": "작년 겨울 수영복 하의 70,867장"
+    },
+    {
+     "ref": "Q3:16:w_styles",
+     "value": 308,
+     "says": "작년 겨울 스타일 308개"
+    },
+    {
+     "ref": "Q3:16:oct_yoy",
+     "value": 0.525,
+     "says": "10월 판매 작년 대비 0.525배"
+    },
+    {
+     "ref": "Q3:16:st_yoy",
+     "value": 1.269,
+     "says": "10월 스타일 수 작년 대비 1.269배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "T-shirt",
+   "units": {
+    "basis": "Q3:17:w_units",
+    "factor": 0.77,
+    "reason": "작년 겨울 91,611장 기준. 10월 0.545배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:17:w_styles",
+    "factor": 0.86,
+    "reason": "10월 스타일 수 0.728배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.319,
+    "White": 0.314,
+    "Blue": 0.075,
+    "Beige": 0.067,
+    "Grey": 0.058,
+    "기타": 0.167
+   },
+   "material_mix": {
+    "Jersey": 0.811,
+    "Knit": 0.084,
+    "Viscose": 0.065,
+    "Linen": 0.017,
+    "기타": 0.023
+   },
+   "facts": [
+    {
+     "ref": "Q3:17:w_units",
+     "value": 91611,
+     "says": "작년 겨울 티셔츠 91,611장"
+    },
+    {
+     "ref": "Q3:17:w_styles",
+     "value": 665,
+     "says": "작년 겨울 스타일 665개"
+    },
+    {
+     "ref": "Q3:17:oct_yoy",
+     "value": 0.545,
+     "says": "10월 판매 작년 대비 0.545배"
+    },
+    {
+     "ref": "Q3:17:st_yoy",
+     "value": 0.728,
+     "says": "10월 스타일 수 작년 대비 0.728배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Top",
+   "units": {
+    "basis": "Q3:18:w_units",
+    "factor": 1.11,
+    "reason": "작년 겨울 129,119장 기준. 10월 1.213배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:18:w_styles",
+    "factor": 0.99,
+    "reason": "10월 스타일 수 0.989배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.393,
+    "White": 0.167,
+    "Beige": 0.117,
+    "Red": 0.048,
+    "Green": 0.046,
+    "기타": 0.229
+   },
+   "material_mix": {
+    "Jersey": 0.338,
+    "Knit": 0.255,
+    "Crepe": 0.09,
+    "Viscose": 0.071,
+    "Lace": 0.07,
+    "기타": 0.176
+   },
+   "facts": [
+    {
+     "ref": "Q3:18:w_units",
+     "value": 129119,
+     "says": "작년 겨울 탑 129,119장"
+    },
+    {
+     "ref": "Q3:18:w_styles",
+     "value": 1043,
+     "says": "작년 겨울 스타일 1,043개"
+    },
+    {
+     "ref": "Q3:18:oct_yoy",
+     "value": 1.213,
+     "says": "10월 판매 작년 대비 1.213배"
+    },
+    {
+     "ref": "Q3:18:st_yoy",
+     "value": 0.989,
+     "says": "10월 스타일 수 작년 대비 0.989배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Trousers",
+   "units": {
+    "basis": "Q3:19:w_units",
+    "factor": 0.9,
+    "reason": "작년 겨울 249,947장 기준. 10월 0.794배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:19:w_styles",
+    "factor": 1.02,
+    "reason": "10월 스타일 수 1.046배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.451,
+    "Blue": 0.22,
+    "Grey": 0.098,
+    "Beige": 0.049,
+    "White": 0.041,
+    "기타": 0.141
+   },
+   "material_mix": {
+    "Woven fabric": 0.282,
+    "Denim": 0.274,
+    "Twill": 0.184,
+    "Viscose": 0.042,
+    "Sweatshirt fabric": 0.035,
+    "기타": 0.183
+   },
+   "facts": [
+    {
+     "ref": "Q3:19:w_units",
+     "value": 249947,
+     "says": "작년 겨울 바지 249,947장"
+    },
+    {
+     "ref": "Q3:19:w_styles",
+     "value": 1470,
+     "says": "작년 겨울 스타일 1,470개"
+    },
+    {
+     "ref": "Q3:19:oct_yoy",
+     "value": 0.794,
+     "says": "10월 판매 작년 대비 0.794배"
+    },
+    {
+     "ref": "Q3:19:st_yoy",
+     "value": 1.046,
+     "says": "10월 스타일 수 작년 대비 1.046배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Vest top",
+   "units": {
+    "basis": "Q3:20:w_units",
+    "factor": 0.84,
+    "reason": "작년 겨울 51,064장 기준. 10월 0.674배의 절반 반영."
+   },
+   "styles": {
+    "basis": "Q3:20:w_styles",
+    "factor": 1.01,
+    "reason": "10월 스타일 수 1.028배의 절반 반영."
+   },
+   "colour_mix": {
+    "Black": 0.482,
+    "White": 0.217,
+    "Beige": 0.09,
+    "Blue": 0.062,
+    "Red": 0.032,
+    "기타": 0.117
+   },
+   "material_mix": {
+    "Jersey": 0.455,
+    "Lace": 0.176,
+    "Satin": 0.121,
+    "Woven fabric": 0.076,
+    "Viscose": 0.067,
+    "기타": 0.105
+   },
+   "facts": [
+    {
+     "ref": "Q3:20:w_units",
+     "value": 51064,
+     "says": "작년 겨울 민소매 51,064장"
+    },
+    {
+     "ref": "Q3:20:w_styles",
+     "value": 375,
+     "says": "작년 겨울 스타일 375개"
+    },
+    {
+     "ref": "Q3:20:oct_yoy",
+     "value": 0.674,
+     "says": "10월 판매 작년 대비 0.674배"
+    },
+    {
+     "ref": "Q3:20:st_yoy",
+     "value": 1.028,
+     "says": "10월 스타일 수 작년 대비 1.028배"
+    }
+   ],
+   "lessons_used": []
+  }
+ ]
+}

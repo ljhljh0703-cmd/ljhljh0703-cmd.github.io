@@ -1,0 +1,1001 @@
+{
+ "season": "SU20",
+ "summary": "2020 여름은 작년 여름(SU19) 판매를 기준으로 삼고, 2020-04 전년비와 3~4월 합산 전년비로 배율을 정했다. 대부분 품목이 전년 대비 0.8~0.95배 수준이라 소폭 감축하고, 수영복류는 Swimsuit을 크게(0.72배) 줄이며, Blouse·Top·Shorts·Coat는 큰 폭으로 줄였다. Bodysuit는 4월이 2.02배로 급등했으나 규모가 작아 증가분의 절반만 반영했다. Shirt, Vest top은 소폭 증가로 잡았다. 운영 스타일 수는 판매량보다 덜 줄여 다양성을 유지하고, 색·소재 비중은 작년 여름 실적 비중을 따랐다. 3~4월 데이터만 있어 4월 값이 흔들리는 품목(Hoodie, Jumpsuit)은 위험이 크다.",
+ "items": [
+  {
+   "type": "Bikini top",
+   "units": {
+    "basis": "Q3:0:su19_units",
+    "factor": 0.88,
+    "reason": "4월 전년비 0.92, 3~4월 합산 0.82. 급감 구간은 아니어서 합산과 4월의 중간값 0.88로 잡음."
+   },
+   "styles": {
+    "basis": "Q3:0:su19_styles",
+    "factor": 0.95,
+    "reason": "수량 감소보다 스타일 수 감소를 작게 잡음."
+   },
+   "colour_mix": {
+    "Black": 0.33,
+    "Blue": 0.15,
+    "White": 0.15,
+    "Orange": 0.08,
+    "Red": 0.08,
+    "기타": 0.21
+   },
+   "material_mix": {
+    "Swim fabric": 0.95,
+    "Lace": 0.04,
+    "기타": 0.01
+   },
+   "facts": [
+    {
+     "ref": "Q3:0:su19_units",
+     "value": 274801,
+     "says": "작년 여름 비키니 상의 274,801장"
+    },
+    {
+     "ref": "Q3:0:r04",
+     "value": 0.92,
+     "says": "4월 전년비 0.92"
+    },
+    {
+     "ref": "Q3:0:r0304",
+     "value": 0.82,
+     "says": "3~4월 합산 전년비 0.82"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Blazer",
+   "units": {
+    "basis": "Q3:1:su19_units",
+    "factor": 0.8,
+    "reason": "4월 전년비 0.77, 합산 0.81로 꾸준히 하락. L8에 따라 기준을 올리지 않고 작년 이하에서 시작, L3에 따라 다른 달(합산)과 함께 확인."
+   },
+   "styles": {
+    "basis": "Q3:1:su19_styles",
+    "factor": 0.9,
+    "reason": "수량 감소폭의 절반 정도만 반영."
+   },
+   "colour_mix": {
+    "Black": 0.27,
+    "White": 0.22,
+    "Beige": 0.11,
+    "Blue": 0.09,
+    "Grey": 0.08,
+    "기타": 0.23
+   },
+   "material_mix": {
+    "Woven fabric": 0.68,
+    "Linen": 0.09,
+    "Viscose": 0.07,
+    "Cotton": 0.05,
+    "Corduroy": 0.04,
+    "기타": 0.07
+   },
+   "facts": [
+    {
+     "ref": "Q3:1:su19_units",
+     "value": 32706,
+     "says": "작년 여름 블레이저 32,706장"
+    },
+    {
+     "ref": "Q3:1:r04",
+     "value": 0.77,
+     "says": "4월 전년비 0.77"
+    },
+    {
+     "ref": "Q3:1:r0304",
+     "value": 0.81,
+     "says": "3~4월 합산 전년비 0.81"
+    }
+   ],
+   "lessons_used": [
+    "L3",
+    "L8"
+   ]
+  },
+  {
+   "type": "Blouse",
+   "units": {
+    "basis": "Q3:2:su19_units",
+    "factor": 0.65,
+    "reason": "4월 전년비 0.69, 합산 0.59로 크게 하락. L9에 따라 감소분을 40~60%만 반영하지 않고 합산 비율 수준(0.6~0.7)으로 내림."
+   },
+   "styles": {
+    "basis": "Q3:2:su19_styles",
+    "factor": 0.85,
+    "reason": "스타일 수는 수량보다 덜 줄임."
+   },
+   "colour_mix": {
+    "White": 0.4,
+    "Blue": 0.18,
+    "Black": 0.13,
+    "Beige": 0.06,
+    "Khaki green": 0.04,
+    "기타": 0.19
+   },
+   "material_mix": {
+    "Woven fabric": 0.38,
+    "Viscose": 0.28,
+    "Cotton": 0.09,
+    "Linen": 0.06,
+    "Chiffon": 0.05,
+    "기타": 0.14
+   },
+   "facts": [
+    {
+     "ref": "Q3:2:su19_units",
+     "value": 225208,
+     "says": "작년 여름 블라우스 225,208장"
+    },
+    {
+     "ref": "Q3:2:r04",
+     "value": 0.69,
+     "says": "4월 전년비 0.69"
+    },
+    {
+     "ref": "Q3:2:r0304",
+     "value": 0.59,
+     "says": "3~4월 합산 전년비 0.59"
+    }
+   ],
+   "lessons_used": [
+    "L9"
+   ]
+  },
+  {
+   "type": "Bodysuit",
+   "units": {
+    "basis": "Q3:3:su19_units",
+    "factor": 1.4,
+    "reason": "4월 전년비 2.02, 합산 1.73. L7에 따라 상한을 풀되 증가분의 약 50%만 반영(1+0.5×0.73≈1.4). 규모가 작아 급등이 유지 안 될 위험(과대 위험)이 있음."
+   },
+   "styles": {
+    "basis": "Q3:3:su19_styles",
+    "factor": 1.15,
+    "reason": "수량 증가보다 스타일 수 증가는 작게."
+   },
+   "colour_mix": {
+    "Black": 0.52,
+    "White": 0.11,
+    "Pink": 0.06,
+    "Brown": 0.06,
+    "Yellow": 0.05,
+    "기타": 0.2
+   },
+   "material_mix": {
+    "Knit": 0.39,
+    "Jersey": 0.32,
+    "Crepe": 0.13,
+    "Lace": 0.08,
+    "기타": 0.08
+   },
+   "facts": [
+    {
+     "ref": "Q3:3:su19_units",
+     "value": 11313,
+     "says": "작년 여름 보디수트 11,313장"
+    },
+    {
+     "ref": "Q3:3:r04",
+     "value": 2.02,
+     "says": "4월 전년비 2.02"
+    },
+    {
+     "ref": "Q3:3:r0304",
+     "value": 1.73,
+     "says": "3~4월 합산 전년비 1.73"
+    }
+   ],
+   "lessons_used": [
+    "L7"
+   ]
+  },
+  {
+   "type": "Cardigan",
+   "units": {
+    "basis": "Q3:4:su19_units",
+    "factor": 0.88,
+    "reason": "4월 전년비 0.92, 합산 0.78. 중간값 근처로 0.88."
+   },
+   "styles": {
+    "basis": "Q3:4:su19_styles",
+    "factor": 0.95,
+    "reason": "스타일 수는 소폭 감소."
+   },
+   "colour_mix": {
+    "Beige": 0.22,
+    "Black": 0.21,
+    "Grey": 0.18,
+    "Blue": 0.11,
+    "Pink": 0.09,
+    "기타": 0.19
+   },
+   "material_mix": {
+    "Knit": 0.85,
+    "Wool": 0.12,
+    "기타": 0.03
+   },
+   "facts": [
+    {
+     "ref": "Q3:4:su19_units",
+     "value": 18173,
+     "says": "작년 여름 카디건 18,173장"
+    },
+    {
+     "ref": "Q3:4:r04",
+     "value": 0.92,
+     "says": "4월 전년비 0.92"
+    },
+    {
+     "ref": "Q3:4:r0304",
+     "value": 0.78,
+     "says": "3~4월 합산 전년비 0.78"
+    }
+   ],
+   "lessons_used": [
+    "L11"
+   ]
+  },
+  {
+   "type": "Coat",
+   "units": {
+    "basis": "Q3:5:su19_units",
+    "factor": 0.55,
+    "reason": "4월 전년비 0.12, 합산 0.22로 급감. L8에 따라 기준을 올리지 않고 감소분의 대부분을 반영하되 일부(약 60%)만 반영한 0.55."
+   },
+   "styles": {
+    "basis": "Q3:5:su19_styles",
+    "factor": 0.8,
+    "reason": "스타일 수는 수량보다 덜 줄임."
+   },
+   "colour_mix": {
+    "Beige": 0.25,
+    "Black": 0.18,
+    "Pink": 0.16,
+    "Grey": 0.1,
+    "Green": 0.07,
+    "기타": 0.24
+   },
+   "material_mix": {
+    "Woven fabric": 0.4,
+    "Wool": 0.39,
+    "Other": 0.07,
+    "Faux fur": 0.04,
+    "Crepe": 0.04,
+    "기타": 0.06
+   },
+   "facts": [
+    {
+     "ref": "Q3:5:su19_units",
+     "value": 4700,
+     "says": "작년 여름 코트 4,700장"
+    },
+    {
+     "ref": "Q3:5:r04",
+     "value": 0.12,
+     "says": "4월 전년비 0.12"
+    },
+    {
+     "ref": "Q3:5:r0304",
+     "value": 0.22,
+     "says": "3~4월 합산 전년비 0.22"
+    }
+   ],
+   "lessons_used": [
+    "L8"
+   ]
+  },
+  {
+   "type": "Dress",
+   "units": {
+    "basis": "Q3:6:su19_units",
+    "factor": 0.95,
+    "reason": "4월 전년비 0.99, 합산 0.96으로 거의 1배. L8에 따라 기준을 올리지 않고 작년 이하(0.95)에서 시작."
+   },
+   "styles": {
+    "basis": "Q3:6:su19_styles",
+    "factor": 0.97,
+    "reason": "전년과 비슷한 수준 유지."
+   },
+   "colour_mix": {
+    "Black": 0.3,
+    "White": 0.17,
+    "Blue": 0.15,
+    "Beige": 0.08,
+    "Red": 0.05,
+    "기타": 0.25
+   },
+   "material_mix": {
+    "Viscose": 0.27,
+    "Woven fabric": 0.22,
+    "Jersey": 0.19,
+    "Crepe": 0.09,
+    "Lace": 0.05,
+    "기타": 0.18
+   },
+   "facts": [
+    {
+     "ref": "Q3:6:su19_units",
+     "value": 382247,
+     "says": "작년 여름 원피스 382,247장"
+    },
+    {
+     "ref": "Q3:6:r04",
+     "value": 0.99,
+     "says": "4월 전년비 0.99"
+    },
+    {
+     "ref": "Q3:6:r0304",
+     "value": 0.96,
+     "says": "3~4월 합산 전년비 0.96"
+    }
+   ],
+   "lessons_used": [
+    "L8",
+    "L11"
+   ]
+  },
+  {
+   "type": "Hoodie",
+   "units": {
+    "basis": "Q3:7:su19_units",
+    "factor": 1.0,
+    "reason": "4월 전년비 0.85, 합산 1.77로 달마다 엇갈림. L3에 따라 기계적 반영 없이 작년 수준 유지."
+   },
+   "styles": {
+    "basis": "Q3:7:su19_styles",
+    "factor": 1.0,
+    "reason": "작년 수준 유지."
+   },
+   "colour_mix": {
+    "Black": 0.16,
+    "Pink": 0.14,
+    "Beige": 0.13,
+    "Green": 0.11,
+    "Grey": 0.09,
+    "기타": 0.37
+   },
+   "material_mix": {
+    "Sweatshirt fabric": 0.9,
+    "Knit": 0.07,
+    "기타": 0.03
+   },
+   "facts": [
+    {
+     "ref": "Q3:7:su19_units",
+     "value": 6369,
+     "says": "작년 여름 후디 6,369장"
+    },
+    {
+     "ref": "Q3:7:r04",
+     "value": 0.85,
+     "says": "4월 전년비 0.85"
+    },
+    {
+     "ref": "Q3:7:r0304",
+     "value": 1.77,
+     "says": "3~4월 합산 전년비 1.77"
+    }
+   ],
+   "lessons_used": [
+    "L3"
+   ]
+  },
+  {
+   "type": "Jacket",
+   "units": {
+    "basis": "Q3:8:su19_units",
+    "factor": 0.93,
+    "reason": "4월 전년비 0.99, 합산 0.88. 중간값 0.93."
+   },
+   "styles": {
+    "basis": "Q3:8:su19_styles",
+    "factor": 0.97,
+    "reason": "소폭 감소."
+   },
+   "colour_mix": {
+    "Black": 0.28,
+    "Blue": 0.22,
+    "Beige": 0.12,
+    "Khaki green": 0.11,
+    "Brown": 0.07,
+    "기타": 0.2
+   },
+   "material_mix": {
+    "Denim": 0.24,
+    "Woven fabric": 0.19,
+    "Suede-look": 0.11,
+    "Leather-look": 0.1,
+    "Faux fur": 0.08,
+    "기타": 0.28
+   },
+   "facts": [
+    {
+     "ref": "Q3:8:su19_units",
+     "value": 18261,
+     "says": "작년 여름 재킷 18,261장"
+    },
+    {
+     "ref": "Q3:8:r04",
+     "value": 0.99,
+     "says": "4월 전년비 0.99"
+    },
+    {
+     "ref": "Q3:8:r0304",
+     "value": 0.88,
+     "says": "3~4월 합산 전년비 0.88"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Jumpsuit/Playsuit",
+   "units": {
+    "basis": "Q3:9:su19_units",
+    "factor": 0.85,
+    "reason": "4월 전년비 0.72, 합산 0.91. 2배 초과가 아니라 L7은 적용하지 않고 두 값 사이에서 0.85."
+   },
+   "styles": {
+    "basis": "Q3:9:su19_styles",
+    "factor": 0.95,
+    "reason": "소폭 감소."
+   },
+   "colour_mix": {
+    "Black": 0.41,
+    "Beige": 0.13,
+    "Blue": 0.08,
+    "White": 0.07,
+    "Red": 0.06,
+    "기타": 0.25
+   },
+   "material_mix": {
+    "Viscose": 0.74,
+    "Lace": 0.13,
+    "Crepe": 0.04,
+    "Satin": 0.03,
+    "기타": 0.06
+   },
+   "facts": [
+    {
+     "ref": "Q3:9:su19_units",
+     "value": 15910,
+     "says": "작년 여름 점프수트 15,910장"
+    },
+    {
+     "ref": "Q3:9:r04",
+     "value": 0.72,
+     "says": "4월 전년비 0.72"
+    },
+    {
+     "ref": "Q3:9:r0304",
+     "value": 0.91,
+     "says": "3~4월 합산 전년비 0.91"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Leggings/Tights",
+   "units": {
+    "basis": "Q3:10:su19_units",
+    "factor": 0.88,
+    "reason": "4월 전년비 0.87, 합산 0.82. 0.88."
+   },
+   "styles": {
+    "basis": "Q3:10:su19_styles",
+    "factor": 0.95,
+    "reason": "소폭 감소."
+   },
+   "colour_mix": {
+    "Black": 0.72,
+    "Brown": 0.08,
+    "Grey": 0.08,
+    "White": 0.03,
+    "기타": 0.09
+   },
+   "material_mix": {
+    "Jersey": 0.67,
+    "Other": 0.23,
+    "Knit": 0.04,
+    "기타": 0.06
+   },
+   "facts": [
+    {
+     "ref": "Q3:10:su19_units",
+     "value": 20624,
+     "says": "작년 여름 레깅스 20,624장"
+    },
+    {
+     "ref": "Q3:10:r04",
+     "value": 0.87,
+     "says": "4월 전년비 0.87"
+    },
+    {
+     "ref": "Q3:10:r0304",
+     "value": 0.82,
+     "says": "3~4월 합산 전년비 0.82"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Shirt",
+   "units": {
+    "basis": "Q3:11:su19_units",
+    "factor": 1.05,
+    "reason": "4월 전년비 1.19, 합산 1.13의 완만한 증가. L3에 따라 증가분을 덜 반영해 1.05."
+   },
+   "styles": {
+    "basis": "Q3:11:su19_styles",
+    "factor": 1.0,
+    "reason": "스타일 수는 유지."
+   },
+   "colour_mix": {
+    "White": 0.46,
+    "Blue": 0.31,
+    "Black": 0.07,
+    "Pink": 0.05,
+    "기타": 0.11
+   },
+   "material_mix": {
+    "Cotton": 0.5,
+    "Linen": 0.17,
+    "Woven fabric": 0.13,
+    "Viscose": 0.09,
+    "Crepe": 0.06,
+    "기타": 0.05
+   },
+   "facts": [
+    {
+     "ref": "Q3:11:su19_units",
+     "value": 43495,
+     "says": "작년 여름 셔츠 43,495장"
+    },
+    {
+     "ref": "Q3:11:r04",
+     "value": 1.19,
+     "says": "4월 전년비 1.19"
+    },
+    {
+     "ref": "Q3:11:r0304",
+     "value": 1.13,
+     "says": "3~4월 합산 전년비 1.13"
+    }
+   ],
+   "lessons_used": [
+    "L3"
+   ]
+  },
+  {
+   "type": "Shorts",
+   "units": {
+    "basis": "Q3:12:su19_units",
+    "factor": 0.8,
+    "reason": "4월 전년비 0.84, 합산 0.76. L9에 따라 감소분을 40~60%만 반영하지 않고 합산 비율 수준(0.8)까지 내림."
+   },
+   "styles": {
+    "basis": "Q3:12:su19_styles",
+    "factor": 0.9,
+    "reason": "스타일 수는 수량보다 덜 줄임."
+   },
+   "colour_mix": {
+    "Blue": 0.32,
+    "Black": 0.24,
+    "White": 0.09,
+    "Beige": 0.09,
+    "Grey": 0.08,
+    "기타": 0.18
+   },
+   "material_mix": {
+    "Denim": 0.26,
+    "Woven fabric": 0.21,
+    "Viscose": 0.16,
+    "Sweatshirt fabric": 0.09,
+    "Linen": 0.08,
+    "기타": 0.2
+   },
+   "facts": [
+    {
+     "ref": "Q3:12:su19_units",
+     "value": 200276,
+     "says": "작년 여름 반바지 200,276장"
+    },
+    {
+     "ref": "Q3:12:r04",
+     "value": 0.84,
+     "says": "4월 전년비 0.84"
+    },
+    {
+     "ref": "Q3:12:r0304",
+     "value": 0.76,
+     "says": "3~4월 합산 전년비 0.76"
+    }
+   ],
+   "lessons_used": [
+    "L9"
+   ]
+  },
+  {
+   "type": "Skirt",
+   "units": {
+    "basis": "Q3:13:su19_units",
+    "factor": 0.85,
+    "reason": "4월 전년비 0.86, 합산 0.84. L8에 따라 기준을 올리지 않고 합산 비율 수준 0.85."
+   },
+   "styles": {
+    "basis": "Q3:13:su19_styles",
+    "factor": 0.93,
+    "reason": "스타일 수는 덜 줄임."
+   },
+   "colour_mix": {
+    "Blue": 0.26,
+    "Black": 0.24,
+    "White": 0.14,
+    "Beige": 0.11,
+    "Brown": 0.05,
+    "기타": 0.2
+   },
+   "material_mix": {
+    "Woven fabric": 0.33,
+    "Denim": 0.14,
+    "Viscose": 0.09,
+    "Jersey": 0.07,
+    "Cotton": 0.06,
+    "기타": 0.31
+   },
+   "facts": [
+    {
+     "ref": "Q3:13:su19_units",
+     "value": 97757,
+     "says": "작년 여름 스커트 97,757장"
+    },
+    {
+     "ref": "Q3:13:r04",
+     "value": 0.86,
+     "says": "4월 전년비 0.86"
+    },
+    {
+     "ref": "Q3:13:r0304",
+     "value": 0.84,
+     "says": "3~4월 합산 전년비 0.84"
+    }
+   ],
+   "lessons_used": [
+    "L8"
+   ]
+  },
+  {
+   "type": "Sweater",
+   "units": {
+    "basis": "Q3:14:su19_units",
+    "factor": 0.88,
+    "reason": "4월 전년비 0.82, 합산 0.89. 0.88."
+   },
+   "styles": {
+    "basis": "Q3:14:su19_styles",
+    "factor": 0.95,
+    "reason": "소폭 감소."
+   },
+   "colour_mix": {
+    "Black": 0.16,
+    "Beige": 0.16,
+    "White": 0.15,
+    "Grey": 0.12,
+    "Blue": 0.1,
+    "기타": 0.31
+   },
+   "material_mix": {
+    "Knit": 0.52,
+    "Sweatshirt fabric": 0.2,
+    "Wool": 0.19,
+    "Jersey": 0.06,
+    "기타": 0.03
+   },
+   "facts": [
+    {
+     "ref": "Q3:14:su19_units",
+     "value": 92501,
+     "says": "작년 여름 스웨터 92,501장"
+    },
+    {
+     "ref": "Q3:14:r04",
+     "value": 0.82,
+     "says": "4월 전년비 0.82"
+    },
+    {
+     "ref": "Q3:14:r0304",
+     "value": 0.89,
+     "says": "3~4월 합산 전년비 0.89"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Swimsuit",
+   "units": {
+    "basis": "Q3:15:su19_units",
+    "factor": 0.72,
+    "reason": "4월 전년비 0.62, 합산 0.54로 0.6 안팎까지 급감. L2에 따라 감소분의 60%만 반영: 1-0.6×(1-0.54)≈0.72."
+   },
+   "styles": {
+    "basis": "Q3:15:su19_styles",
+    "factor": 0.9,
+    "reason": "스타일 수는 수량보다 덜 줄임."
+   },
+   "colour_mix": {
+    "Black": 0.35,
+    "White": 0.16,
+    "Blue": 0.11,
+    "Orange": 0.1,
+    "Red": 0.09,
+    "기타": 0.19
+   },
+   "material_mix": {
+    "Swim fabric": 0.92,
+    "Lace": 0.02,
+    "기타": 0.06
+   },
+   "facts": [
+    {
+     "ref": "Q3:15:su19_units",
+     "value": 57596,
+     "says": "작년 여름 수영복(원피스형) 57,596장"
+    },
+    {
+     "ref": "Q3:15:r04",
+     "value": 0.62,
+     "says": "4월 전년비 0.62"
+    },
+    {
+     "ref": "Q3:15:r0304",
+     "value": 0.54,
+     "says": "3~4월 합산 전년비 0.54"
+    }
+   ],
+   "lessons_used": [
+    "L2"
+   ]
+  },
+  {
+   "type": "Swimwear bottom",
+   "units": {
+    "basis": "Q3:16:su19_units",
+    "factor": 0.85,
+    "reason": "4월 전년비 0.89, 합산 0.79. L2 기준(0.6 이하)에는 해당하지 않아 합산과 4월 사이 0.85."
+   },
+   "styles": {
+    "basis": "Q3:16:su19_styles",
+    "factor": 0.95,
+    "reason": "소폭 감소."
+   },
+   "colour_mix": {
+    "Black": 0.36,
+    "Blue": 0.15,
+    "White": 0.14,
+    "Red": 0.08,
+    "Orange": 0.08,
+    "기타": 0.19
+   },
+   "material_mix": {
+    "Swim fabric": 0.95,
+    "Lace": 0.03,
+    "기타": 0.02
+   },
+   "facts": [
+    {
+     "ref": "Q3:16:su19_units",
+     "value": 272670,
+     "says": "작년 여름 비키니 하의 272,670장"
+    },
+    {
+     "ref": "Q3:16:r04",
+     "value": 0.89,
+     "says": "4월 전년비 0.89"
+    },
+    {
+     "ref": "Q3:16:r0304",
+     "value": 0.79,
+     "says": "3~4월 합산 전년비 0.79"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "T-shirt",
+   "units": {
+    "basis": "Q3:17:su19_units",
+    "factor": 0.85,
+    "reason": "4월 전년비 0.88, 합산 0.80. 0.6 이하 급감은 아니므로 0.85."
+   },
+   "styles": {
+    "basis": "Q3:17:su19_styles",
+    "factor": 0.95,
+    "reason": "소폭 감소."
+   },
+   "colour_mix": {
+    "White": 0.43,
+    "Black": 0.25,
+    "Blue": 0.08,
+    "Beige": 0.04,
+    "Khaki green": 0.04,
+    "기타": 0.16
+   },
+   "material_mix": {
+    "Jersey": 0.8,
+    "Linen": 0.08,
+    "Knit": 0.07,
+    "Viscose": 0.04,
+    "기타": 0.01
+   },
+   "facts": [
+    {
+     "ref": "Q3:17:su19_units",
+     "value": 171680,
+     "says": "작년 여름 티셔츠 171,680장"
+    },
+    {
+     "ref": "Q3:17:r04",
+     "value": 0.88,
+     "says": "4월 전년비 0.88"
+    },
+    {
+     "ref": "Q3:17:r0304",
+     "value": 0.8,
+     "says": "3~4월 합산 전년비 0.8"
+    }
+   ],
+   "lessons_used": [
+    "L11"
+   ]
+  },
+  {
+   "type": "Top",
+   "units": {
+    "basis": "Q3:18:su19_units",
+    "factor": 0.68,
+    "reason": "4월 전년비 0.67, 합산 0.70. L9에 따라 감소분을 일부만 반영하지 않고 합산 비율 그대로 반영."
+   },
+   "styles": {
+    "basis": "Q3:18:su19_styles",
+    "factor": 0.88,
+    "reason": "스타일 수는 수량보다 덜 줄임."
+   },
+   "colour_mix": {
+    "White": 0.29,
+    "Black": 0.29,
+    "Beige": 0.11,
+    "Blue": 0.07,
+    "Yellow": 0.04,
+    "기타": 0.2
+   },
+   "material_mix": {
+    "Jersey": 0.36,
+    "Knit": 0.21,
+    "Lace": 0.1,
+    "Crepe": 0.1,
+    "Viscose": 0.08,
+    "Linen": 0.07,
+    "기타": 0.08
+   },
+   "facts": [
+    {
+     "ref": "Q3:18:su19_units",
+     "value": 197729,
+     "says": "작년 여름 탑 197,729장"
+    },
+    {
+     "ref": "Q3:18:r04",
+     "value": 0.67,
+     "says": "4월 전년비 0.67"
+    },
+    {
+     "ref": "Q3:18:r0304",
+     "value": 0.7,
+     "says": "3~4월 합산 전년비 0.7"
+    }
+   ],
+   "lessons_used": [
+    "L9",
+    "L11"
+   ]
+  },
+  {
+   "type": "Trousers",
+   "units": {
+    "basis": "Q3:19:su19_units",
+    "factor": 0.92,
+    "reason": "4월 전년비 0.91, 합산 0.86. 0.92."
+   },
+   "styles": {
+    "basis": "Q3:19:su19_styles",
+    "factor": 0.97,
+    "reason": "소폭 감소."
+   },
+   "colour_mix": {
+    "Black": 0.38,
+    "Blue": 0.22,
+    "White": 0.12,
+    "Beige": 0.09,
+    "Grey": 0.04,
+    "기타": 0.15
+   },
+   "material_mix": {
+    "Woven fabric": 0.36,
+    "Denim": 0.17,
+    "Viscose": 0.15,
+    "Linen": 0.09,
+    "Twill": 0.07,
+    "기타": 0.16
+   },
+   "facts": [
+    {
+     "ref": "Q3:19:su19_units",
+     "value": 268352,
+     "says": "작년 여름 바지 268,352장"
+    },
+    {
+     "ref": "Q3:19:r04",
+     "value": 0.91,
+     "says": "4월 전년비 0.91"
+    },
+    {
+     "ref": "Q3:19:r0304",
+     "value": 0.86,
+     "says": "3~4월 합산 전년비 0.86"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Vest top",
+   "units": {
+    "basis": "Q3:20:su19_units",
+    "factor": 1.08,
+    "reason": "4월 전년비 1.17, 합산 1.13의 완만한 증가. 증가분의 일부만 반영해 1.08."
+   },
+   "styles": {
+    "basis": "Q3:20:su19_styles",
+    "factor": 1.03,
+    "reason": "스타일 수는 소폭 증가."
+   },
+   "colour_mix": {
+    "Black": 0.32,
+    "White": 0.28,
+    "Beige": 0.12,
+    "Blue": 0.06,
+    "Yellow": 0.04,
+    "기타": 0.18
+   },
+   "material_mix": {
+    "Jersey": 0.22,
+    "Knit": 0.16,
+    "Viscose": 0.15,
+    "Woven fabric": 0.12,
+    "Lace": 0.11,
+    "Satin": 0.09,
+    "기타": 0.15
+   },
+   "facts": [
+    {
+     "ref": "Q3:20:su19_units",
+     "value": 183741,
+     "says": "작년 여름 민소매 183,741장"
+    },
+    {
+     "ref": "Q3:20:r04",
+     "value": 1.17,
+     "says": "4월 전년비 1.17"
+    },
+    {
+     "ref": "Q3:20:r0304",
+     "value": 1.13,
+     "says": "3~4월 합산 전년비 1.13"
+    }
+   ],
+   "lessons_used": []
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) RETURN m.ym AS ym, count(*) AS n, sum(s.units) AS u ORDER BY ym",
+  "n": 17
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (n) RETURN DISTINCT labels(n) AS l, count(*) AS c",
+  "n": 2
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month)\nWITH a.product_type AS t, m.ym AS ym, sum(s.units) AS u, count(DISTINCT a) AS st\nWHERE ym IN ['2019-03','2019-04','2019-05','2019-12','2020-01','2019-01','2019-02','2018-12','2018-03']\nRETURN t, \n sum(CASE WHEN ym IN ['2019-03','2019-04','2019-05'] THEN u ELSE 0 END) AS spring19,\n sum(CASE WHEN ym IN ['2019-12','2020-01','2019-02'] THEN u ELSE 0 END) AS winter20,\n sum(CASE WHEN ym IN ['2018-12','2019-01','2019-02'] THEN u ELSE 0 END) AS winter19,\n sum(CASE WHEN ym='2020-01' THEN u ELSE 0 END) AS jan20,\n sum(CASE WHEN ym='2019-01' THEN u ELSE 0 END) AS jan19\nORDER BY spring19 DESC",
+  "n": 21
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month)\nWITH a.product_type AS t, m.ym AS ym, a, s.units AS u\nWITH t,\n sum(CASE WHEN ym IN ['2019-03','2019-04','2019-05'] THEN u ELSE 0 END) AS spring19_units,\n count(DISTINCT CASE WHEN ym IN ['2019-03','2019-04','2019-05'] AND u>0 THEN a END) AS spring19_styles,\n sum(CASE WHEN ym IN ['2019-12','2020-01'] THEN u ELSE 0 END) AS recent_units,\n sum(CASE WHEN ym IN ['2018-12','2019-01'] THEN u ELSE 0 END) AS prior_units,\n count(DISTINCT CASE WHEN ym IN ['2019-12','2020-01'] AND u>0 THEN a END) AS recent_styles,\n count(DISTINCT CASE WHEN ym IN ['2018-12','2019-01'] AND u>0 THEN a END) AS prior_styles\nRETURN t, spring19_units, spring19_styles, recent_units, prior_units, round(1.0*recent_units/prior_units*100)/100 AS yoy, recent_styles, prior_styles, round(1.0*recent_styles/prior_styles*100)/100 AS styles_yoy\nORDER BY spring19_units DESC",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month)\nWHERE m.ym IN ['2019-03','2019-04','2019-05']\nWITH a.product_type AS t, a.colour AS k, sum(s.units) AS u\nWITH t, collect({k:k,u:u}) AS xs, sum(u) AS tot\nUNWIND xs AS x\nWITH t, x.k AS colour, x.u AS u, tot\nORDER BY t, u DESC\nWITH t, collect({c:colour, share:round(1.0*u/tot*1000)/1000})[0..6] AS top\nRETURN t, top",
+  "n": 21
+ },
+ {
+  "q": 6,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month)\nWHERE m.ym IN ['2019-03','2019-04','2019-05']\nWITH a.product_type AS t, a.material AS k, sum(s.units) AS u\nWITH t, collect({k:k,u:u}) AS xs, sum(u) AS tot\nUNWIND xs AS x\nWITH t, x.k AS mat, x.u AS u, tot\nORDER BY t, u DESC\nWITH t, collect({m:mat, share:round(1.0*u/tot*1000)/1000})[0..6] AS top\nRETURN t, top",
+  "n": 21
+ }
+]

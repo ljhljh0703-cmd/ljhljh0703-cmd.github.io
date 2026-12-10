@@ -1,0 +1,18 @@
+{
+ "version": "v2",
+ "season": "WI20",
+ "cutoff": "2019-10",
+ "model": "claude-sonnet-5-5",
+ "turns": 7,
+ "submits": 1,
+ "passed": true,
+ "queries": 11,
+ "usage": {
+  "input": 115,
+  "output": 14754,
+  "cache_read": 44255,
+  "cache_write": 15288
+ },
+ "cost_usd": 0.1948,
+ "seconds": 408.4
+}

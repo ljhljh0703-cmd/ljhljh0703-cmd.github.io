@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<!-- 여성복 시즌 기획 에이전트 시연 화면: 시점 그대로 다시 기획한 세 시즌의 초안, 근거, 교훈, 측정 -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>여성복 시즌 기획 에이전트</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  color-scheme: light dark;
+  --bg: light-dark(#f7f7f4, #161718);
+  --panel: light-dark(#ffffff, #1f2022);
+  --line: light-dark(#e3e2dd, #33353a);
+  --ink: light-dark(#1c1d20, #ecebe8);
+  --soft: light-dark(#696864, #a3a19c);
+  --sel: light-dark(#efeee9, #2a2c30);
+  --plan: light-dark(#2f5d8a, #8ab8e6);
+  --act: light-dark(#b7b3a8, #6f6c66);
+  --good: light-dark(#2f7a4a, #7fd19c);
+  --bad: light-dark(#b23a2c, #ff8f80);
+  --ref: light-dark(#eef3f8, #1f2a36);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;font-size:16px;line-height:1.6}
+header{display:flex;align-items:center;gap:24px;padding:14px 24px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:3}
+header h1{font-size:17px;margin:0;font-weight:700;white-space:nowrap}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{font:inherit;font-size:15px;border:0;background:none;color:var(--soft);padding:6px 12px;border-radius:6px;cursor:pointer}
+nav button[aria-selected=true]{color:var(--ink);background:var(--sel);font-weight:600}
+button:focus-visible,summary:focus-visible,.ref:focus-visible{outline:2px solid var(--plan);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:250px 1fr;min-height:calc(100vh - 57px)}
+aside{border-right:1px solid var(--line);background:var(--panel);position:sticky;top:57px;align-self:start;max-height:calc(100vh - 57px);overflow-y:auto}
+.srow{display:block;width:100%;text-align:left;font:inherit;border:0;background:none;color:var(--ink);padding:12px 18px;cursor:pointer;border-bottom:1px solid var(--line)}
+.srow[aria-current=true]{background:var(--sel)}
+.srow b{display:block;font-size:15.5px}
+.srow span{font-size:13px;color:var(--soft)}
+main{padding:28px 40px 56px;max-width:1080px;width:100%;min-width:0}
+.tw{overflow-x:auto}
+.sum{overflow-wrap:anywhere}
+.meta{font-size:14px;color:var(--soft);margin:0}
+.sum{font-size:16.5px;line-height:1.75;margin:10px 0 0;max-width:72ch}
+.kpi{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0 4px}
+.kpi div{font-size:13.5px;color:var(--soft)}
+.kpi b{display:block;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums;font-weight:700}
+h3{font-size:15px;margin:30px 0 10px;font-weight:700}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:start}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;font-size:14.5px;white-space:nowrap}
+th{font-size:13px;color:var(--soft);font-weight:600}
+th:first-child,td:first-child{text-align:left}
+tbody tr{cursor:pointer}
+tbody tr[aria-selected=true]{background:var(--sel)}
+.t-name{font-weight:600}
+.t-en{font-size:12px;color:var(--soft);margin-left:4px}
+.up{color:var(--bad)} .dn{color:var(--plan)}
+.win{color:var(--good);font-weight:700}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 20px;position:sticky;top:76px}
+.panel h4{margin:0;font-size:18px}
+.panel .line{margin-top:12px;font-size:15px}
+.panel .lab{font-size:13px;color:var(--soft);display:block}
+.why{font-size:15px;margin:4px 0 0}
+.ref{font:inherit;font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid var(--line);background:var(--ref);color:var(--plan);border-radius:4px;padding:0 5px;cursor:pointer}
+.facts{list-style:none;padding:0;margin:6px 0 0}
+.facts li{padding:6px 0;border-top:1px solid var(--line);font-size:14.5px}
+.facts li:first-child{border-top:0}
+pre{white-space:pre-wrap;font-size:12.5px;background:var(--ref);border-radius:6px;padding:10px 12px;margin:6px 0 0;max-height:220px;overflow:auto}
+.mix{display:grid;grid-template-columns:96px 1fr 46px 46px;gap:4px 10px;align-items:center;font-size:13.5px;margin-top:6px}
+.mix .h{font-size:12px;color:var(--soft)}
+.bar{position:relative;height:14px}
+.bar i{position:absolute;left:0;height:6px;border-radius:2px}
+.bar i.p{top:0;background:var(--plan)} .bar i.a{top:8px;background:var(--act)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.chip{display:inline-block;font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-right:4px}
+.chip.on{border-color:var(--good);color:var(--good)} .chip.off{color:var(--soft)}
+.lesson{padding:14px 0;border-top:1px solid var(--line);max-width:80ch}
+.lesson.off .txt{color:var(--soft)}
+.lesson .txt{margin:6px 0 0}
+.lesson .ev{font-size:13.5px;color:var(--soft);margin:4px 0 0}
+.note{font-size:13.5px;color:var(--soft);margin:8px 0 0;max-width:80ch}
+figure{margin:0}
+figure img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
+figcaption{font-size:13.5px;color:var(--soft);margin-top:6px}
+svg text{font-family:inherit}
+footer{margin-top:44px;font-size:13px;color:var(--soft)}
+footer a{color:inherit}
+@media (max-width:900px){
+  header{flex-direction:column;align-items:flex-start;gap:8px;padding:12px 16px}
+  .wrap{grid-template-columns:1fr}
+  aside{position:static;max-height:none;border-right:0;display:flex;overflow-x:auto}
+  .srow{border-bottom:0;border-right:1px solid var(--line);flex:none;width:auto}
+  main{padding:20px 16px 40px}
+  .grid{grid-template-columns:1fr}
+  .panel{position:static}
+  .t-en{display:none}
+  th,td{padding:6px 5px;font-size:13.5px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>여성복 시즌 기획 에이전트</h1>
+  <nav role="tablist" id="tabs"></nav>
+</header>
+<div class="wrap">
+  <aside id="side"></aside>
+  <main id="view"></main>
+</div>
+<script>
+const D = __DATA__;
+const KO = {"Dress":"원피스","Trousers":"바지","Sweater":"스웨터","Blouse":"블라우스","Top":"탑","Bikini top":"비키니 상의","Swimwear bottom":"수영복 하의","T-shirt":"티셔츠","Vest top":"민소매 탑","Shorts":"반바지","Skirt":"치마","Blazer":"블레이저","Shirt":"셔츠","Jacket":"재킷","Swimsuit":"원피스 수영복","Leggings/Tights":"레깅스","Cardigan":"카디건","Bodysuit":"보디슈트","Coat":"코트","Hoodie":"후드티","Jumpsuit/Playsuit":"점프슈트"};
+const CK = {"Black":"검정","White":"흰색","Blue":"파랑","Beige":"베이지","Grey":"회색","Pink":"분홍","Red":"빨강","Green":"초록","Khaki green":"카키","Orange":"주황","Yellow":"노랑","Brown":"갈색","Mole":"몰","Turquoise":"청록","Lilac Purple":"라일락","Metal":"메탈","Unknown":"미상","Jersey":"저지","Woven fabric":"직물","Knit":"니트","Viscose":"비스코스","Wool":"울","Swim fabric":"수영복 원단","Cotton":"면","Crepe":"크레이프","Denim":"데님","Lace":"레이스","Satin":"새틴","Linen":"린넨","Sweatshirt fabric":"맨투맨 원단","Other":"기타 원단","Twill":"트윌","Chiffon":"시폰","Lyocell":"라이오셀","Leather-look":"가죽풍","Faux fur":"인조 모피","Mesh":"메시","Jacquard":"자카드","Velvet":"벨벳","Suede-look":"스웨이드풍","Corduroy":"코듀로이","Fleece":"플리스","기타":"기타"};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = n => Number(n).toLocaleString("ko-KR");
+const pct = (x, d=1) => (x*100).toFixed(d) + "%";
+const TABS = [["plan","기획 초안"],["lesson","교훈"],["measure","측정"],["arch","구조"]];
+let tab = "plan", si = 2, ti = null;
+const side = document.getElementById("side"), view = document.getElementById("view");
+
+function drawTabs(){
+  document.getElementById("tabs").innerHTML = TABS.map(([k,l]) => `<button role="tab" aria-selected="${k===tab}" data-t="${k}">${l}</button>`).join("");
+  document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { tab = b.dataset.t; draw(); });
+}
+function drawSide(){
+  if (tab !== "plan"){ side.style.display = "none"; document.querySelector(".wrap").style.gridTemplateColumns = "1fr"; return; }
+  side.style.display = ""; document.querySelector(".wrap").style.gridTemplateColumns = "";
+  side.innerHTML = D.seasons.map((s,i) => {
+    const err = itemsErr(s.view.items);
+    return `<button class="srow" aria-current="${i===si}" data-i="${i}"><b>${esc(s.name)}</b><span>${s.cutoff} 말 기준, 수량 오차 ${pct(err.plan)} / 작년안 ${pct(err.ly)}</span></button>`;
+  }).join("");
+  side.querySelectorAll(".srow").forEach(b => b.onclick = () => { si = +b.dataset.i; ti = null; draw(); });
+}
+function itemsErr(items){
+  const tot = items.reduce((a,x)=>a+x.actual_units,0);
+  return {plan: items.reduce((a,x)=>a+Math.abs(x.plan_units-x.actual_units),0)/tot, ly: items.reduce((a,x)=>a+Math.abs(x.ly_units-x.actual_units),0)/tot};
+}
+function refBtn(r){ return `<button class="ref" data-ref="${esc(r)}">${esc(r)}</button>`; }
+function mixRows(plan, act){
+  const A = Object.fromEntries(act);
+  const rows = [...plan].sort((a,b)=>(a[0]==="기타")-(b[0]==="기타") || b[1]-a[1]);
+  return `<div class="mix"><span class="h"></span><span class="h">기획 / 실제</span><span class="h num">기획</span><span class="h num">실제</span>` +
+    rows.map(([k,p]) => { const a = A[k] || 0;
+      return `<span>${esc(CK[k]||k)}</span><span class="bar"><i class="p" style="width:${p*100}%"></i><i class="a" style="width:${a*100}%"></i></span><span class="num">${pct(p,0)}</span><span class="num">${pct(a,0)}</span>`; }).join("") + `</div>`;
+}
+function detail(s, it){
+  const ev = s.view.evidence;
+  const u = it.units, st = it.styles;
+  return `<div class="panel" id="panel">
+    <h4>${esc(KO[it.type])} <span class="t-en">${esc(it.type)}</span></h4>
+    <div class="line"><span class="lab">수량</span>${refBtn(u.basis)} × ${u.factor} = <b>${fmt(it.plan_units)}장</b>, 실제 ${fmt(it.actual_units)}장
+      <p class="why">${esc(u.reason)}</p></div>
+    <div class="line"><span class="lab">스타일 수</span>${refBtn(st.basis)} × ${st.factor} = <b>${fmt(it.plan_styles)}개</b>, 실제 ${fmt(it.actual_styles)}개</div>
+    <div class="line"><span class="lab">근거</span><ul class="facts">${it.facts.map(f => `<li>${esc(f.says)} ${refBtn(f.ref)}</li>`).join("")}</ul></div>
+    <div id="refbox"></div>
+    ${it.lessons_used.length ? `<div class="line"><span class="lab">쓴 교훈</span>${it.lessons_used.map(l => `<span class="chip">${esc(l)}</span>`).join("")}</div>` : ""}
+    <div class="line"><span class="lab">색 비중</span>${mixRows(it.colour_plan, it.colour_actual)}</div>
+    <div class="line"><span class="lab">소재 비중</span>${mixRows(it.material_plan, it.material_actual)}</div>
+  </div>`;
+}
+function bindRefs(s){
+  document.querySelectorAll(".ref").forEach(b => b.onclick = () => {
+    const [q,row,col] = b.dataset.ref.replace(/^Q/,"").split(":");
+    const e = s.view.evidence[q]; const r = e && e.rows[row];
+    document.getElementById("refbox").innerHTML = `<div class="line"><span class="lab">${esc(b.dataset.ref)} = ${esc(r ? r[col] : "없음")}</span><pre>${esc(e ? e.cypher : "")}</pre><pre>${esc(JSON.stringify(r, null, 1))}</pre></div>`;
+  });
+}
+function drawPlan(){
+  const s = D.seasons[si], v = s.view, err = itemsErr(v.items);
+  const items = [...v.items].sort((a,b)=>b.actual_units-a.actual_units);
+  if (ti === null) ti = items[0].type;
+  const it = v.items.find(x=>x.type===ti);
+  const fp = Object.entries(v.first_try_problems);
+  view.innerHTML = `<p class="meta">${esc(s.name)} 기획, ${esc(s.cutoff)} 말까지의 판매만 보고 작성, 그래프 교훈 ${v.lessons_in_graph.length}개</p>
+  <p class="sum">${esc(v.summary)}</p>
+  <div class="kpi">
+    <div><b>${pct(err.plan)}</b>수량 오차</div><div><b>${pct(err.ly)}</b>작년 그대로 둘 때</div>
+    <div><b>${v.facts_ok} / ${v.facts_total}</b>근거 대조 일치</div><div><b>${v.meta.queries}회</b>그래프 조회</div>
+    <div><b>$${v.meta.cost_usd.toFixed(2)}</b>한 번 기획 비용</div>
+  </div>
+  ${fp.length ? `<p class="note">첫 제출 때 대조기가 돌려보냄: ${fp.map(([t,p])=>esc(KO[t]||t)+" "+esc(p.join(", "))).join(" / ")}. 고쳐서 다시 제출해 통과.</p>` : ""}
+  <div class="grid">
+    <div style="min-width:0"><h3>품목 21개</h3><div class="tw"><table><thead><tr><th>품목</th><th>기획</th><th>실제</th><th>오차</th><th>작년안 오차</th></tr></thead><tbody>
+    ${items.map(x => { const e = (x.plan_units-x.actual_units)/x.actual_units, l = (x.ly_units-x.actual_units)/x.actual_units;
+      return `<tr aria-selected="${x.type===ti}" data-t="${esc(x.type)}" tabindex="0"><td><span class="t-name">${esc(KO[x.type])}</span><span class="t-en">${esc(x.type)}</span></td><td>${fmt(x.plan_units)}</td><td>${fmt(x.actual_units)}</td><td class="${Math.abs(e)<Math.abs(l)?"win":""}">${e>0?"+":""}${pct(e,0)}</td><td>${l>0?"+":""}${pct(l,0)}</td></tr>`; }).join("")}
+    </tbody></table></div><p class="note">초록 = 작년 그대로 둔 것보다 실제에 가까움</p></div>
+    <div style="min-width:0">${detail(s, it)}</div>
+  </div>`;
+  view.querySelectorAll("tbody tr").forEach(r => { const go = () => { ti = r.dataset.t; drawPlan(); }; r.onclick = go; r.onkeydown = e => { if (e.key==="Enter") go(); }; });
+  bindRefs(s);
+}
+function drawLesson(){
+  const L = D.lessons, on = L.filter(x=>x.status==="active").length;
+  const SN = Object.fromEntries(D.seasons.map(s=>[s.id,s.name]));
+  view.innerHTML = `<p class="meta">시즌이 끝나면 기획과 실제를 대조하고, 판정 모델이 다음 시즌 교훈을 쓴다. 뒤집힌 교훈은 내린다.</p>
+  <div class="kpi"><div><b>${L.length}개</b>쓴 교훈</div><div><b>${on}개</b>지금 적용</div><div><b>${L.length-on}개</b>대체됨</div></div>
+  ${L.map(x => `<div class="lesson ${x.status==="active"?"":"off"}">
+    <span class="chip ${x.status==="active"?"on":"off"}">${x.status==="active"?"적용":"대체 → "+esc(x.superseded_by)}</span><b>${esc(x.id)}</b> <span class="meta" style="display:inline">${esc(SN[x.learned_from])} 대조에서</span>
+    <p class="txt">${esc(x.text)}</p><p class="ev">근거: ${esc(x.evidence)}</p>
+    ${(x.history||[]).map(h => `<p class="ev">${esc(SN[h["시즌"]])}: ${h["쓴 품목"]}개 품목에 쓰였고 그중 ${h["작년안보다 나음"]}개가 작년안보다 나았다</p>`).join("")}
+  </div>`).join("")}`;
+}
+function drawMeasure(){ drawMeasure0(); view.innerHTML = view.innerHTML.replace(/<table>/g,'<div class="tw"><table>').replace(/<\/table>/g,'</table></div>'); }
+function drawMeasure0(){
+  const K = ["수량 오차율","스타일 수 오차율","색 비중 오차","소재 비중 오차"];
+  const rows = ["작년안","추세안","그래프 원본형","그래프 재설계형","재설계형 + 교훈"];
+  const get = (s,r) => s.baselines[r] || s.arms[r];
+  const avg = (r,k) => D.seasons.reduce((a,s)=>a+get(s,r)[k],0)/D.seasons.length;
+  const qa = v => { const T = D.qa.filter(x=>x.version===v); return {ok:T.filter(x=>x.correct).length, cited:T.filter(x=>x.cited).length, n:T.length, q:T.reduce((a,x)=>a+x.queries,0), tok:T.reduce((a,x)=>a+x.tokens[0]+x.tokens[1],0)}; };
+  const a = qa("v1"), b = qa("v2");
+  const M = D.mutation["심은 오류별 잡은 수"];
+  view.innerHTML = `<h3>세 시즌 다시 기획: 오차(낮을수록 좋음)</h3>
+  <div class="tw"><table><thead><tr><th></th>${D.seasons.map(s=>`<th>${esc(s.name)}</th>`).join("")}<th>평균 수량</th><th>평균 색</th><th>평균 소재</th></tr></thead><tbody>
+  ${rows.map(r => `<tr><td>${r}</td>${D.seasons.map(s=>`<td>${pct(get(s,r)["수량 오차율"])}</td>`).join("")}<td><b>${pct(avg(r,K[0]))}</b></td><td>${pct(avg(r,K[2]))}</td><td>${pct(avg(r,K[3]))}</td></tr>`).join("")}
+  </tbody></table></div>
+  <p class="note">교훈을 넣은 갈래는 2020 봄에 나빠졌다. 그때 쓰인 L4는 4개 품목 모두 작년안보다 나빴고, 다음 대조에서 L12로 대체됐다.</p>
+  <p class="note">수량 오차 = 품목별 |기획−실제| 합 ÷ 실제 합. 색, 소재 오차 = 작년 같은 시즌 상위 5개와 기타로 묶은 비중 차이. 에이전트는 갈래마다 2회씩 돌린 평균. 작년안 = 작년 같은 시즌 그대로, 추세안 = 작년 × 최근 석 달 전년비.</p>
+  <h3>MD 질문 24개: 그래프 구조만 바꿔 비교</h3>
+  <table><thead><tr><th></th><th>정답</th><th>근거 칸까지 맞음</th><th>조회 수</th><th>토큰</th></tr></thead><tbody>
+  <tr><td>원본형(상품, 달, 판매만)</td><td>${a.ok} / ${a.n}</td><td>${a.cited} / ${a.n}</td><td>${a.q}</td><td>${fmt(a.tok)}</td></tr>
+  <tr><td>재설계형(시즌, 소재군, 교훈 추가)</td><td>${b.ok} / ${b.n}</td><td>${b.cited} / ${b.n}</td><td>${b.q}</td><td>${fmt(b.tok)}</td></tr></tbody></table>
+  <p class="note">원본형이 틀린 두 문항은 둘 다 정의 없이 물은 "보온 소재", "가벼운 소재" 비중. 정답은 SQL로 따로 계산.</p>
+  <h3>근거 대조기 시험: 통과한 기획안 16개에 틀린 곳을 하나씩 심음</h3>
+  <table><thead><tr><th>심은 오류</th><th>잡음</th></tr></thead><tbody>
+  ${Object.entries(M).map(([k,[c,n]]) => `<tr><td>${esc(k)}</td><td class="${c===n?"":"up"}">${c} / ${n}</td></tr>`).join("")}</tbody></table>
+  <p class="note">같은 품목의 다른 시즌 줄을 끌어다 쓴 경우는 못 잡는다. 실제 기획안 기준값 672개 중 시즌 칸이 있는 84개는 모두 작년 같은 시즌이었고, 588개는 시즌이 조회문 안에 있어 이 방식으로 확인하지 못했다.</p>`;
+}
+function drawArch(){
+  view.innerHTML = `<h3>그래프 두 가지</h3>
+  <div class="grid">
+   <figure>${svgV1()}<figcaption>원본형: 판매 표를 그대로 옮김. 시즌, 소재군은 질문 때마다 Cypher로 만들어야 함</figcaption></figure>
+   <figure>${svgV2()}<figcaption>재설계형: 시즌, 작년 같은 시즌, 소재군, 품목×시즌 판매와 비중, 교훈을 노드와 관계로 세움</figcaption></figure>
+  </div>
+  <h3>흐름</h3>${svgFlow()}
+  <h3>사내 채팅 화면(Open WebUI)에서 같은 도구 호출</h3>
+  <figure><img src="owui.png" alt="Open WebUI에서 2020 가을 원피스 수량을 묻자 그래프를 7번 조회하고 근거 번호를 붙여 답한 화면"><figcaption>MCP 서버를 Open WebUI 도구로 연결. 답을 내기 전 근거 확인 도구로 22개 근거를 대조한 뒤 출력</figcaption></figure>`;
+}
+function box(x,y,w,h,t,sub){ return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="var(--panel)" stroke="var(--line)"/><text x="${x+w/2}" y="${y+(sub?h/2-3:h/2+5)}" text-anchor="middle" font-size="14" fill="var(--ink)" font-weight="600">${t}</text>${sub?`<text x="${x+w/2}" y="${y+h/2+14}" text-anchor="middle" font-size="11.5" fill="var(--soft)">${sub}</text>`:""}`; }
+function arrow(x1,y1,x2,y2,l,dx=0){ return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--soft)" marker-end="url(#ah)"/>${l?`<text x="${(x1+x2)/2+dx}" y="${(y1+y2)/2-6}" text-anchor="middle" font-size="11" fill="var(--soft)">${l}</text>`:""}`; }
+const DEF = `<defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--soft)"/></marker></defs>`;
+function svgV1(){ return `<svg viewBox="0 0 460 170" width="100%">${DEF}${box(10,60,140,56,"Article","품목, 색, 소재 속성")}${box(310,60,140,56,"Month","2018-09 … 2020-08")}${arrow(150,88,310,88,"SOLD {units}")}</svg>`; }
+function svgV2(){ return `<svg viewBox="0 0 560 300" width="100%">${DEF}
+ ${box(180,16,140,44,"ProductType")}${box(30,140,130,44,"Season")}${box(420,16,130,44,"Colour")}${box(380,130,140,44,"Material")}${box(380,236,140,44,"MaterialFamily")}${box(180,236,140,44,"Lesson")}
+ ${arrow(215,60,115,140,"SOLD_IN",-30)}${arrow(320,38,420,38,"COLOUR_SHARE")}${arrow(320,56,390,130,"MATERIAL_SHARE",44)}${arrow(250,236,250,60,"ABOUT",22)}${arrow(450,174,450,236,"IN_FAMILY",36)}
+ <path d="M30 152 C -4 152, -4 174, 28 174" fill="none" stroke="var(--soft)" marker-end="url(#ah)"/><text x="95" y="202" text-anchor="middle" font-size="11" fill="var(--soft)">작년 같은 시즌, 다음 시즌</text></svg>`; }
+function svgFlow(){ return `<svg viewBox="0 0 980 150" width="100%">${DEF}
+ ${box(0,50,140,52,"판매 표","DuckDB 집계")}${box(180,50,140,52,"Neo4j 그래프","기준 시점까지만")}${box(360,50,150,52,"MCP 서버","읽기 전용 조회, 번호")}${box(550,50,140,52,"Claude 에이전트","기획 초안")}${box(730,50,110,52,"근거 대조기","규칙")}${box(870,50,110,52,"교훈 판정","시즌 끝")}
+ ${arrow(140,76,180,76)}${arrow(320,76,360,76)}${arrow(510,76,550,76)}${arrow(690,76,730,76)}${arrow(840,76,870,76)}
+ <path d="M925 102 q0 40 -40 40 L290 142 q-40 0 -40 -40" fill="none" stroke="var(--soft)" marker-end="url(#ah)"/><text x="560" y="136" font-size="11.5" fill="var(--soft)">Lesson 노드로 다음 시즌 그래프에 들어감</text>
+ <path d="M785 50 q0 -30 -40 -30 L660 20 q-40 0 -40 30" fill="none" stroke="var(--soft)" marker-end="url(#ah)"/><text x="640" y="14" font-size="11.5" fill="var(--soft)">틀리면 돌려보냄</text></svg>`; }
+function draw(){ drawTabs(); drawSide(); ({plan:drawPlan, lesson:drawLesson, measure:drawMeasure, arch:drawArch})[tab](); }
+draw();
+</script>
+<footer style="padding:0 40px 32px">자료: H&amp;M Personalized Fashion Recommendations(Kaggle) 여성복 21개 품목, 2018-09-20~2020-09-22 거래 1,548만 건, 모델 Claude Sonnet 5.5, <a href="https://github.com/ljhljh0703-cmd/ljhljh0703-cmd.github.io/tree/main/fashion-md">코드</a></footer>
+</body>
+</html>

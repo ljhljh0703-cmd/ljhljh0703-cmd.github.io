@@ -1,0 +1,42 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (s:Season) RETURN s.id, s.name, s.start_month, s.end_month, s.months_known, s.complete ORDER BY s.start_month",
+  "n": 5
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (l:Lesson)-[:ABOUT]->(p:ProductType) RETURN l.id, p.name, l.text, l.learned_from, l.error_before, l.status",
+  "n": 0
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (p:ProductType)-[r:SOLD_IN]->(s:Season) WHERE s.id IN ['WI19','SP19','SU19','AU19','AU18'] RETURN p.name AS t, s.id AS s, r.units AS units, r.styles AS styles, r.new_styles AS ns ORDER BY t, s",
+  "n": 105
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (p:ProductType)-[r:SOLD_MONTH]->(m:Month) RETURN p.name AS t, collect(m.ym+':'+r.units) AS monthly ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (p:ProductType)-[a:SOLD_MONTH]->(:Month {ym:'2019-10'}), (p)-[b:SOLD_MONTH]->(:Month {ym:'2018-10'}), (p)-[c:SOLD_MONTH]->(:Month {ym:'2019-09'}) RETURN p.name AS t, a.units AS oct19, b.units AS oct18, toFloat(a.units)/b.units AS yoy_oct, c.units AS sep19 ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 6,
+  "cypher": "MATCH (p:ProductType)-[r:COLOUR_SHARE]->(c:Colour) WHERE r.season='WI19' WITH p, r, c ORDER BY p.name, r.share DESC WITH p, collect({c:c.name, s:r.share})[0..6] AS top RETURN p.name AS t, top ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 7,
+  "cypher": "MATCH (p:ProductType)-[r:MATERIAL_SHARE]->(m:Material) WHERE r.season='WI19' WITH p, r, m ORDER BY p.name, r.share DESC WITH p, collect({m:m.name, s:r.share})[0..6] AS top RETURN p.name AS t, top ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 8,
+  "cypher": "MATCH (p:ProductType)-[a:SOLD_MONTH]->(:Month {ym:'2019-10'}), (p)-[b:SOLD_MONTH]->(:Month {ym:'2018-10'}), (p)-[w:SOLD_IN]->(:Season {id:'WI19'})\nWITH p, w, toFloat(a.units)/b.units AS yoy\nWITH p, w, yoy, CASE WHEN 1+0.6*(yoy-1) > 1.5 THEN 1.5 ELSE round((1+0.6*(yoy-1))*100)/100.0 END AS uf\nRETURN p.name AS t, w.units AS wi19_units, w.styles AS wi19_styles, round(yoy*100)/100.0 AS yoy, uf, round((1+0.3*(uf-1))*100)/100.0 AS sf, round(w.units*uf) AS plan_units, round(w.styles*(1+0.3*(uf-1))) AS plan_styles ORDER BY t",
+  "n": 21
+ }
+]

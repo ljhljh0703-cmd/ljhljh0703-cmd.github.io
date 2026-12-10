@@ -1,0 +1,1021 @@
+{
+ "season": "SP20",
+ "summary": "2020 봄은 작년 같은 시즌(SP19)의 품목별 판매를 기준으로 삼았다. 여기에 최근 2개월(2019-12~2020-01)이 전년 같은 기간(2018-12~2019-01)과 비교해 얼마나 달라졌는지를 반영했다. 겨울 시즌(WI20)은 2개월치뿐이라 증감폭의 절반만 반영했고, 배율은 수량 0.6~1.6, 스타일 수 0.85~1.2로 제한했다. 원피스·스커트·블레이저·코트는 최근 판매가 늘어 상향했고, 수영복류(비키니 탑·수영복·수영복 하의)와 티셔츠·카디건·재킷은 줄고 있어 하향했다. 보디수트·점프수트는 전년 비교 기준이 너무 작아 증가율이 과장돼 있으므로 상한 배율만 적용했다. 색과 소재 비중은 SP19 실적 비중을 그대로 썼다. 지난 시즌 기획과 실제를 비교한 교훈은 그래프에 없어서 쓰지 않았다.",
+ "items": [
+  {
+   "type": "Bikini top",
+   "units": {
+    "basis": "Q3:1:units",
+    "factor": 0.84,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.68배로 줄었고, 그 감소폭의 절반을 반영해 0.84배로 정했다."
+   },
+   "styles": {
+    "basis": "Q3:1:styles",
+    "factor": 1.15,
+    "reason": "WI20 스타일 수가 WI19의 1.3배라서 증가폭의 절반을 반영했다. WI20은 2개월치뿐이라 보수적으로 잡았다."
+   },
+   "colour_mix": {
+    "Black": 0.3375,
+    "Blue": 0.1408,
+    "Red": 0.1336,
+    "White": 0.081,
+    "Green": 0.0788,
+    "기타": 0.2283
+   },
+   "material_mix": {
+    "Swim fabric": 0.9415,
+    "Lace": 0.0365,
+    "Jersey": 0.0216,
+    "기타": 0.0004
+   },
+   "facts": [
+    {
+     "ref": "Q3:1:units",
+     "value": 220784,
+     "says": "작년 봄 비키니 탑 220,784장"
+    },
+    {
+     "ref": "Q8:0:yoy",
+     "value": 0.68,
+     "say": "x",
+     "says": "최근 2개월 판매가 전년 동기의 0.68배"
+    },
+    {
+     "ref": "Q3:1:styles",
+     "value": 495,
+     "says": "작년 봄 운영 스타일 495개"
+    },
+    {
+     "ref": "Q8:0:sr",
+     "value": 1.3,
+     "says": "겨울 스타일 수가 전년 겨울의 1.3배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Blazer",
+   "units": {
+    "basis": "Q3:6:units",
+    "factor": 1.21,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 1.42배로 늘었고, 그 증가폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:6:styles",
+    "factor": 1.01,
+    "reason": "스타일 수는 WI20이 WI19의 1.03배로 거의 변동이 없어 1.01배로 했다."
+   },
+   "colour_mix": {
+    "White": 0.2843,
+    "Black": 0.1971,
+    "Blue": 0.1221,
+    "Beige": 0.09,
+    "Grey": 0.0655,
+    "기타": 0.241
+   },
+   "material_mix": {
+    "Woven fabric": 0.676,
+    "Viscose": 0.0901,
+    "Cotton": 0.0774,
+    "Linen": 0.0707,
+    "기타": 0.0858
+   },
+   "facts": [
+    {
+     "ref": "Q3:6:units",
+     "value": 50574,
+     "says": "작년 봄 블레이저 50,574장"
+    },
+    {
+     "ref": "Q8:1:yoy",
+     "value": 1.42,
+     "says": "최근 2개월 판매가 전년 동기의 1.42배"
+    },
+    {
+     "ref": "Q3:6:styles",
+     "value": 250,
+     "says": "작년 봄 운영 스타일 250개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Blouse",
+   "units": {
+    "basis": "Q3:11:units",
+    "factor": 0.94,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.89배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:11:styles",
+    "factor": 0.93,
+    "reason": "겨울 스타일 수가 전년 겨울의 0.87배라서 감소폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "White": 0.3366,
+    "Blue": 0.1578,
+    "Black": 0.1362,
+    "Green": 0.0613,
+    "Beige": 0.0567,
+    "기타": 0.2514
+   },
+   "material_mix": {
+    "Woven fabric": 0.4449,
+    "Viscose": 0.2459,
+    "Cotton": 0.0963,
+    "Crepe": 0.0573,
+    "기타": 0.1556
+   },
+   "facts": [
+    {
+     "ref": "Q3:11:units",
+     "value": 202463,
+     "says": "작년 봄 블라우스 202,463장"
+    },
+    {
+     "ref": "Q8:2:yoy",
+     "value": 0.89,
+     "says": "최근 2개월 판매가 전년 동기의 0.89배"
+    },
+    {
+     "ref": "Q3:11:styles",
+     "value": 1514,
+     "says": "작년 봄 운영 스타일 1,514개"
+    },
+    {
+     "ref": "Q8:2:sr",
+     "value": 0.87,
+     "says": "겨울 스타일 수가 전년 겨울의 0.87배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Bodysuit",
+   "units": {
+    "basis": "Q3:16:units",
+    "factor": 1.6,
+    "reason": "SP19 봄 판매량 9,272장은 규모가 작다. 최근 2개월은 전년 동기의 3.15배지만 비교 기준이 작아 과장됐을 수 있어서, 절반만 반영해도 1.57이지만 상한 1.6으로 맞췄다. 상한까지 올리는 것이라 실제로는 더 낮을 수 있다."
+   },
+   "styles": {
+    "basis": "Q3:16:styles",
+    "factor": 1.2,
+    "reason": "겨울 스타일 수가 전년의 2.22배로 늘었다. 증가폭의 절반을 반영하면 1.61이지만 상한 1.2로 제한했다."
+   },
+   "colour_mix": {
+    "Black": 0.4918,
+    "White": 0.1055,
+    "Beige": 0.0537,
+    "Pink": 0.0481,
+    "Yellow": 0.047,
+    "기타": 0.2539
+   },
+   "material_mix": {
+    "Knit": 0.3347,
+    "Jersey": 0.3316,
+    "Crepe": 0.1932,
+    "Lace": 0.0714,
+    "기타": 0.0691
+   },
+   "facts": [
+    {
+     "ref": "Q3:16:units",
+     "value": 9272,
+     "says": "작년 봄 보디수트 9,272장"
+    },
+    {
+     "ref": "Q8:3:yoy",
+     "value": 3.15,
+     "says": "최근 2개월 판매가 전년 동기의 3.15배"
+    },
+    {
+     "ref": "Q3:16:styles",
+     "value": 79,
+     "says": "작년 봄 운영 스타일 79개"
+    },
+    {
+     "ref": "Q8:3:sr",
+     "value": 2.22,
+     "says": "겨울 스타일 수가 전년 겨울의 2.22배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Cardigan",
+   "units": {
+    "basis": "Q3:21:units",
+    "factor": 0.87,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.73배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:21:styles",
+    "factor": 1.01,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.01배로 변동이 거의 없다."
+   },
+   "colour_mix": {
+    "Black": 0.202,
+    "Beige": 0.185,
+    "Blue": 0.1565,
+    "Pink": 0.1212,
+    "Grey": 0.1091,
+    "기타": 0.2262
+   },
+   "material_mix": {
+    "Knit": 0.87,
+    "Wool": 0.1002,
+    "Sweatshirt fabric": 0.0224,
+    "기타": 0.0074
+   },
+   "facts": [
+    {
+     "ref": "Q3:21:units",
+     "value": 24440,
+     "says": "작년 봄 카디건 24,440장"
+    },
+    {
+     "ref": "Q8:4:yoy",
+     "value": 0.73,
+     "says": "최근 2개월 판매가 전년 동기의 0.73배"
+    },
+    {
+     "ref": "Q3:21:styles",
+     "value": 157,
+     "says": "작년 봄 운영 스타일 157개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Coat",
+   "units": {
+    "basis": "Q3:26:units",
+    "factor": 1.2,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 1.4배로 늘었고, 그 증가폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:26:styles",
+    "factor": 1.03,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.06배라서 증가폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Beige": 0.4553,
+    "Black": 0.1957,
+    "Grey": 0.1462,
+    "Pink": 0.0657,
+    "Blue": 0.035,
+    "기타": 0.1021
+   },
+   "material_mix": {
+    "Woven fabric": 0.6713,
+    "Wool": 0.1672,
+    "Cotton": 0.0674,
+    "Viscose": 0.0412,
+    "기타": 0.0529
+   },
+   "facts": [
+    {
+     "ref": "Q3:26:units",
+     "value": 9148,
+     "says": "작년 봄 코트 9,148장"
+    },
+    {
+     "ref": "Q8:5:yoy",
+     "value": 1.4,
+     "says": "최근 2개월 판매가 전년 동기의 1.4배"
+    },
+    {
+     "ref": "Q3:26:styles",
+     "value": 115,
+     "says": "작년 봄 운영 스타일 115개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Dress",
+   "units": {
+    "basis": "Q3:31:units",
+    "factor": 1.21,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 1.42배로 늘었고, 그 증가폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:31:styles",
+    "factor": 1.09,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.19배라서 증가폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Black": 0.2955,
+    "White": 0.1507,
+    "Blue": 0.1456,
+    "Beige": 0.0642,
+    "Khaki green": 0.0591,
+    "기타": 0.2849
+   },
+   "material_mix": {
+    "Woven fabric": 0.2448,
+    "Viscose": 0.2253,
+    "Jersey": 0.1975,
+    "Crepe": 0.0972,
+    "기타": 0.2352
+   },
+   "facts": [
+    {
+     "ref": "Q3:31:units",
+     "value": 319670,
+     "says": "작년 봄 원피스 319,670장"
+    },
+    {
+     "ref": "Q8:6:yoy",
+     "value": 1.42,
+     "says": "최근 2개월 판매가 전년 동기의 1.42배"
+    },
+    {
+     "ref": "Q3:31:styles",
+     "value": 2352,
+     "says": "작년 봄 운영 스타일 2,352개"
+    },
+    {
+     "ref": "Q8:6:sr",
+     "value": 1.19,
+     "says": "겨울 스타일 수가 전년 겨울의 1.19배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Hoodie",
+   "units": {
+    "basis": "Q3:36:units",
+    "factor": 1.0,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월이 전년 동기의 1.01배로 변동이 거의 없다."
+   },
+   "styles": {
+    "basis": "Q3:36:styles",
+    "factor": 1.01,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.03배로 변동이 거의 없다."
+   },
+   "colour_mix": {
+    "Black": 0.2202,
+    "Grey": 0.144,
+    "Pink": 0.1366,
+    "White": 0.133,
+    "Blue": 0.1152,
+    "기타": 0.251
+   },
+   "material_mix": {
+    "Sweatshirt fabric": 0.8923,
+    "Faux fur": 0.0453,
+    "Fleece": 0.0343,
+    "기타": 0.0281
+   },
+   "facts": [
+    {
+     "ref": "Q3:36:units",
+     "value": 6362,
+     "says": "작년 봄 후디 6,362장"
+    },
+    {
+     "ref": "Q8:7:yoy",
+     "value": 1.01,
+     "says": "최근 2개월 판매가 전년 동기의 1.01배"
+    },
+    {
+     "ref": "Q3:36:styles",
+     "value": 61,
+     "says": "작년 봄 운영 스타일 61개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Jacket",
+   "units": {
+    "basis": "Q3:41:units",
+    "factor": 0.89,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.79배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:41:styles",
+    "factor": 0.98,
+    "reason": "겨울 스타일 수가 전년 겨울의 0.95배라서 감소폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Black": 0.2878,
+    "Blue": 0.2539,
+    "Beige": 0.1366,
+    "Khaki green": 0.0704,
+    "White": 0.0555,
+    "기타": 0.1958
+   },
+   "material_mix": {
+    "Woven fabric": 0.3122,
+    "Denim": 0.2242,
+    "Suede-look": 0.0672,
+    "Cotton": 0.0656,
+    "기타": 0.3308
+   },
+   "facts": [
+    {
+     "ref": "Q3:41:units",
+     "value": 32263,
+     "says": "작년 봄 재킷 32,263장"
+    },
+    {
+     "ref": "Q8:8:yoy",
+     "value": 0.79,
+     "says": "최근 2개월 판매가 전년 동기의 0.79배"
+    },
+    {
+     "ref": "Q3:41:styles",
+     "value": 406,
+     "says": "작년 봄 운영 스타일 406개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Jumpsuit/Playsuit",
+   "units": {
+    "basis": "Q3:46:units",
+    "factor": 1.6,
+    "reason": "SP19 봄 판매량 10,308장을 기준으로 했다. 최근 2개월은 전년 동기의 4.97배지만 전년 1월 판매가 매우 작아 과장됐을 수 있다. 상한 1.6배로 제한했고, 실제로는 더 낮을 수 있다."
+   },
+   "styles": {
+    "basis": "Q3:46:styles",
+    "factor": 1.2,
+    "reason": "겨울 스타일 수가 전년의 1.8배로 늘었다. 절반 반영 시 1.4지만 상한 1.2로 제한했다."
+   },
+   "colour_mix": {
+    "Black": 0.395,
+    "Blue": 0.1224,
+    "Red": 0.122,
+    "White": 0.1007,
+    "Beige": 0.0837,
+    "기타": 0.1762
+   },
+   "material_mix": {
+    "Viscose": 0.4598,
+    "Lace": 0.2042,
+    "Crepe": 0.1116,
+    "Satin": 0.0746,
+    "기타": 0.1498
+   },
+   "facts": [
+    {
+     "ref": "Q3:46:units",
+     "value": 10308,
+     "says": "작년 봄 점프수트 10,308장"
+    },
+    {
+     "ref": "Q8:9:yoy",
+     "value": 4.97,
+     "says": "최근 2개월 판매가 전년 동기의 4.97배"
+    },
+    {
+     "ref": "Q3:46:styles",
+     "value": 81,
+     "says": "작년 봄 운영 스타일 81개"
+    },
+    {
+     "ref": "Q8:9:sr",
+     "value": 1.8,
+     "says": "겨울 스타일 수가 전년 겨울의 1.8배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Leggings/Tights",
+   "units": {
+    "basis": "Q3:51:units",
+    "factor": 1.07,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 1.15배로 늘었고, 그 증가폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:51:styles",
+    "factor": 1.14,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.27배라서 증가폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Black": 0.778,
+    "Beige": 0.1031,
+    "Grey": 0.0468,
+    "Blue": 0.0228,
+    "White": 0.0173,
+    "기타": 0.032
+   },
+   "material_mix": {
+    "Jersey": 0.4602,
+    "Woven fabric": 0.1094,
+    "Knit": 0.0467,
+    "기타": 0.3837
+   },
+   "facts": [
+    {
+     "ref": "Q3:51:units",
+     "value": 25606,
+     "says": "작년 봄 레깅스/타이츠 25,606장"
+    },
+    {
+     "ref": "Q8:10:yoy",
+     "value": 1.15,
+     "says": "최근 2개월 판매가 전년 동기의 1.15배"
+    },
+    {
+     "ref": "Q3:51:styles",
+     "value": 130,
+     "says": "작년 봄 운영 스타일 130개"
+    },
+    {
+     "ref": "Q8:10:sr",
+     "value": 1.27,
+     "says": "겨울 스타일 수가 전년 겨울의 1.27배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Shirt",
+   "units": {
+    "basis": "Q3:56:units",
+    "factor": 1.01,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월이 전년 동기의 1.02배로 거의 같다."
+   },
+   "styles": {
+    "basis": "Q3:56:styles",
+    "factor": 0.93,
+    "reason": "겨울 스타일 수가 전년 겨울의 0.86배라서 감소폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "White": 0.4542,
+    "Blue": 0.3186,
+    "Black": 0.0691,
+    "Red": 0.049,
+    "Pink": 0.036,
+    "기타": 0.0731
+   },
+   "material_mix": {
+    "Cotton": 0.5654,
+    "Linen": 0.1269,
+    "Woven fabric": 0.1188,
+    "Viscose": 0.0694,
+    "기타": 0.1195
+   },
+   "facts": [
+    {
+     "ref": "Q3:56:units",
+     "value": 44998,
+     "says": "작년 봄 셔츠 44,998장"
+    },
+    {
+     "ref": "Q8:11:yoy",
+     "value": 1.02,
+     "says": "최근 2개월 판매가 전년 동기의 1.02배"
+    },
+    {
+     "ref": "Q3:56:styles",
+     "value": 304,
+     "says": "작년 봄 운영 스타일 304개"
+    },
+    {
+     "ref": "Q8:11:sr",
+     "value": 0.86,
+     "says": "겨울 스타일 수가 전년 겨울의 0.86배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Shorts",
+   "units": {
+    "basis": "Q3:61:units",
+    "factor": 0.93,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.87배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:61:styles",
+    "factor": 1.17,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.33배라서 증가폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Blue": 0.2955,
+    "Black": 0.2429,
+    "White": 0.1187,
+    "Grey": 0.0779,
+    "Beige": 0.0729,
+    "기타": 0.1921
+   },
+   "material_mix": {
+    "Denim": 0.2481,
+    "Woven fabric": 0.2451,
+    "Viscose": 0.2001,
+    "Sweatshirt fabric": 0.0698,
+    "기타": 0.2369
+   },
+   "facts": [
+    {
+     "ref": "Q3:61:units",
+     "value": 99178,
+     "says": "작년 봄 반바지 99,178장"
+    },
+    {
+     "ref": "Q8:12:yoy",
+     "value": 0.87,
+     "says": "최근 2개월 판매가 전년 동기의 0.87배"
+    },
+    {
+     "ref": "Q3:61:styles",
+     "value": 452,
+     "says": "작년 봄 운영 스타일 452개"
+    },
+    {
+     "ref": "Q8:12:sr",
+     "value": 1.33,
+     "says": "겨울 스타일 수가 전년 겨울의 1.33배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Skirt",
+   "units": {
+    "basis": "Q3:66:units",
+    "factor": 1.36,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 1.72배로 늘었고, 그 증가폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:66:styles",
+    "factor": 1.06,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.13배라서 증가폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Black": 0.2236,
+    "Blue": 0.1957,
+    "White": 0.1239,
+    "Beige": 0.1047,
+    "Khaki green": 0.0705,
+    "기타": 0.2816
+   },
+   "material_mix": {
+    "Woven fabric": 0.338,
+    "Viscose": 0.1281,
+    "Jersey": 0.0874,
+    "Denim": 0.086,
+    "기타": 0.3605
+   },
+   "facts": [
+    {
+     "ref": "Q3:66:units",
+     "value": 72437,
+     "says": "작년 봄 스커트 72,437장"
+    },
+    {
+     "ref": "Q8:13:yoy",
+     "value": 1.72,
+     "says": "최근 2개월 판매가 전년 동기의 1.72배"
+    },
+    {
+     "ref": "Q3:66:styles",
+     "value": 607,
+     "says": "작년 봄 운영 스타일 607개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Sweater",
+   "units": {
+    "basis": "Q3:71:units",
+    "factor": 0.94,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.88배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:71:styles",
+    "factor": 0.96,
+    "reason": "겨울 스타일 수가 전년 겨울의 0.92배라서 감소폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "White": 0.1888,
+    "Blue": 0.1791,
+    "Black": 0.1179,
+    "Beige": 0.1102,
+    "Grey": 0.1045,
+    "기타": 0.2995
+   },
+   "material_mix": {
+    "Knit": 0.5505,
+    "Wool": 0.1954,
+    "Sweatshirt fabric": 0.1005,
+    "Jersey": 0.093,
+    "기타": 0.0606
+   },
+   "facts": [
+    {
+     "ref": "Q3:71:units",
+     "value": 92916,
+     "says": "작년 봄 스웨터 92,916장"
+    },
+    {
+     "ref": "Q8:14:yoy",
+     "value": 0.88,
+     "says": "최근 2개월 판매가 전년 동기의 0.88배"
+    },
+    {
+     "ref": "Q3:71:styles",
+     "value": 1171,
+     "says": "작년 봄 운영 스타일 1,171개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Swimsuit",
+   "units": {
+    "basis": "Q3:76:units",
+    "factor": 0.82,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.64배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:76:styles",
+    "factor": 1.07,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.14배라서 증가폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Black": 0.3947,
+    "Red": 0.1138,
+    "Blue": 0.1095,
+    "Beige": 0.0981,
+    "Green": 0.0808,
+    "기타": 0.2031
+   },
+   "material_mix": {
+    "Swim fabric": 0.9207,
+    "Knit": 0.0115,
+    "Lace": 0.0102,
+    "기타": 0.0576
+   },
+   "facts": [
+    {
+     "ref": "Q3:76:units",
+     "value": 60321,
+     "says": "작년 봄 수영복 60,321장"
+    },
+    {
+     "ref": "Q8:15:yoy",
+     "value": 0.64,
+     "says": "최근 2개월 판매가 전년 동기의 0.64배"
+    },
+    {
+     "ref": "Q3:76:styles",
+     "value": 186,
+     "says": "작년 봄 운영 스타일 186개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Swimwear bottom",
+   "units": {
+    "basis": "Q3:81:units",
+    "factor": 0.87,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.74배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:81:styles",
+    "factor": 1.13,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.25배라서 증가폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Black": 0.3638,
+    "Blue": 0.1439,
+    "Red": 0.1353,
+    "Green": 0.0782,
+    "Orange": 0.0706,
+    "기타": 0.2082
+   },
+   "material_mix": {
+    "Swim fabric": 0.9566,
+    "Lace": 0.0207,
+    "기타": 0.0227
+   },
+   "facts": [
+    {
+     "ref": "Q3:81:units",
+     "value": 208698,
+     "says": "작년 봄 수영복 하의 208,698장"
+    },
+    {
+     "ref": "Q8:16:yoy",
+     "value": 0.74,
+     "says": "최근 2개월 판매가 전년 동기의 0.74배"
+    },
+    {
+     "ref": "Q3:81:styles",
+     "value": 437,
+     "says": "작년 봄 운영 스타일 437개"
+    },
+    {
+     "ref": "Q8:16:sr",
+     "value": 1.25,
+     "says": "겨울 스타일 수가 전년 겨울의 1.25배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "T-shirt",
+   "units": {
+    "basis": "Q3:86:units",
+    "factor": 0.88,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.76배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:86:styles",
+    "factor": 0.9,
+    "reason": "겨울 스타일 수가 전년 겨울의 0.8배라서 감소폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "White": 0.3869,
+    "Black": 0.2581,
+    "Blue": 0.0944,
+    "Beige": 0.0516,
+    "Khaki green": 0.0445,
+    "기타": 0.1645
+   },
+   "material_mix": {
+    "Jersey": 0.7612,
+    "Knit": 0.0883,
+    "Linen": 0.0817,
+    "Viscose": 0.044,
+    "기타": 0.0248
+   },
+   "facts": [
+    {
+     "ref": "Q3:86:units",
+     "value": 176398,
+     "says": "작년 봄 티셔츠 176,398장"
+    },
+    {
+     "ref": "Q8:17:yoy",
+     "value": 0.76,
+     "says": "최근 2개월 판매가 전년 동기의 0.76배"
+    },
+    {
+     "ref": "Q3:86:styles",
+     "value": 745,
+     "says": "작년 봄 운영 스타일 745개"
+    },
+    {
+     "ref": "Q8:17:sr",
+     "value": 0.8,
+     "says": "겨울 스타일 수가 전년 겨울의 0.8배"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Top",
+   "units": {
+    "basis": "Q3:91:units",
+    "factor": 0.92,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.85배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:91:styles",
+    "factor": 0.98,
+    "reason": "겨울 스타일 수가 전년 겨울의 0.96배라서 감소폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "White": 0.3356,
+    "Black": 0.2704,
+    "Beige": 0.0895,
+    "Blue": 0.0653,
+    "Khaki green": 0.0467,
+    "기타": 0.1925
+   },
+   "material_mix": {
+    "Jersey": 0.307,
+    "Knit": 0.191,
+    "Lace": 0.1367,
+    "Crepe": 0.1082,
+    "기타": 0.2571
+   },
+   "facts": [
+    {
+     "ref": "Q3:91:units",
+     "value": 187105,
+     "says": "작년 봄 탑 187,105장"
+    },
+    {
+     "ref": "Q8:18:yoy",
+     "value": 0.85,
+     "says": "최근 2개월 판매가 전년 동기의 0.85배"
+    },
+    {
+     "ref": "Q3:91:styles",
+     "value": 1138,
+     "says": "작년 봄 운영 스타일 1,138개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Trousers",
+   "units": {
+    "basis": "Q3:96:units",
+    "factor": 0.96,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.93배로 소폭 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:96:styles",
+    "factor": 1.0,
+    "reason": "겨울 스타일 수가 전년 겨울과 같아 그대로 유지했다."
+   },
+   "colour_mix": {
+    "Black": 0.3041,
+    "Blue": 0.2387,
+    "White": 0.1315,
+    "Beige": 0.0813,
+    "Khaki green": 0.0696,
+    "기타": 0.1748
+   },
+   "material_mix": {
+    "Woven fabric": 0.3018,
+    "Denim": 0.2066,
+    "Viscose": 0.1165,
+    "Twill": 0.0915,
+    "기타": 0.2836
+   },
+   "facts": [
+    {
+     "ref": "Q3:96:units",
+     "value": 299266,
+     "says": "작년 봄 바지 299,266장"
+    },
+    {
+     "ref": "Q8:19:yoy",
+     "value": 0.93,
+     "says": "최근 2개월 판매가 전년 동기의 0.93배"
+    },
+    {
+     "ref": "Q3:96:styles",
+     "value": 1593,
+     "says": "작년 봄 운영 스타일 1,593개"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Vest top",
+   "units": {
+    "basis": "Q3:101:units",
+    "factor": 0.94,
+    "reason": "SP19 봄 판매량을 기준으로 했다. 최근 2개월은 전년 동기의 0.88배로 줄었고, 그 감소폭의 절반을 반영했다."
+   },
+   "styles": {
+    "basis": "Q3:101:styles",
+    "factor": 1.07,
+    "reason": "겨울 스타일 수가 전년 겨울의 1.14배라서 증가폭의 절반을 반영했다."
+   },
+   "colour_mix": {
+    "Black": 0.3411,
+    "White": 0.3068,
+    "Beige": 0.0694,
+    "Blue": 0.0533,
+    "Khaki green": 0.0387,
+    "기타": 0.1907
+   },
+   "material_mix": {
+    "Jersey": 0.2958,
+    "Viscose": 0.1535,
+    "Woven fabric": 0.1254,
+    "Lace": 0.1197,
+    "기타": 0.3056
+   },
+   "facts": [
+    {
+     "ref": "Q3:101:units",
+     "value": 134775,
+     "says": "작년 봄 베스트 탑 134,775장"
+    },
+    {
+     "ref": "Q8:20:yoy",
+     "value": 0.88,
+     "says": "최근 2개월 판매가 전년 동기의 0.88배"
+    },
+    {
+     "ref": "Q3:101:styles",
+     "value": 558,
+     "says": "작년 봄 운영 스타일 558개"
+    },
+    {
+     "ref": "Q8:20:sr",
+     "value": 1.14,
+     "says": "겨울 스타일 수가 전년 겨울의 1.14배"
+    }
+   ],
+   "lessons_used": []
+  }
+ ]
+}

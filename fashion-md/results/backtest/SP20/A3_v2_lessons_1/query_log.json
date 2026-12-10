@@ -1,0 +1,42 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (s:Season) RETURN s.id, s.name, s.start_month, s.end_month, s.months_known, s.complete ORDER BY s.start_month",
+  "n": 6
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (l:Lesson)-[:ABOUT]->(p:ProductType) RETURN l.id, l.text, l.learned_from, l.error_before, l.status, p.name",
+  "n": 16
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (p:ProductType)-[r:SOLD_IN]->(s:Season) WHERE s.id IN ['SP19','WI19','WI20','AU19','SU19'] WITH p, collect(s.id+':'+toString(r.units)+'/'+toString(r.styles)+'/'+toString(r.new_styles)) AS d RETURN p.name, d ORDER BY p.name",
+  "n": 21
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (p:ProductType)-[r:SOLD_MONTH]->(m:Month) WHERE m.ym IN ['2019-01','2019-02','2019-03','2019-04','2019-05','2019-12','2020-01','2018-12'] WITH p, m, r ORDER BY m.ym WITH p, collect(m.ym+':'+toString(r.units)) AS d RETURN p.name, d ORDER BY p.name",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (p:ProductType)-[a:SOLD_IN]->(:Season {id:'SP19'})\nMATCH (p)-[j19:SOLD_MONTH]->(:Month {ym:'2019-01'})\nMATCH (p)-[j20:SOLD_MONTH]->(:Month {ym:'2020-01'})\nMATCH (p)-[d18:SOLD_MONTH]->(:Month {ym:'2018-12'})\nMATCH (p)-[d19:SOLD_MONTH]->(:Month {ym:'2019-12'})\nRETURN p.name AS type, a.units AS units, a.styles AS styles, a.new_styles AS new_styles,\n round(100.0*j20.units/j19.units)/100 AS jan_yoy,\n round(100.0*d19.units/d18.units)/100 AS dec_yoy,\n round(100.0*(j20.units+d19.units)/(j19.units+d18.units))/100 AS two_m_yoy,\n j19.units AS jan19, j20.units AS jan20\nORDER BY type",
+  "n": 21
+ },
+ {
+  "q": 6,
+  "cypher": "MATCH (p:ProductType)-[c:COLOUR_SHARE]->(k:Colour) WHERE c.season='SP19' WITH p,c,k ORDER BY c.share DESC WITH p, collect({n:k.name, s:c.share})[0..5] AS top RETURN p.name, top ORDER BY p.name",
+  "n": 21
+ },
+ {
+  "q": 7,
+  "cypher": "MATCH (p:ProductType)-[c:MATERIAL_SHARE]->(k:Material) WHERE c.season='SP19' WITH p,c,k ORDER BY c.share DESC WITH p, collect({n:k.name, s:c.share})[0..5] AS top RETURN p.name, top ORDER BY p.name",
+  "n": 21
+ },
+ {
+  "q": 8,
+  "cypher": "MATCH (p:ProductType)-[w:SOLD_IN]->(:Season {id:'WI20'})\nMATCH (p)-[w0:SOLD_IN]->(:Season {id:'WI19'})\nMATCH (p)-[a:SOLD_IN]->(:Season {id:'SP19'})\nRETURN p.name AS type, a.styles AS sp19_styles, w.styles AS wi20_styles, w0.styles AS wi19_styles, round(100.0*w.styles/w0.styles)/100 AS styles_yoy, w.units AS wi20_units, w0.units AS wi19_units, round(100.0*w.units/w0.units)/100 AS units_yoy ORDER BY type",
+  "n": 21
+ }
+]

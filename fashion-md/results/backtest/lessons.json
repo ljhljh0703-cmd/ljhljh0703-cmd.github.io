@@ -1,0 +1,329 @@
+[
+ {
+  "text": "기준월(10월) 전년비가 2배를 넘는 품목은 판매 규모가 작아도 상한을 1.5배로 막지 마라. 상한을 더 높이거나 증가분 반영률을 높이고, 상한을 쓸 때는 과소 위험 품목으로 따로 표시한다.",
+  "types": [
+   "Bodysuit",
+   "Jumpsuit/Playsuit"
+  ],
+  "evidence": "Bodysuit는 10월이 2.11배였고 상한 1.5배를 적용해 오차 -52.3%(작년안 -68.2%)가 나왔다. Jumpsuit/Playsuit는 4.34배였고 상한 1.5배를 적용해 오차 -69.8%(작년안 -79.9%)가 나왔다.",
+  "id": "L1",
+  "learned_from": "WI20",
+  "status": "superseded",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SP20",
+    "쓴 품목": 2,
+    "작년안보다 나음": 1
+   }
+  ],
+  "strikes": 0,
+  "superseded_by": "L7"
+ },
+ {
+  "text": "기준월 전년비가 0.6배 이하로 급감한 품목은 감소분의 60%만 반영하는 방식을 유지한다. 이 방식은 작년 겨울 판매량을 그대로 쓰는 것보다 훨씬 정확했다.",
+  "types": [
+   "Bikini top",
+   "Swimsuit",
+   "Swimwear bottom",
+   "T-shirt"
+  ],
+  "evidence": "Swimsuit(0.361배) 오차 -3.0%(작년안 56.5%), Bikini top(0.503배) 3.5%(47.9%), Swimwear bottom(0.525배) -4.3%(34.7%), T-shirt(0.545배) -4.0%(31.5%).",
+  "id": "L2",
+  "learned_from": "WI20",
+  "status": "superseded",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SP20",
+    "쓴 품목": 4,
+    "작년안보다 나음": 4
+   },
+   {
+    "시즌": "SU20",
+    "쓴 품목": 1,
+    "작년안보다 나음": 0
+   }
+  ],
+  "strikes": 1,
+  "superseded_by": "L15"
+ },
+ {
+  "text": "기준월 전년비가 약 0.75~1.3배인 완만한 변동 구간에서는 60% 반영을 기계적으로 적용하지 마라. 이 구간에서는 증가분을 덜 반영하거나 다른 달 추세를 함께 확인하고, 이 규칙이 작년안보다 나빴던 품목은 따로 점검한다.",
+  "types": [
+   "Hoodie",
+   "Top",
+   "Shirt",
+   "Blazer"
+  ],
+  "evidence": "Hoodie(1.275배) 오차 15.2%(작년안 -0.7%), Top(1.213배) 33.3%(18.0%), Shirt(0.768배) -15.7%(-2.0%), Blazer(0.844배) -35.9%(-29.5%)로 모두 작년안보다 나빴다.",
+  "id": "L3",
+  "learned_from": "WI20",
+  "status": "active",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SP20",
+    "쓴 품목": 4,
+    "작년안보다 나음": 2
+   },
+   {
+    "시즌": "SU20",
+    "쓴 품목": 3,
+    "작년안보다 나음": 1
+   }
+  ],
+  "strikes": 1
+ },
+ {
+  "text": "전년비가 1배 안팎인데 작년안 오차가 -25% 아래였던 품목은 기준월 한 달 비율만 믿지 마라. 작년 기준 자체가 낮은 것이므로 여러 달 추세나 최근 성장분으로 기준 수량을 올려 잡는다.",
+  "types": [
+   "Coat",
+   "Skirt",
+   "Dress",
+   "Blazer"
+  ],
+  "evidence": "Coat는 1.001배라 그대로 두었고 오차 -28.6%(작년안과 동일)였다. Skirt(1.07배) -39.6%(작년안 -41.9%), Blazer -35.9%(-29.5%), Dress(1.325배) -15.9%(-29.4%).",
+  "id": "L4",
+  "learned_from": "WI20",
+  "status": "superseded",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SP20",
+    "쓴 품목": 4,
+    "작년안보다 나음": 0
+   }
+  ],
+  "strikes": 1,
+  "superseded_by": "L12"
+ },
+ {
+  "text": "색 배분을 정할 때 Black을 작년 비중 그대로 두지 마라. Black은 여러 품목에서 계속 과소 기획됐으므로 Black 비중을 올리고 Beige 비중은 줄인다. 특히 수영복류에서 차이가 컸다.",
+  "types": [],
+  "evidence": "Black 기획-실제 차이는 Swimwear bottom -0.208, Bikini top -0.204, Vest top -0.135, Skirt -0.125, T-shirt -0.111, Shirt -0.103으로 모두 과소였다. 같은 수영복류에서 Beige는 +0.106~+0.121 과대였다.",
+  "id": "L5",
+  "learned_from": "WI20",
+  "status": "superseded",
+  "error_before": null,
+  "superseded_by": "L10"
+ },
+ {
+  "text": "니트류에서는 Knit와 Wool을 한 덩어리로 보지 마라. 기획에서 Knit는 과대, Wool은 과소로 반복해서 어긋났으니 Wool 비중을 올리고 Knit 비중을 내린다.",
+  "types": [
+   "Cardigan",
+   "Sweater"
+  ],
+  "evidence": "Cardigan은 Knit +0.169, Wool -0.166이었고 Sweater는 Knit +0.132, Wool -0.168이었다.",
+  "id": "L6",
+  "learned_from": "WI20",
+  "status": "superseded",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SP20",
+    "쓴 품목": 2,
+    "작년안보다 나음": 2
+   }
+  ],
+  "strikes": 0,
+  "superseded_by": "L11"
+ },
+ {
+  "text": "기준월 전년비가 2배를 넘는 품목은 상한을 풀되 증가분 반영률을 80%나 그 이상으로 올리지 마라. 규모가 작은 품목은 급등이 유지되지 않으니 다른 달 합산 추세와 함께 확인하고, 반영률은 50% 안팎에서 시작해 과소·과대 위험을 같이 표시한다.",
+  "types": [
+   "Bodysuit",
+   "Jumpsuit/Playsuit"
+  ],
+  "evidence": "Bodysuit 전년비 2.62→기획 2.2, 오차 +27.0%(작년안 -42.3%). Jumpsuit 전년비 5.78→기획 2.5, 오차 +173.9%(작년안 +9.6%)로 작년안보다 크게 나빠졌다.",
+  "replaces": [
+   "L1"
+  ],
+  "id": "L7",
+  "learned_from": "SP20",
+  "status": "active",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SU20",
+    "쓴 품목": 1,
+    "작년안보다 나음": 1
+   }
+  ],
+  "strikes": 0
+ },
+ {
+  "text": "작년안 오차가 이미 플러스(작년 수량이 실제보다 큼)였던 품목은 L4를 적용해 기준을 올리지 마라. L4는 작년안 오차가 -25% 아래였던 품목에만 쓰고, 그 밖에는 작년 수량이나 그 이하에서 시작한다. 특히 합산 전년비가 1.2~1.7배인 봄 시즌 품목에서는 증가분을 일부만 반영한다.",
+  "types": [
+   "Blazer",
+   "Coat",
+   "Dress",
+   "Skirt"
+  ],
+  "evidence": "L4로 기준을 올린 품목이 모두 작년안보다 나빠졌다. Blazer +22.8→+47.4%, Dress +3.9→+35.1%, Skirt +19.0→+78.5%, Coat +359.3→+497.1%.",
+  "replaces": [],
+  "id": "L8",
+  "learned_from": "SP20",
+  "status": "superseded",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SU20",
+    "쓴 품목": 4,
+    "작년안보다 나음": 2
+   }
+  ],
+  "strikes": 0,
+  "superseded_by": "L12"
+ },
+ {
+  "text": "합산 전년비가 0.85~0.9 부근으로 내려간 품목에서 감소폭을 40~60%만 반영하면 과대 기획이 났다. 작년안 오차가 +30% 이상이었던 품목은 감소분을 합산 비율 그대로 반영하거나 더 내린다.",
+  "types": [
+   "Blouse",
+   "Top",
+   "Shorts"
+  ],
+  "evidence": "Blouse 합산 0.89→기획 0.94, 오차 +58.5%(작년안 +68.7%). Top 합산 0.85→0.91, +30.2%(작년안 +43.1%). Shorts 합산 0.87→0.92, +21.6%(작년안 +32.2%). 반례로 Vest top은 합산 0.88→0.93에서 -17.9%였다.",
+  "replaces": [],
+  "id": "L9",
+  "learned_from": "SP20",
+  "status": "superseded",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SU20",
+    "쓴 품목": 3,
+    "작년안보다 나음": 3
+   }
+  ],
+  "strikes": 0,
+  "superseded_by": "L13"
+ },
+ {
+  "text": "색 배분에서 Beige를 일괄로 줄이지 마라. Beige는 의류 대부분에서 과소 기획됐으니 작년 비중을 유지하거나 올린다. Black은 품목마다 방향이 갈리므로 일괄 상향하지 말고 품목별 차이를 확인하며, 수영복류는 White를 올린다.",
+  "types": [],
+  "evidence": "Beige 차이(기획-실제)가 음수인 품목은 Jacket -0.192, Blazer -0.109, Jumpsuit -0.096, Shirt -0.094, Blouse -0.08, Skirt -0.076 등 다수다. Black은 Bodysuit +0.085, Sweater -0.085, Swimsuit -0.065로 갈렸고, White는 Swimsuit -0.119, Swimwear bottom -0.091이었다.",
+  "replaces": [
+   "L5"
+  ],
+  "id": "L10",
+  "learned_from": "SP20",
+  "status": "superseded",
+  "error_before": null,
+  "superseded_by": "L16"
+ },
+ {
+  "text": "Wool 비중을 올리고 Knit 비중을 내리는 방식은 Cardigan에만 쓰고, 이때 조정 폭을 더 키운다. Top, Dress, T-shirt 같은 품목은 Knit가 오히려 과소 기획이므로 같은 방식을 쓰지 않는다.",
+  "types": [
+   "Cardigan",
+   "Top",
+   "Dress",
+   "T-shirt"
+  ],
+  "evidence": "L6을 적용한 Cardigan에서도 Wool -0.206, Knit +0.18로 어긋남이 남았다. 반면 T-shirt Knit -0.156, Dress Knit -0.115, Top Knit -0.101로 Knit가 과소였다.",
+  "replaces": [
+   "L6"
+  ],
+  "id": "L11",
+  "learned_from": "SP20",
+  "status": "active",
+  "error_before": null,
+  "history": [
+   {
+    "시즌": "SU20",
+    "쓴 품목": 4,
+    "작년안보다 나음": 2
+   }
+  ],
+  "strikes": 0
+ },
+ {
+  "text": "작년안 오차가 -10% 이하(작년 수량이 실제보다 모자랐음)이고 4월·합산 전년비가 0.75~1.0인 품목은 작년 수량 밑으로 내리지 말고 1.0배 이상에서 시작한다. L4의 -25% 기준은 너무 좁았고, L8의 '작년 이하에서 시작'은 작년안 오차가 음수인 품목에는 쓰지 않는다.",
+  "types": [],
+  "evidence": "작년안→이번 오차: Blazer -34.8→-47.9(전년비 0.77/합산 0.81), Cardigan -20.9→-30.4(0.92/0.78), Dress -11.3→-15.7(0.99/0.96), Jacket -20.7→-26.2(0.99/0.88), Jumpsuit -13.3→-26.3(0.72/0.91), Leggings -22.8→-32.0(0.87/0.82). 6개 모두 작년안보다 나빠졌다.",
+  "replaces": [
+   "L4",
+   "L8"
+  ],
+  "id": "L12",
+  "learned_from": "SU20",
+  "status": "active",
+  "error_before": null
+ },
+ {
+  "text": "작년안 오차가 +20~+35%이고 합산 전년비가 0.6~0.7로 내려간 품목은 합산 비율 그대로 쓰면 과소로 뒤집힌다. 합산 비율에 10~15%를 더하거나 4월 비율과의 중간값을 쓴다.",
+  "types": [
+   "Blouse",
+   "Top"
+  ],
+  "evidence": "Blouse 작년안 +32.2→-14.1(합산 0.59, 기획 0.6~0.7), Top +21.4→-17.5(합산 0.70, 합산 그대로). 두 품목 모두 부호가 반대로 바뀌었다.",
+  "replaces": [
+   "L9"
+  ],
+  "id": "L13",
+  "learned_from": "SU20",
+  "status": "active",
+  "error_before": null
+ },
+ {
+  "text": "작년안 오차가 +30% 이상이었던 품목은 합산 비율로 내려도 과대로 남았다. 증가 구간(전년비 1.1 이상)이어도 1.0 이하로 두고, 감소 구간에서는 합산 비율보다 더 내린다.",
+  "types": [
+   "Shorts",
+   "Sweater",
+   "Vest top",
+   "Coat"
+  ],
+  "evidence": "Shorts 작년안 +76.1→+40.8(합산 0.76, 기획 0.8), Sweater +46.3→+28.7(0.82/0.89, 기획 0.88), Vest top +36.1→+47.0(1.17/1.13, 기획 1.08로 오히려 악화), Coat +258→+96.9.",
+  "replaces": [],
+  "id": "L14",
+  "learned_from": "SU20",
+  "status": "active",
+  "error_before": null
+ },
+ {
+  "text": "기준월 전년비 0.6 이하 감소분의 60% 반영은 품목에 따라 갈라진다. 전년비가 0.25 이하인 비시즌 품목은 90% 이상 반영하고, 시즌 한복판인 0.5~0.6대 품목은 40~50% 정도만 반영한다.",
+  "types": [
+   "Coat",
+   "Swimsuit"
+  ],
+  "evidence": "Coat 4월 0.12/합산 0.22를 60% 반영해 0.55로 잡았지만 오차 +96.9%. Swimsuit 0.62/0.54를 60% 반영해 0.72로 잡았더니 작년안 +15.6에서 -16.8로 과소가 됐다.",
+  "replaces": [
+   "L2"
+  ],
+  "id": "L15",
+  "learned_from": "SU20",
+  "status": "active",
+  "error_before": null
+ },
+ {
+  "text": "색 배분은 품목별로 조정한다. Beige는 Blazer·Jacket·Trousers·Shorts에서 올리되 Cardigan은 올리지 않는다. Black은 Blazer·Bodysuit·Jumpsuit·Trousers·Swimwear bottom에서 내리고, White는 Bodysuit·Jumpsuit·Leggings·Cardigan에서 올린다. 수영복류는 White보다 Green·Yellow를 올린다.",
+  "types": [],
+  "evidence": "Beige 차이: Blazer -0.109, Jacket -0.142, Trousers -0.078, Shorts -0.076, Cardigan +0.14. Black 차이: Blazer +0.094, Bodysuit +0.08, Jumpsuit +0.14, Trousers +0.075, Swimwear bottom +0.083. White 차이: Jumpsuit -0.177, Leggings -0.132, Cardigan -0.131, Bodysuit -0.121. Green 차이: Bikini top -0.104, Swimwear bottom -0.107, Swimsuit -0.073. Yellow 차이: Bikini top -0.073, Swimwear bottom -0.079.",
+  "replaces": [
+   "L10"
+  ],
+  "id": "L16",
+  "learned_from": "SU20",
+  "status": "active",
+  "error_before": null
+ },
+ {
+  "text": "소재는 Viscose와 Jersey 비중을 작년보다 낮추고, Jersey를 줄인 몫은 Knit나 Woven에 돌린다. Viscose는 5개 품목에서, Jersey는 3개 품목에서 과대 기획됐다.",
+  "types": [
+   "Blouse",
+   "Dress",
+   "Jumpsuit/Playsuit",
+   "Trousers",
+   "Shirt",
+   "Leggings/Tights",
+   "T-shirt",
+   "Bodysuit"
+  ],
+  "evidence": "Viscose 과대: Jumpsuit +0.476, Blouse +0.128, Dress +0.114, Shirt +0.081, Trousers +0.063. Jersey 과대: Leggings +0.295, T-shirt +0.188, Bodysuit +0.16. Knit 과소: T-shirt -0.121, Bodysuit -0.153. Woven fabric 과소: Leggings -0.212, Jumpsuit -0.151.",
+  "replaces": [],
+  "id": "L17",
+  "learned_from": "SU20",
+  "status": "active",
+  "error_before": null
+ }
+]

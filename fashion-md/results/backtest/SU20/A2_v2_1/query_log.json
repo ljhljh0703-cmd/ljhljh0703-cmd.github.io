@@ -1,0 +1,36 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (s:Season) RETURN s.id, s.name, s.start_month, s.end_month, s.months_known, s.complete ORDER BY s.start_month",
+  "n": 7
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (l:Lesson)-[:ABOUT]->(p:ProductType) RETURN l.id, l.text, l.learned_from, l.error_before, l.status, p.name",
+  "n": 0
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (p:ProductType)\nOPTIONAL MATCH (p)-[a:SOLD_IN]->(:Season {id:'SU19'})\nOPTIONAL MATCH (p)-[b:SOLD_IN]->(:Season {id:'SP19'})\nOPTIONAL MATCH (p)-[c:SOLD_IN]->(:Season {id:'WI20'})\nOPTIONAL MATCH (p)-[m1:SOLD_MONTH]->(:Month {ym:'2019-03'})\nOPTIONAL MATCH (p)-[m2:SOLD_MONTH]->(:Month {ym:'2019-04'})\nOPTIONAL MATCH (p)-[m3:SOLD_MONTH]->(:Month {ym:'2020-03'})\nOPTIONAL MATCH (p)-[m4:SOLD_MONTH]->(:Month {ym:'2020-04'})\nRETURN p.name AS type, a.units AS su19_units, a.styles AS su19_styles, b.units AS sp19_units, b.styles AS sp19_styles, c.units AS wi20_units, c.styles AS wi20_styles, m1.units+m2.units AS mar_apr19, m3.units+m4.units AS mar_apr20, round(100.0*(m3.units+m4.units)/(m1.units+m2.units))/100.0 AS yoy ORDER BY type",
+  "n": 21
+ },
+ {
+  "cypher": "MATCH (p:ProductType)-[c:COLOUR_SHARE]->(k:Colour) WHERE c.season='SU19'\nWITH p, c, k ORDER BY p.name, c.share DESC\nWITH p, collect({n:k.name, s:c.share})[0..5] AS top, sum(c.share) AS tot, collect(c.share) AS all\nRETURN p.name AS type, top, tot, size(all) AS n ORDER BY type",
+  "error": "{neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: Insufficient parameters for function 'size' (line 4, column 34 (offset: 247))\n\"RETURN p.name AS type, top, tot, size(all) AS n ORDER BY type\"\n                                  ^} {gql_status: 42001} {gql_status_description: error: syntax "
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (p:ProductType)-[c:MATERIAL_SHARE]->(k:Material) WHERE c.season='SU19'\nWITH p, c, k ORDER BY p.name, c.share DESC\nWITH p, collect({n:k.name, s:c.share})[0..5] AS top, sum(c.share) AS tot, count(*) AS n\nRETURN p.name AS type, top, tot, n ORDER BY type",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (p:ProductType)-[c:COLOUR_SHARE]->(k:Colour) WHERE c.season='SU19'\nWITH p, c, k ORDER BY p.name, c.share DESC\nWITH p, collect(k.name) AS names, collect(c.share) AS sh\nRETURN p.name AS type, names[0..4] AS top_names, sh[0..4] AS top_shares, round(10000*(1-reduce(t=0.0,x IN sh[0..4]|t+x)))/10000.0 AS other_share_vs1, reduce(t=0.0,x IN sh|t+x) AS total ORDER BY type",
+  "n": 21
+ },
+ {
+  "q": 6,
+  "cypher": "MATCH (p:ProductType)-[c:MATERIAL_SHARE]->(k:Material) WHERE c.season='SU19'\nWITH p, c, k ORDER BY p.name, c.share DESC\nWITH p, collect(k.name) AS names, collect(c.share) AS sh\nRETURN p.name AS type, names[0..4] AS top_names, sh[0..4] AS top_shares, round(10000*(1-reduce(t=0.0,x IN sh[0..4]|t+x)))/10000.0 AS other_share_vs1 ORDER BY type",
+  "n": 21
+ }
+]

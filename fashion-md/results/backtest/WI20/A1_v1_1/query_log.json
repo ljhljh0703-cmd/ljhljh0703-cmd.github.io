@@ -1,0 +1,27 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WITH a.product_type AS t, m.ym AS ym, sum(s.units) AS u, count(DISTINCT a) AS n RETURN t, collect(ym+':'+u+':'+n) AS monthly ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (n) WHERE NOT n:Article AND NOT n:Month RETURN labels(n) AS l, count(*) AS c",
+  "n": 0
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month)\nWITH a.product_type AS t,\n sum(CASE WHEN m.ym IN ['2018-12','2019-01','2019-02'] THEN s.units ELSE 0 END) AS w_units,\n count(DISTINCT CASE WHEN m.ym IN ['2018-12','2019-01','2019-02'] AND s.units>0 THEN a END) AS w_styles,\n sum(CASE WHEN m.ym='2018-10' THEN s.units ELSE 0 END) AS oct18,\n sum(CASE WHEN m.ym='2019-10' THEN s.units ELSE 0 END) AS oct19,\n sum(CASE WHEN m.ym IN ['2018-10','2018-11'] THEN s.units ELSE 0 END) AS on18,\n sum(CASE WHEN m.ym IN ['2019-09','2019-10'] THEN s.units ELSE 0 END) AS so19,\n sum(CASE WHEN m.ym IN ['2018-09','2018-10'] THEN s.units ELSE 0 END) AS so18,\n count(DISTINCT CASE WHEN m.ym='2018-10' AND s.units>0 THEN a END) AS st_oct18,\n count(DISTINCT CASE WHEN m.ym='2019-10' AND s.units>0 THEN a END) AS st_oct19\nRETURN t, w_units, w_styles, oct18, oct19, round(1000.0*oct19/oct18)/1000 AS oct_yoy, st_oct18, st_oct19, round(1000.0*st_oct19/st_oct18)/1000 AS st_yoy ORDER BY t",
+  "n": 21
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month)\nWHERE m.ym IN ['2018-12','2019-01','2019-02','2019-09','2019-10']\nWITH a.product_type AS t, a.colour AS k,\n sum(CASE WHEN m.ym STARTS WITH '2018' OR m.ym IN ['2019-01','2019-02'] THEN s.units ELSE 0 END) AS w,\n sum(CASE WHEN m.ym IN ['2019-09','2019-10'] THEN s.units ELSE 0 END) AS f\nWITH t, collect({k:k,w:w,f:f}) AS rows, sum(w) AS W, sum(f) AS F\nUNWIND rows AS r\nWITH t, r.k AS k, r.w AS w, r.f AS f, 1.0*r.w/W AS ws, 1.0*r.f/F AS fs\nWITH t, k, w, round(1000*ws)/1000 AS ws, round(1000*fs)/1000 AS fs, round(1000*(0.5*ws+0.5*fs))/1000 AS blend\nORDER BY t, blend DESC\nWITH t, collect({k:k,w:w,ws:ws,fs:fs,b:blend}) AS c\nRETURN t, c[0..6] AS top6, size(c) AS n_colours, round(1000*(1-reduce(x=0.0,e IN c[0..5]| x+e.b)))/1000 AS other_after_top5",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month)\nWHERE m.ym IN ['2018-12','2019-01','2019-02','2019-09','2019-10']\nWITH a.product_type AS t, a.material AS k,\n sum(CASE WHEN m.ym STARTS WITH '2018' OR m.ym IN ['2019-01','2019-02'] THEN s.units ELSE 0 END) AS w,\n sum(CASE WHEN m.ym IN ['2019-09','2019-10'] THEN s.units ELSE 0 END) AS f\nWITH t, collect({k:k,w:w,f:f}) AS rows, sum(w) AS W, sum(f) AS F\nUNWIND rows AS r\nWITH t, r.k AS k, r.w AS w, r.f AS f, 1.0*r.w/W AS ws, 1.0*r.f/F AS fs\nWITH t, k, w, round(1000*ws)/1000 AS ws, round(1000*fs)/1000 AS fs, round(1000*(0.5*ws+0.5*fs))/1000 AS blend\nORDER BY t, blend DESC\nWITH t, collect({k:k,w:w,ws:ws,fs:fs,b:blend}) AS c\nRETURN t, c[0..6] AS top6, size(c) AS n_mat, round(1000*(1-reduce(x=0.0,e IN c[0..5]| x+e.b)))/1000 AS other_after_top5",
+  "n": 21
+ }
+]

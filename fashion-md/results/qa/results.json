@@ -1,0 +1,1023 @@
+[
+ {
+  "q": 0,
+  "version": "v1",
+  "answer": {
+   "answer": 382247,
+   "refs": [
+    "Q1:0:u"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   3780,
+   283
+  ],
+  "seconds": 7.2,
+  "truth": 382247,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 1,
+  "version": "v1",
+  "answer": {
+   "answer": 243885,
+   "refs": [
+    "Q1:0:u"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   3969,
+   369
+  ],
+  "seconds": 8.9,
+  "truth": 243885,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 2,
+  "version": "v1",
+  "answer": {
+   "answer": 1563,
+   "refs": [
+    "Q1:0:n"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   3985,
+   367
+  ],
+  "seconds": 8.1,
+  "truth": 1563,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 3,
+  "version": "v1",
+  "answer": {
+   "answer": 28052,
+   "refs": [
+    "Q1:0:sum(s.units)"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   3930,
+   361
+  ],
+  "seconds": 9.4,
+  "truth": 28052,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 4,
+  "version": "v1",
+  "answer": {
+   "answer": 230187,
+   "refs": [
+    "Q1:1:units"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   3713,
+   247
+  ],
+  "seconds": 6.9,
+  "truth": 230187,
+  "kind": "num",
+  "correct": true,
+  "cited": false
+ },
+ {
+  "q": 5,
+  "version": "v1",
+  "answer": {
+   "answer": 1514,
+   "refs": [
+    "Q1:0:n"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   4111,
+   372
+  ],
+  "seconds": 8.1,
+  "truth": 1514,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 6,
+  "version": "v1",
+  "answer": {
+   "answer": 0.872,
+   "refs": [
+    "Q1:0:ratio"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   4128,
+   498
+  ],
+  "seconds": 7.4,
+  "truth": 0.872,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 7,
+  "version": "v1",
+  "answer": {
+   "answer": 0.701,
+   "refs": [
+    "Q1:0:ratio"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   3914,
+   349
+  ],
+  "seconds": 8.5,
+  "truth": 0.701,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 8,
+  "version": "v1",
+  "answer": {
+   "answer": 0.568,
+   "refs": [
+    "Q1:0:r"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   3890,
+   357
+  ],
+  "seconds": 6.7,
+  "truth": 0.568,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 9,
+  "version": "v1",
+  "answer": {
+   "answer": "Black",
+   "refs": [
+    "Q1:0:colour"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   5774,
+   404
+  ],
+  "seconds": 9.4,
+  "truth": "Black",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 10,
+  "version": "v1",
+  "answer": {
+   "answer": 0.24743333808641096,
+   "refs": [
+    "Q1:0:share"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   4142,
+   445
+  ],
+  "seconds": 7.5,
+  "truth": 0.2474,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 11,
+  "version": "v1",
+  "answer": {
+   "answer": "Jersey (약 20.7%, 88,965개)",
+   "refs": [
+    "Q1:0:r.mat",
+    "Q1:0:r.u",
+    "Q1:0:share"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   3908,
+   384
+  ],
+  "seconds": 6.9,
+  "truth": "Jersey",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 12,
+  "version": "v1",
+  "answer": {
+   "answer": 0.2065370311041774,
+   "refs": [
+    "Q2:0:share"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   5597,
+   463
+  ],
+  "seconds": 8.8,
+  "truth": 0.2065,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 13,
+  "version": "v1",
+  "answer": {
+   "answer": "Black",
+   "refs": [
+    "Q1:0:x.c",
+    "Q1:0:share"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   4298,
+   418
+  ],
+  "seconds": 7.5,
+  "truth": "Black",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 14,
+  "version": "v1",
+  "answer": {
+   "answer": 0.9987086520313897,
+   "refs": [
+    "Q2:0:r"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   5938,
+   548
+  ],
+  "seconds": 7.7,
+  "truth": 0.9987,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 15,
+  "version": "v1",
+  "answer": {
+   "answer": 0.44142951994911156,
+   "refs": [
+    "Q2:0:ratio"
+   ]
+  },
+  "turns": 5,
+  "queries": 3,
+  "tokens": [
+   9481,
+   721
+  ],
+  "seconds": 8.4,
+  "truth": 0.4414,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 16,
+  "version": "v1",
+  "answer": {
+   "answer": 0.6202,
+   "refs": [
+    "Q3:0:r"
+   ]
+  },
+  "turns": 5,
+  "queries": 4,
+  "tokens": [
+   9743,
+   759
+  ],
+  "seconds": 8.9,
+  "truth": 0.7346,
+  "kind": "share",
+  "correct": false,
+  "cited": false
+ },
+ {
+  "q": 17,
+  "version": "v1",
+  "answer": {
+   "answer": 0.1447,
+   "refs": [
+    "Q3:0:ratio"
+   ]
+  },
+  "turns": 6,
+  "queries": 5,
+  "tokens": [
+   11736,
+   994
+  ],
+  "seconds": 9.8,
+  "truth": 0.5336,
+  "kind": "share",
+  "correct": false,
+  "cited": false
+ },
+ {
+  "q": 18,
+  "version": "v1",
+  "answer": {
+   "answer": 207,
+   "refs": [
+    "Q3:0:n"
+   ]
+  },
+  "turns": 4,
+  "queries": 3,
+  "tokens": [
+   6013,
+   632
+  ],
+  "seconds": 7.1,
+  "truth": 207,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 19,
+  "version": "v1",
+  "answer": {
+   "answer": 10,
+   "refs": [
+    "Q1:0:n"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   4453,
+   480
+  ],
+  "seconds": 8.7,
+  "truth": 10,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 20,
+  "version": "v1",
+  "answer": {
+   "answer": 469,
+   "refs": [
+    "Q2:0:n"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   5503,
+   441
+  ],
+  "seconds": 5.6,
+  "truth": 469,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 21,
+  "version": "v1",
+  "answer": {
+   "answer": "Vest top",
+   "refs": [
+    "Q1:0:pt",
+    "Q1:0:share"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4098,
+   337
+  ],
+  "seconds": 5.0,
+  "truth": "Vest top",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 22,
+  "version": "v1",
+  "answer": {
+   "answer": "Coat",
+   "refs": [
+    "Q1:0:pt",
+    "Q1:0:share"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4079,
+   354
+  ],
+  "seconds": 4.9,
+  "truth": "Coat",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 23,
+  "version": "v1",
+  "answer": {
+   "answer": "Black",
+   "refs": [
+    "Q1:0:x.c",
+    "Q1:0:share"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   3903,
+   328
+  ],
+  "seconds": 4.9,
+  "truth": "Black",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 0,
+  "version": "v2",
+  "answer": {
+   "answer": 382247,
+   "refs": [
+    "Q3:2:r.units",
+    "Q4:0:total"
+   ]
+  },
+  "turns": 4,
+  "queries": 4,
+  "tokens": [
+   7451,
+   633
+  ],
+  "seconds": 8.1,
+  "truth": 382247,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 1,
+  "version": "v2",
+  "answer": {
+   "answer": 243885,
+   "refs": [
+    "Q1:0:u"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   7087,
+   541
+  ],
+  "seconds": 8.6,
+  "truth": 243885,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 2,
+  "version": "v2",
+  "answer": {
+   "answer": 1563,
+   "refs": [
+    "Q1:0:r.styles"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4629,
+   225
+  ],
+  "seconds": 4.8,
+  "truth": 1563,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 3,
+  "version": "v2",
+  "answer": {
+   "answer": 28052,
+   "refs": [
+    "Q1:0:r.units"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4583,
+   238
+  ],
+  "seconds": 6.2,
+  "truth": 28052,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 4,
+  "version": "v2",
+  "answer": {
+   "answer": 230187,
+   "refs": [
+    "Q1:0:r.units"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4569,
+   232
+  ],
+  "seconds": 5.3,
+  "truth": 230187,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 5,
+  "version": "v2",
+  "answer": {
+   "answer": 1514,
+   "refs": [
+    "Q1:0:r.styles"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4792,
+   310
+  ],
+  "seconds": 4.5,
+  "truth": 1514,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 6,
+  "version": "v2",
+  "answer": {
+   "answer": 0.872,
+   "refs": [
+    "Q2:0:r"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   6776,
+   388
+  ],
+  "seconds": 5.4,
+  "truth": 0.872,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 7,
+  "version": "v2",
+  "answer": {
+   "answer": 0.701,
+   "refs": [
+    "Q2:0:ratio"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   6828,
+   397
+  ],
+  "seconds": 8.3,
+  "truth": 0.701,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 8,
+  "version": "v2",
+  "answer": {
+   "answer": 0.568,
+   "refs": [
+    "Q2:0:ratio"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   6840,
+   404
+  ],
+  "seconds": 6.2,
+  "truth": 0.568,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 9,
+  "version": "v2",
+  "answer": {
+   "answer": "Black",
+   "refs": [
+    "Q1:0:k.name"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   5854,
+   272
+  ],
+  "seconds": 7.8,
+  "truth": "Black",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 10,
+  "version": "v2",
+  "answer": {
+   "answer": 0.2474,
+   "refs": [
+    "Q2:0:share",
+    "Q1:0:r.share"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   7608,
+   450
+  ],
+  "seconds": 6.8,
+  "truth": 0.2474,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 11,
+  "version": "v2",
+  "answer": {
+   "answer": "Jersey (저지) — 2020 여름 원피스 판매의 약 20.65% (88,965개)로 1위. 2위 Woven fabric 17.96%, 3위 Viscose 15.62%.",
+   "refs": [
+    "Q1:106:m.name",
+    "Q1:106:r.share",
+    "Q1:106:r.units"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   9527,
+   393
+  ],
+  "seconds": 5.4,
+  "truth": "Jersey",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 12,
+  "version": "v2",
+  "answer": {
+   "answer": 0.2065,
+   "refs": [
+    "Q1:0:r.share"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   5278,
+   306
+  ],
+  "seconds": 6.2,
+  "truth": 0.2065,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 13,
+  "version": "v2",
+  "answer": {
+   "answer": "Black (검정, 비중 약 38.1%)",
+   "refs": [
+    "Q1:0:c.name",
+    "Q1:0:r.share"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4717,
+   280
+  ],
+  "seconds": 5.7,
+  "truth": "Black",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 14,
+  "version": "v2",
+  "answer": {
+   "answer": 0.9987,
+   "refs": [
+    "Q2:1:ratio"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   7313,
+   506
+  ],
+  "seconds": 7.3,
+  "truth": 0.9987,
+  "kind": "share",
+  "correct": true,
+  "cited": false
+ },
+ {
+  "q": 15,
+  "version": "v2",
+  "answer": {
+   "answer": 0.4414,
+   "refs": [
+    "Q2:0:ratio"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   8100,
+   627
+  ],
+  "seconds": 8.7,
+  "truth": 0.4414,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 16,
+  "version": "v2",
+  "answer": {
+   "answer": 0.7346,
+   "refs": [
+    "Q2:0:r"
+   ]
+  },
+  "turns": 4,
+  "queries": 2,
+  "tokens": [
+   7711,
+   495
+  ],
+  "seconds": 7.3,
+  "truth": 0.7346,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 17,
+  "version": "v2",
+  "answer": {
+   "answer": 0.5336,
+   "refs": [
+    "Q2:0:r"
+   ]
+  },
+  "turns": 5,
+  "queries": 3,
+  "tokens": [
+   9810,
+   680
+  ],
+  "seconds": 8.9,
+  "truth": 0.5336,
+  "kind": "share",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 18,
+  "version": "v2",
+  "answer": {
+   "answer": 207,
+   "refs": [
+    "Q1:0:s.new_styles",
+    "Q2:0:count(a)"
+   ]
+  },
+  "turns": 3,
+  "queries": 2,
+  "tokens": [
+   4830,
+   388
+  ],
+  "seconds": 5.0,
+  "truth": 207,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 19,
+  "version": "v2",
+  "answer": {
+   "answer": 10,
+   "refs": [
+    "Q1:0:r.new_styles"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4612,
+   251
+  ],
+  "seconds": 5.7,
+  "truth": 10,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 20,
+  "version": "v2",
+  "answer": {
+   "answer": 469,
+   "refs": [
+    "Q1:0:r.new_styles"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4610,
+   256
+  ],
+  "seconds": 4.5,
+  "truth": 469,
+  "kind": "num",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 21,
+  "version": "v2",
+  "answer": {
+   "answer": "Vest top",
+   "refs": [
+    "Q1:0:p.name"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4670,
+   231
+  ],
+  "seconds": 4.5,
+  "truth": "Vest top",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 22,
+  "version": "v2",
+  "answer": {
+   "answer": "Coat",
+   "refs": [
+    "Q3:0:p.name"
+   ]
+  },
+  "turns": 5,
+  "queries": 3,
+  "tokens": [
+   9373,
+   505
+  ],
+  "seconds": 6.9,
+  "truth": "Coat",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ },
+ {
+  "q": 23,
+  "version": "v2",
+  "answer": {
+   "answer": "Black (비중 약 19.61%)",
+   "refs": [
+    "Q1:0:c.name",
+    "Q1:0:r.share"
+   ]
+  },
+  "turns": 3,
+  "queries": 1,
+  "tokens": [
+   4703,
+   279
+  ],
+  "seconds": 4.3,
+  "truth": "Black",
+  "kind": "str",
+  "correct": true,
+  "cited": true
+ }
+]

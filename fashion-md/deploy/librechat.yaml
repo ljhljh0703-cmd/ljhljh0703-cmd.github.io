@@ -1,0 +1,12 @@
+# LibreChat 설정 중 MCP 부분: 사내 채팅에서 패션 MD 그래프 도구를 쓰게 한다
+version: 1.2.1
+mcpServers:
+  fashion-md:
+    type: streamable-http
+    url: http://fashion-md:8765/mcp
+    timeout: 60000
+    serverInstructions: true
+endpoints:
+  anthropic:
+    models:
+      default: ["claude-sonnet-5-5"]

@@ -1,0 +1,37 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WHERE m.ym IN ['2018-12','2019-01','2019-02'] RETURN a.product_type AS type, sum(s.units) AS units, count(DISTINCT a) AS styles ORDER BY type",
+  "n": 21
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WITH a.product_type AS type, CASE WHEN m.ym IN ['2018-12','2019-01','2019-02'] THEN 'W19' WHEN m.ym IN ['2019-06','2019-07','2019-08'] THEN 'S19' WHEN m.ym IN ['2019-09','2019-10'] THEN 'A19' WHEN m.ym IN ['2018-09','2018-10','2018-11'] THEN 'A18' ELSE 'other' END AS p, s.units AS u, a, m.ym AS ym RETURN type, p, sum(u) AS units, count(DISTINCT a) AS styles ORDER BY type, p",
+  "n": 105
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (n) RETURN labels(n) AS l, count(*) AS c",
+  "n": 2
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WHERE m.ym IN ['2018-10','2019-10','2018-11','2019-09','2018-09'] WITH a.product_type AS type, m.ym AS ym, sum(s.units) AS u, count(DISTINCT a) AS st WITH type, collect({ym:ym,u:u,st:st}) AS r RETURN type, [x IN r WHERE x.ym='2018-10'][0].u AS oct18_units, [x IN r WHERE x.ym='2019-10'][0].u AS oct19_units, toFloat([x IN r WHERE x.ym='2019-10'][0].u)/[x IN r WHERE x.ym='2018-10'][0].u AS yoy_units, [x IN r WHERE x.ym='2018-10'][0].st AS oct18_styles, [x IN r WHERE x.ym='2019-10'][0].st AS oct19_styles, toFloat([x IN r WHERE x.ym='2019-10'][0].st)/[x IN r WHERE x.ym='2018-10'][0].st AS yoy_styles ORDER BY type",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WHERE m.ym IN ['2018-12','2019-01','2019-02'] WITH a.product_type AS type, a.colour AS c, sum(s.units) AS u ORDER BY type, u DESC WITH type, collect({c:c,u:u}) AS cs, sum(u) AS tot UNWIND cs[0..5] AS x RETURN type, x.c AS colour, x.u AS units, toFloat(x.u)/tot AS share ORDER BY type, units DESC",
+  "n": 105
+ },
+ {
+  "q": 6,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WHERE m.ym IN ['2018-12','2019-01','2019-02'] WITH a.product_type AS type, a.material AS c, sum(s.units) AS u ORDER BY type, u DESC WITH type, collect({c:c,u:u}) AS cs, sum(u) AS tot UNWIND cs[0..5] AS x RETURN type, x.c AS material, x.u AS units, toFloat(x.u)/tot AS share ORDER BY type, units DESC",
+  "n": 100
+ },
+ {
+  "q": 7,
+  "cypher": "MATCH (a:Article)-[s:SOLD]->(m:Month) WITH a.product_type AS type, m.ym AS ym, sum(s.units) AS u, avg(s.price_index) AS p WITH type, ym, u, p ORDER BY type, ym RETURN type, collect(ym+':'+toString(u)) AS monthly_units, round(avg(p)*10000)/10000 AS avg_price_idx, [x IN collect({ym:ym,p:p}) WHERE x.ym IN ['2018-12','2019-01','2019-02'] | round(x.p*10000)/10000] AS winter_price, [x IN collect({ym:ym,p:p}) WHERE x.ym IN ['2018-10','2019-10'] | round(x.p*10000)/10000] AS oct_price ORDER BY type",
+  "n": 21
+ }
+]

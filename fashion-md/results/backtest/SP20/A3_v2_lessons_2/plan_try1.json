@@ -1,0 +1,1173 @@
+{
+ "season": "SP20",
+ "summary": "2020 봄 기획은 작년 봄(SP19) 판매 수량과 스타일 수를 기준으로 삼고, 2020-01 전년비(기준월)에 12·11·10월 전년비를 함께 보고 배율을 정했다. 수영복류(Bikini top, Swimsuit, Swimwear bottom)와 T-shirt, Cardigan, Jacket은 전년비가 0.62~0.78배로 떨어져 있어 감소분의 약 60%만 반영해 0.77~0.87배로 잡았다(교훈 L2). Dress, Skirt, Coat, Blazer는 작년 기획이 과소였던 교훈(L4, L3)에 따라 여러 달 증가 추세를 반영해 1.15~1.45배로 올렸다. Bodysuit(전년비 2.62배)와 Jumpsuit/Playsuit(5.78배)은 1.5배 상한으로 막지 않고 2.0배, 2.5배로 잡았으며 과소 위험 품목으로 따로 표시한다(L1). 나머지는 완만한 변동이므로 1.0배 안팎으로 두었다. 스타일 수는 수량보다 덜 움직이므로 수량 배율의 제곱근 수준으로 정했고, 색과 소재 비중은 SP19 비중을 기본으로 했다. 니트류는 Knit를 낮추고 Wool을 높였다(L6).",
+ "items": [
+  {
+   "type": "Bikini top",
+   "units": {
+    "basis": "Q5:0:sp19_units",
+    "factor": 0.8,
+    "reason": "2020-01 전년비 0.67배로 급감 구간이라 감소분의 60%만 반영(1-0.6*0.33≈0.80). 12월 0.71배로 회복 중이라 더 깎지 않음."
+   },
+   "styles": {
+    "basis": "Q5:0:sp19_styles",
+    "factor": 0.9,
+    "reason": "수량 배율 0.8의 제곱근 수준으로 스타일 수 소폭 축소."
+   },
+   "colour_mix": {
+    "Black": 0.34,
+    "Blue": 0.14,
+    "Red": 0.13,
+    "White": 0.08,
+    "Green": 0.08,
+    "기타": 0.23
+   },
+   "material_mix": {
+    "Swim fabric": 0.94,
+    "Lace": 0.04,
+    "기타": 0.02
+   },
+   "facts": [
+    {
+     "ref": "Q5:0:sp19_units",
+     "value": 220784,
+     "says": "작년 봄 Bikini top 220,784장"
+    },
+    {
+     "ref": "Q5:0:jan",
+     "value": 0.67,
+     "says": "2020-01 전년비 0.67배"
+    },
+    {
+     "ref": "Q6:0:share",
+     "value": 0.3375,
+     "says": "SP19 Black 비중 33.75%"
+    },
+    {
+     "ref": "Q7:0:share",
+     "value": 0.9415,
+     "says": "SP19 Swim fabric 비중 94.15%"
+    }
+   ],
+   "lessons_used": [
+    "L2"
+   ]
+  },
+  {
+   "type": "Blazer",
+   "units": {
+    "basis": "Q5:1:sp19_units",
+    "factor": 1.15,
+    "reason": "1월 전년비 1.26배, 12월 1.63배, 11월 1.15배로 상승 추세. 완만 변동 구간이라 증가분을 덜 반영(L3)하되 작년 기준이 낮았던 점(L4)을 보정해 1.15배."
+   },
+   "styles": {
+    "basis": "Q5:1:sp19_styles",
+    "factor": 1.07,
+    "reason": "수량 증가에 비해 스타일 수는 소폭만 늘림."
+   },
+   "colour_mix": {
+    "White": 0.28,
+    "Black": 0.2,
+    "Blue": 0.12,
+    "Beige": 0.09,
+    "Grey": 0.07,
+    "기타": 0.24
+   },
+   "material_mix": {
+    "Woven fabric": 0.68,
+    "Viscose": 0.09,
+    "Cotton": 0.08,
+    "Linen": 0.07,
+    "기타": 0.08
+   },
+   "facts": [
+    {
+     "ref": "Q5:1:sp19_units",
+     "value": 50574,
+     "says": "작년 봄 Blazer 50,574장"
+    },
+    {
+     "ref": "Q5:1:jan",
+     "value": 1.26,
+     "says": "2020-01 전년비 1.26배"
+    },
+    {
+     "ref": "Q5:1:dec",
+     "value": 1.63,
+     "says": "2019-12 전년비 1.63배"
+    },
+    {
+     "ref": "Q6:5:share",
+     "value": 0.2843,
+     "says": "SP19 White 비중 28.43%"
+    },
+    {
+     "ref": "Q7:5:share",
+     "value": 0.676,
+     "says": "SP19 Woven fabric 비중 67.6%"
+    }
+   ],
+   "lessons_used": [
+    "L3",
+    "L4"
+   ]
+  },
+  {
+   "type": "Blouse",
+   "units": {
+    "basis": "Q5:2:sp19_units",
+    "factor": 0.9,
+    "reason": "1월 전년비 0.84배, 12월 0.95배, 12+1월 0.89배로 완만한 감소. 감소분의 60% 반영(≈0.90)."
+   },
+   "styles": {
+    "basis": "Q5:2:sp19_styles",
+    "factor": 0.95,
+    "reason": "수량 감소폭의 절반 정도만 스타일 수에 반영."
+   },
+   "colour_mix": {
+    "White": 0.34,
+    "Blue": 0.16,
+    "Black": 0.14,
+    "Green": 0.06,
+    "Beige": 0.06,
+    "기타": 0.24
+   },
+   "material_mix": {
+    "Woven fabric": 0.44,
+    "Viscose": 0.25,
+    "Cotton": 0.1,
+    "Crepe": 0.06,
+    "Chiffon": 0.04,
+    "기타": 0.11
+   },
+   "facts": [
+    {
+     "ref": "Q5:2:sp19_units",
+     "value": 202463,
+     "says": "작년 봄 Blouse 202,463장"
+    },
+    {
+     "ref": "Q5:2:jan",
+     "value": 0.84,
+     "says": "2020-01 전년비 0.84배"
+    },
+    {
+     "ref": "Q6:10:share",
+     "value": 0.3366,
+     "says": "SP19 White 비중 33.66%"
+    },
+    {
+     "ref": "Q7:10:share",
+     "value": 0.4449,
+     "says": "SP19 Woven fabric 비중 44.49%"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Bodysuit",
+   "units": {
+    "basis": "Q5:3:sp19_units",
+    "factor": 2.0,
+    "reason": "1월 전년비 2.62배, 12월 3.6배로 2배를 넘는다. 1.5배 상한으로 막지 않고 증가분의 약 60%를 반영해 2.0배로 잡고, 과소 위험 품목으로 표시한다(L1)."
+   },
+   "styles": {
+    "basis": "Q5:3:sp19_styles",
+    "factor": 1.35,
+    "reason": "WI20 스타일 수가 이미 122개로 WI19(55개)의 두 배 수준이라 1.35배로 확대."
+   },
+   "colour_mix": {
+    "Black": 0.49,
+    "White": 0.11,
+    "Beige": 0.05,
+    "Pink": 0.05,
+    "Yellow": 0.05,
+    "기타": 0.25
+   },
+   "material_mix": {
+    "Knit": 0.33,
+    "Jersey": 0.33,
+    "Crepe": 0.19,
+    "Lace": 0.07,
+    "Mesh": 0.06,
+    "기타": 0.02
+   },
+   "facts": [
+    {
+     "ref": "Q5:3:sp19_units",
+     "value": 9272,
+     "says": "작년 봄 Bodysuit 9,272장"
+    },
+    {
+     "ref": "Q5:3:jan",
+     "value": 2.62,
+     "says": "2020-01 전년비 2.62배"
+    },
+    {
+     "ref": "Q5:3:dec",
+     "value": 3.6,
+     "says": "2019-12 전년비 3.6배"
+    },
+    {
+     "ref": "Q6:15:share",
+     "value": 0.4918,
+     "says": "SP19 Black 비중 49.18%"
+    },
+    {
+     "ref": "Q7:15:share",
+     "value": 0.3347,
+     "says": "SP19 Knit 비중 33.47%"
+    }
+   ],
+   "lessons_used": [
+    "L1"
+   ]
+  },
+  {
+   "type": "Cardigan",
+   "units": {
+    "basis": "Q5:4:sp19_units",
+    "factor": 0.78,
+    "reason": "1월 전년비 0.64배로 급감 구간이라 감소분의 60%만 반영(1-0.6*0.36≈0.78). 12+1월은 0.73배."
+   },
+   "styles": {
+    "basis": "Q5:4:sp19_styles",
+    "factor": 0.9,
+    "reason": "수량 감소에 맞춰 스타일 수 소폭 축소."
+   },
+   "colour_mix": {
+    "Black": 0.2,
+    "Beige": 0.19,
+    "Blue": 0.16,
+    "Pink": 0.12,
+    "Grey": 0.11,
+    "기타": 0.22
+   },
+   "material_mix": {
+    "Knit": 0.8,
+    "Wool": 0.16,
+    "Sweatshirt fabric": 0.02,
+    "기타": 0.02
+   },
+   "facts": [
+    {
+     "ref": "Q5:4:sp19_units",
+     "value": 24440,
+     "says": "작년 봄 Cardigan 24,440장"
+    },
+    {
+     "ref": "Q5:4:jan",
+     "value": 0.64,
+     "says": "2020-01 전년비 0.64배"
+    },
+    {
+     "ref": "Q7:20:share",
+     "value": 0.87,
+     "says": "SP19 Knit 비중 87%를 과대로 보고 0.80으로 하향"
+    },
+    {
+     "ref": "Q7:21:share",
+     "value": 0.1002,
+     "says": "SP19 Wool 비중 10.02%를 0.16으로 상향"
+    },
+    {
+     "ref": "Q6:20:share",
+     "value": 0.202,
+     "says": "SP19 Black 비중 20.2%"
+    }
+   ],
+   "lessons_used": [
+    "L6"
+   ]
+  },
+  {
+   "type": "Coat",
+   "units": {
+    "basis": "Q5:5:sp19_units",
+    "factor": 1.2,
+    "reason": "1월 전년비는 0.93배로 1배 안팎이지만 12월 1.94배, 11월 1.51배, 12+1월 1.4배로 여러 달 추세는 상승. 한 달 비율만 믿지 말라는 L4에 따라 1.2배."
+   },
+   "styles": {
+    "basis": "Q5:5:sp19_styles",
+    "factor": 1.05,
+    "reason": "스타일 수는 소폭만 확대."
+   },
+   "colour_mix": {
+    "Beige": 0.46,
+    "Black": 0.2,
+    "Grey": 0.15,
+    "Pink": 0.07,
+    "Blue": 0.04,
+    "기타": 0.08
+   },
+   "material_mix": {
+    "Woven fabric": 0.67,
+    "Wool": 0.17,
+    "Cotton": 0.07,
+    "Viscose": 0.04,
+    "기타": 0.05
+   },
+   "facts": [
+    {
+     "ref": "Q5:5:sp19_units",
+     "value": 9148,
+     "says": "작년 봄 Coat 9,148장"
+    },
+    {
+     "ref": "Q5:5:jan",
+     "value": 0.93,
+     "says": "2020-01 전년비 0.93배"
+    },
+    {
+     "ref": "Q5:5:dec",
+     "value": 1.94,
+     "says": "2019-12 전년비 1.94배"
+    },
+    {
+     "ref": "Q6:25:share",
+     "value": 0.4553,
+     "says": "SP19 Beige 비중 45.53%"
+    },
+    {
+     "ref": "Q7:25:share",
+     "value": 0.6713,
+     "says": "SP19 Woven fabric 비중 67.13%"
+    }
+   ],
+   "lessons_used": [
+    "L4"
+   ]
+  },
+  {
+   "type": "Dress",
+   "units": {
+    "basis": "Q5:6:sp19_units",
+    "factor": 1.35,
+    "reason": "10~1월 전년비가 1.32/1.33/1.40/1.44배로 꾸준히 높다. 작년 기획이 과소였던 점(L4)을 반영해 60% 반영(1.26)보다 높은 1.35배."
+   },
+   "styles": {
+    "basis": "Q5:6:sp19_styles",
+    "factor": 1.1,
+    "reason": "WI20 스타일 수가 2개월 만에 2,171개로 WI19(1,825개)를 넘어 스타일 확대 추세. 1.1배."
+   },
+   "colour_mix": {
+    "Black": 0.3,
+    "White": 0.15,
+    "Blue": 0.15,
+    "Beige": 0.06,
+    "Khaki green": 0.06,
+    "기타": 0.28
+   },
+   "material_mix": {
+    "Woven fabric": 0.24,
+    "Viscose": 0.23,
+    "Jersey": 0.2,
+    "Crepe": 0.1,
+    "Lace": 0.06,
+    "기타": 0.17
+   },
+   "facts": [
+    {
+     "ref": "Q5:6:sp19_units",
+     "value": 319670,
+     "says": "작년 봄 Dress 319,670장"
+    },
+    {
+     "ref": "Q5:6:jan",
+     "value": 1.44,
+     "says": "2020-01 전년비 1.44배"
+    },
+    {
+     "ref": "Q5:6:oct",
+     "value": 1.32,
+     "says": "2019-10 전년비 1.32배"
+    },
+    {
+     "ref": "Q6:30:share",
+     "value": 0.2955,
+     "says": "SP19 Black 비중 29.55%"
+    },
+    {
+     "ref": "Q7:30:share",
+     "value": 0.2448,
+     "says": "SP19 Woven fabric 비중 24.48%"
+    }
+   ],
+   "lessons_used": [
+    "L4"
+   ]
+  },
+  {
+   "type": "Hoodie",
+   "units": {
+    "basis": "Q5:7:sp19_units",
+    "factor": 1.0,
+    "reason": "1월 전년비 1.12배, 12+1월 1.01배로 완만한 변동 구간. 기계적 60% 반영을 피하고(L3) 다른 달 추세(11월 0.66배)를 보면 상승이 확실치 않아 1.0배."
+   },
+   "styles": {
+    "basis": "Q5:7:sp19_styles",
+    "factor": 1.0,
+    "reason": "스타일 수 유지."
+   },
+   "colour_mix": {
+    "Black": 0.22,
+    "Grey": 0.14,
+    "Pink": 0.14,
+    "White": 0.13,
+    "Blue": 0.12,
+    "기타": 0.25
+   },
+   "material_mix": {
+    "Sweatshirt fabric": 0.89,
+    "Faux fur": 0.05,
+    "Fleece": 0.03,
+    "기타": 0.03
+   },
+   "facts": [
+    {
+     "ref": "Q5:7:sp19_units",
+     "value": 6362,
+     "says": "작년 봄 Hoodie 6,362장"
+    },
+    {
+     "ref": "Q5:7:jan",
+     "value": 1.12,
+     "says": "2020-01 전년비 1.12배"
+    },
+    {
+     "ref": "Q5:7:nov",
+     "value": 0.66,
+     "says": "2019-11 전년비 0.66배"
+    },
+    {
+     "ref": "Q6:35:share",
+     "value": 0.2202,
+     "says": "SP19 Black 비중 22.02%"
+    },
+    {
+     "ref": "Q7:35:share",
+     "value": 0.8923,
+     "says": "SP19 Sweatshirt fabric 비중 89.23%"
+    }
+   ],
+   "lessons_used": [
+    "L3"
+   ]
+  },
+  {
+   "type": "Jacket",
+   "units": {
+    "basis": "Q5:8:sp19_units",
+    "factor": 0.8,
+    "reason": "1월 전년비 0.66배, 12+1월 0.79배로 감소. 급감 구간 방식을 준용해 감소분의 60%만 반영(≈0.80)."
+   },
+   "styles": {
+    "basis": "Q5:8:sp19_styles",
+    "factor": 0.9,
+    "reason": "수량 감소에 맞춰 스타일 수 소폭 축소."
+   },
+   "colour_mix": {
+    "Black": 0.29,
+    "Blue": 0.25,
+    "Beige": 0.14,
+    "Khaki green": 0.07,
+    "White": 0.06,
+    "기타": 0.19
+   },
+   "material_mix": {
+    "Woven fabric": 0.31,
+    "Denim": 0.22,
+    "Suede-look": 0.07,
+    "Cotton": 0.07,
+    "Faux fur": 0.06,
+    "기타": 0.27
+   },
+   "facts": [
+    {
+     "ref": "Q5:8:sp19_units",
+     "value": 32263,
+     "says": "작년 봄 Jacket 32,263장"
+    },
+    {
+     "ref": "Q5:8:jan",
+     "value": 0.66,
+     "says": "2020-01 전년비 0.66배"
+    },
+    {
+     "ref": "Q5:8:decjan",
+     "value": 0.79,
+     "says": "12+1월 전년비 0.79배"
+    },
+    {
+     "ref": "Q6:40:share",
+     "value": 0.2878,
+     "says": "SP19 Black 비중 28.78%"
+    },
+    {
+     "ref": "Q7:40:share",
+     "value": 0.3122,
+     "says": "SP19 Woven fabric 비중 31.22%"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Jumpsuit/Playsuit",
+   "units": {
+    "basis": "Q5:9:sp19_units",
+    "factor": 2.5,
+    "reason": "1월 전년비 5.78배, 12월 4.49배로 2배를 크게 넘는다. 1.5배 상한을 쓰지 않고(L1) 2.5배로 잡되, 과소 위험 품목으로 따로 표시한다. 3배 상한까지 올릴 여지가 있다."
+   },
+   "styles": {
+    "basis": "Q5:9:sp19_styles",
+    "factor": 1.4,
+    "reason": "WI20 스타일 수가 90개로 WI19(50개)보다 많아 1.4배."
+   },
+   "colour_mix": {
+    "Black": 0.4,
+    "Blue": 0.12,
+    "Red": 0.12,
+    "White": 0.1,
+    "Beige": 0.08,
+    "기타": 0.18
+   },
+   "material_mix": {
+    "Viscose": 0.46,
+    "Lace": 0.2,
+    "Crepe": 0.11,
+    "Satin": 0.07,
+    "Cotton": 0.05,
+    "기타": 0.11
+   },
+   "facts": [
+    {
+     "ref": "Q5:9:sp19_units",
+     "value": 10308,
+     "says": "작년 봄 Jumpsuit/Playsuit 10,308장"
+    },
+    {
+     "ref": "Q5:9:jan",
+     "value": 5.78,
+     "says": "2020-01 전년비 5.78배"
+    },
+    {
+     "ref": "Q5:9:dec",
+     "value": 4.49,
+     "says": "2019-12 전년비 4.49배"
+    },
+    {
+     "ref": "Q6:45:share",
+     "value": 0.395,
+     "says": "SP19 Black 비중 39.5%"
+    },
+    {
+     "ref": "Q7:45:share",
+     "value": 0.4598,
+     "says": "SP19 Viscose 비중 45.98%"
+    }
+   ],
+   "lessons_used": [
+    "L1"
+   ]
+  },
+  {
+   "type": "Leggings/Tights",
+   "units": {
+    "basis": "Q5:10:sp19_units",
+    "factor": 1.08,
+    "reason": "1월 전년비 1.15배, 12월 1.14배로 완만한 증가. 증가분의 절반 정도 반영해 1.08배."
+   },
+   "styles": {
+    "basis": "Q5:10:sp19_styles",
+    "factor": 1.04,
+    "reason": "스타일 수 소폭 확대."
+   },
+   "colour_mix": {
+    "Black": 0.78,
+    "Beige": 0.1,
+    "Grey": 0.05,
+    "Blue": 0.02,
+    "기타": 0.05
+   },
+   "material_mix": {
+    "Jersey": 0.46,
+    "Woven fabric": 0.11,
+    "Knit": 0.05,
+    "기타": 0.38
+   },
+   "facts": [
+    {
+     "ref": "Q5:10:sp19_units",
+     "value": 25606,
+     "says": "작년 봄 Leggings/Tights 25,606장"
+    },
+    {
+     "ref": "Q5:10:jan",
+     "value": 1.15,
+     "says": "2020-01 전년비 1.15배"
+    },
+    {
+     "ref": "Q6:50:share",
+     "value": 0.778,
+     "says": "SP19 Black 비중 77.8%"
+    },
+    {
+     "ref": "Q7:50:share",
+     "value": 0.4602,
+     "says": "SP19 Jersey 비중 46.02%"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Shirt",
+   "units": {
+    "basis": "Q5:11:sp19_units",
+    "factor": 1.0,
+    "reason": "1월 전년비 1.11배지만 12월 0.93, 11월 0.72, 12+1월 1.02배로 달마다 엇갈린다. 완만 변동 구간에서 기계적 반영을 피하고(L3) 1.0배."
+   },
+   "styles": {
+    "basis": "Q5:11:sp19_styles",
+    "factor": 1.0,
+    "reason": "스타일 수 유지."
+   },
+   "colour_mix": {
+    "White": 0.45,
+    "Blue": 0.32,
+    "Black": 0.07,
+    "Red": 0.05,
+    "Pink": 0.04,
+    "기타": 0.07
+   },
+   "material_mix": {
+    "Cotton": 0.57,
+    "Linen": 0.13,
+    "Woven fabric": 0.12,
+    "Viscose": 0.07,
+    "Crepe": 0.06,
+    "기타": 0.05
+   },
+   "facts": [
+    {
+     "ref": "Q5:11:sp19_units",
+     "value": 44998,
+     "says": "작년 봄 Shirt 44,998장"
+    },
+    {
+     "ref": "Q5:11:jan",
+     "value": 1.11,
+     "says": "2020-01 전년비 1.11배"
+    },
+    {
+     "ref": "Q5:11:decjan",
+     "value": 1.02,
+     "says": "12+1월 전년비 1.02배"
+    },
+    {
+     "ref": "Q6:55:share",
+     "value": 0.4542,
+     "says": "SP19 White 비중 45.42%"
+    },
+    {
+     "ref": "Q7:55:share",
+     "value": 0.5654,
+     "says": "SP19 Cotton 비중 56.54%"
+    }
+   ],
+   "lessons_used": [
+    "L3"
+   ]
+  },
+  {
+   "type": "Shorts",
+   "units": {
+    "basis": "Q5:12:sp19_units",
+    "factor": 0.93,
+    "reason": "1월 전년비 0.92배, 12+1월 0.87배로 소폭 감소. 감소분의 일부만 반영해 0.93배."
+   },
+   "styles": {
+    "basis": "Q5:12:sp19_styles",
+    "factor": 0.97,
+    "reason": "스타일 수 거의 유지."
+   },
+   "colour_mix": {
+    "Blue": 0.3,
+    "Black": 0.24,
+    "White": 0.12,
+    "Grey": 0.08,
+    "Beige": 0.07,
+    "기타": 0.19
+   },
+   "material_mix": {
+    "Denim": 0.25,
+    "Woven fabric": 0.25,
+    "Viscose": 0.2,
+    "Sweatshirt fabric": 0.07,
+    "Twill": 0.07,
+    "기타": 0.16
+   },
+   "facts": [
+    {
+     "ref": "Q5:12:sp19_units",
+     "value": 99178,
+     "says": "작년 봄 Shorts 99,178장"
+    },
+    {
+     "ref": "Q5:12:jan",
+     "value": 0.92,
+     "says": "2020-01 전년비 0.92배"
+    },
+    {
+     "ref": "Q6:60:share",
+     "value": 0.2955,
+     "says": "SP19 Blue 비중 29.55%"
+    },
+    {
+     "ref": "Q7:60:share",
+     "value": 0.2481,
+     "says": "SP19 Denim 비중 24.81%"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Skirt",
+   "units": {
+    "basis": "Q5:13:sp19_units",
+    "factor": 1.45,
+    "reason": "전년비가 10월 1.07, 11월 1.32, 12월 1.75, 1월 1.69배로 가속 중. 작년 기획이 과소였던 점(L4)에 따라 여러 달 추세를 반영해 1.45배."
+   },
+   "styles": {
+    "basis": "Q5:13:sp19_styles",
+    "factor": 1.1,
+    "reason": "WI20 스타일 수가 587개로 SP19(607개)에 근접. 1.1배."
+   },
+   "colour_mix": {
+    "Black": 0.22,
+    "Blue": 0.2,
+    "White": 0.12,
+    "Beige": 0.1,
+    "Khaki green": 0.07,
+    "기타": 0.29
+   },
+   "material_mix": {
+    "Woven fabric": 0.34,
+    "Viscose": 0.13,
+    "Jersey": 0.09,
+    "Denim": 0.09,
+    "Cotton": 0.08,
+    "기타": 0.27
+   },
+   "facts": [
+    {
+     "ref": "Q5:13:sp19_units",
+     "value": 72437,
+     "says": "작년 봄 Skirt 72,437장"
+    },
+    {
+     "ref": "Q5:13:jan",
+     "value": 1.69,
+     "says": "2020-01 전년비 1.69배"
+    },
+    {
+     "ref": "Q5:13:oct",
+     "value": 1.07,
+     "says": "2019-10 전년비 1.07배"
+    },
+    {
+     "ref": "Q6:65:share",
+     "value": 0.2236,
+     "says": "SP19 Black 비중 22.36%"
+    },
+    {
+     "ref": "Q7:65:share",
+     "value": 0.338,
+     "says": "SP19 Woven fabric 비중 33.8%"
+    }
+   ],
+   "lessons_used": [
+    "L4"
+   ]
+  },
+  {
+   "type": "Sweater",
+   "units": {
+    "basis": "Q5:14:sp19_units",
+    "factor": 0.92,
+    "reason": "1월 전년비 0.77배, 12월 1.01배, 12+1월 0.88배. 봄은 비수기라 규모가 작아 소폭 감소 0.92배."
+   },
+   "styles": {
+    "basis": "Q5:14:sp19_styles",
+    "factor": 0.96,
+    "reason": "스타일 수 소폭 축소."
+   },
+   "colour_mix": {
+    "White": 0.19,
+    "Blue": 0.18,
+    "Black": 0.12,
+    "Beige": 0.11,
+    "Grey": 0.1,
+    "기타": 0.3
+   },
+   "material_mix": {
+    "Knit": 0.5,
+    "Wool": 0.25,
+    "Sweatshirt fabric": 0.1,
+    "Jersey": 0.09,
+    "기타": 0.06
+   },
+   "facts": [
+    {
+     "ref": "Q5:14:sp19_units",
+     "value": 92916,
+     "says": "작년 봄 Sweater 92,916장"
+    },
+    {
+     "ref": "Q5:14:jan",
+     "value": 0.77,
+     "says": "2020-01 전년비 0.77배"
+    },
+    {
+     "ref": "Q7:70:share",
+     "value": 0.5505,
+     "says": "SP19 Knit 비중 55.05%를 과대로 보고 0.50으로 하향"
+    },
+    {
+     "ref": "Q7:71:share",
+     "value": 0.1954,
+     "says": "SP19 Wool 비중 19.54%를 0.25로 상향"
+    }
+   ],
+   "lessons_used": [
+    "L6"
+   ]
+  },
+  {
+   "type": "Swimsuit",
+   "units": {
+    "basis": "Q5:15:sp19_units",
+    "factor": 0.77,
+    "reason": "1월 전년비 0.62배, 10월 0.36배로 급감 구간. 감소분의 60%만 반영(1-0.6*0.38≈0.77)."
+   },
+   "styles": {
+    "basis": "Q5:15:sp19_styles",
+    "factor": 0.9,
+    "reason": "수량 배율의 제곱근 수준으로 스타일 수 축소."
+   },
+   "colour_mix": {
+    "Black": 0.39,
+    "Red": 0.11,
+    "Blue": 0.11,
+    "Beige": 0.1,
+    "Green": 0.08,
+    "기타": 0.21
+   },
+   "material_mix": {
+    "Swim fabric": 0.92,
+    "기타": 0.08
+   },
+   "facts": [
+    {
+     "ref": "Q5:15:sp19_units",
+     "value": 60321,
+     "says": "작년 봄 Swimsuit 60,321장"
+    },
+    {
+     "ref": "Q5:15:jan",
+     "value": 0.62,
+     "says": "2020-01 전년비 0.62배"
+    },
+    {
+     "ref": "Q5:15:oct",
+     "value": 0.36,
+     "says": "2019-10 전년비 0.36배"
+    },
+    {
+     "ref": "Q6:75:share",
+     "value": 0.3947,
+     "says": "SP19 Black 비중 39.47%"
+    },
+    {
+     "ref": "Q7:75:share",
+     "value": 0.9207,
+     "says": "SP19 Swim fabric 비중 92.07%"
+    }
+   ],
+   "lessons_used": [
+    "L2"
+   ]
+  },
+  {
+   "type": "Swimwear bottom",
+   "units": {
+    "basis": "Q5:16:sp19_units",
+    "factor": 0.84,
+    "reason": "1월 전년비 0.73배로 급감 구간에 가깝다. 감소분의 60%만 반영(1-0.6*0.27≈0.84)."
+   },
+   "styles": {
+    "basis": "Q5:16:sp19_styles",
+    "factor": 0.92,
+    "reason": "수량 배율의 제곱근 수준으로 스타일 수 축소."
+   },
+   "colour_mix": {
+    "Black": 0.36,
+    "Blue": 0.14,
+    "Red": 0.14,
+    "Green": 0.08,
+    "Orange": 0.07,
+    "기타": 0.21
+   },
+   "material_mix": {
+    "Swim fabric": 0.96,
+    "Lace": 0.02,
+    "기타": 0.02
+   },
+   "facts": [
+    {
+     "ref": "Q5:16:sp19_units",
+     "value": 208698,
+     "says": "작년 봄 Swimwear bottom 208,698장"
+    },
+    {
+     "ref": "Q5:16:jan",
+     "value": 0.73,
+     "says": "2020-01 전년비 0.73배"
+    },
+    {
+     "ref": "Q6:80:share",
+     "value": 0.3638,
+     "says": "SP19 Black 비중 36.38%"
+    },
+    {
+     "ref": "Q7:80:share",
+     "value": 0.9566,
+     "says": "SP19 Swim fabric 비중 95.66%"
+    }
+   ],
+   "lessons_used": [
+    "L2"
+   ]
+  },
+  {
+   "type": "T-shirt",
+   "units": {
+    "basis": "Q5:17:sp19_units",
+    "factor": 0.87,
+    "reason": "1월 전년비 0.78배(10월 0.54, 11월 0.61, 12월 0.73배로 회복 중). 감소분의 60%만 반영(1-0.6*0.22≈0.87)."
+   },
+   "styles": {
+    "basis": "Q5:17:sp19_styles",
+    "factor": 0.93,
+    "reason": "스타일 수 소폭 축소."
+   },
+   "colour_mix": {
+    "White": 0.39,
+    "Black": 0.26,
+    "Blue": 0.09,
+    "Beige": 0.05,
+    "Khaki green": 0.04,
+    "기타": 0.17
+   },
+   "material_mix": {
+    "Jersey": 0.76,
+    "Knit": 0.09,
+    "Linen": 0.08,
+    "Viscose": 0.04,
+    "기타": 0.03
+   },
+   "facts": [
+    {
+     "ref": "Q5:17:sp19_units",
+     "value": 176398,
+     "says": "작년 봄 T-shirt 176,398장"
+    },
+    {
+     "ref": "Q5:17:jan",
+     "value": 0.78,
+     "says": "2020-01 전년비 0.78배"
+    },
+    {
+     "ref": "Q6:85:share",
+     "value": 0.3869,
+     "says": "SP19 White 비중 38.69%"
+    },
+    {
+     "ref": "Q7:85:share",
+     "value": 0.7612,
+     "says": "SP19 Jersey 비중 76.12%"
+    }
+   ],
+   "lessons_used": [
+    "L2"
+   ]
+  },
+  {
+   "type": "Top",
+   "units": {
+    "basis": "Q5:18:sp19_units",
+    "factor": 0.9,
+    "reason": "1월 전년비 0.77배, 12월 0.95배, 11월 1.18배로 감소 폭이 달마다 다르다. 12+1월 0.85배를 보고 증감을 덜 반영해 0.90배(L3)."
+   },
+   "styles": {
+    "basis": "Q5:18:sp19_styles",
+    "factor": 0.95,
+    "reason": "스타일 수 소폭 축소."
+   },
+   "colour_mix": {
+    "White": 0.34,
+    "Black": 0.27,
+    "Beige": 0.09,
+    "Blue": 0.07,
+    "Khaki green": 0.05,
+    "기타": 0.18
+   },
+   "material_mix": {
+    "Jersey": 0.31,
+    "Knit": 0.19,
+    "Lace": 0.14,
+    "Crepe": 0.11,
+    "Linen": 0.1,
+    "기타": 0.15
+   },
+   "facts": [
+    {
+     "ref": "Q5:18:sp19_units",
+     "value": 187105,
+     "says": "작년 봄 Top 187,105장"
+    },
+    {
+     "ref": "Q5:18:jan",
+     "value": 0.77,
+     "says": "2020-01 전년비 0.77배"
+    },
+    {
+     "ref": "Q5:18:nov",
+     "value": 1.18,
+     "says": "2019-11 전년비 1.18배"
+    },
+    {
+     "ref": "Q6:90:share",
+     "value": 0.3356,
+     "says": "SP19 White 비중 33.56%"
+    },
+    {
+     "ref": "Q7:90:share",
+     "value": 0.307,
+     "says": "SP19 Jersey 비중 30.7%"
+    }
+   ],
+   "lessons_used": [
+    "L3"
+   ]
+  },
+  {
+   "type": "Trousers",
+   "units": {
+    "basis": "Q5:19:sp19_units",
+    "factor": 0.95,
+    "reason": "1월 전년비 0.82배, 12월 1.05배, 12+1월 0.93배. 소폭 감소만 반영해 0.95배."
+   },
+   "styles": {
+    "basis": "Q5:19:sp19_styles",
+    "factor": 0.97,
+    "reason": "스타일 수 거의 유지."
+   },
+   "colour_mix": {
+    "Black": 0.3,
+    "Blue": 0.24,
+    "White": 0.13,
+    "Beige": 0.08,
+    "Khaki green": 0.07,
+    "기타": 0.18
+   },
+   "material_mix": {
+    "Woven fabric": 0.3,
+    "Denim": 0.21,
+    "Viscose": 0.12,
+    "Twill": 0.09,
+    "Linen": 0.07,
+    "기타": 0.21
+   },
+   "facts": [
+    {
+     "ref": "Q5:19:sp19_units",
+     "value": 299266,
+     "says": "작년 봄 Trousers 299,266장"
+    },
+    {
+     "ref": "Q5:19:jan",
+     "value": 0.82,
+     "says": "2020-01 전년비 0.82배"
+    },
+    {
+     "ref": "Q5:19:dec",
+     "value": 1.05,
+     "says": "2019-12 전년비 1.05배"
+    },
+    {
+     "ref": "Q6:95:share",
+     "value": 0.3041,
+     "says": "SP19 Black 비중 30.41%"
+    },
+    {
+     "ref": "Q7:95:share",
+     "value": 0.3018,
+     "says": "SP19 Woven fabric 비중 30.18%"
+    }
+   ],
+   "lessons_used": []
+  },
+  {
+   "type": "Vest top",
+   "units": {
+    "basis": "Q5:20:sp19_units",
+    "factor": 0.94,
+    "reason": "1월 전년비 0.91배, 12+1월 0.88배로 소폭 감소. 감소분의 일부만 반영해 0.94배."
+   },
+   "styles": {
+    "basis": "Q5:20:sp19_styles",
+    "factor": 0.97,
+    "reason": "스타일 수 거의 유지."
+   },
+   "colour_mix": {
+    "Black": 0.34,
+    "White": 0.31,
+    "Beige": 0.07,
+    "Blue": 0.05,
+    "Khaki green": 0.04,
+    "기타": 0.19
+   },
+   "material_mix": {
+    "Jersey": 0.3,
+    "Viscose": 0.15,
+    "Woven fabric": 0.13,
+    "Lace": 0.12,
+    "Knit": 0.11,
+    "기타": 0.19
+   },
+   "facts": [
+    {
+     "ref": "Q5:20:sp19_units",
+     "value": 134775,
+     "says": "작년 봄 Vest top 134,775장"
+    },
+    {
+     "ref": "Q5:20:jan",
+     "value": 0.91,
+     "says": "2020-01 전년비 0.91배"
+    },
+    {
+     "ref": "Q6:100:share",
+     "value": 0.3411,
+     "says": "SP19 Black 비중 34.11%"
+    },
+    {
+     "ref": "Q7:100:share",
+     "value": 0.2958,
+     "says": "SP19 Jersey 비중 29.58%"
+    }
+   ],
+   "lessons_used": []
+  }
+ ]
+}

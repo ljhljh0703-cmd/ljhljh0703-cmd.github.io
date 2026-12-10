@@ -1,0 +1,7 @@
+duckdb
+pandas
+neo4j>=5
+mcp>=2
+anthropic
+fastapi
+uvicorn

@@ -1,0 +1,57 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (s:Season) OPTIONAL MATCH (s)-[r:SAME_SEASON_LAST_YEAR]->(p) RETURN s.id, s.name, s.start_month, s.end_month, s.months_known, s.complete, p.id ORDER BY s.start_month",
+  "n": 5
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (l:Lesson)-[:ABOUT]->(t:ProductType) RETURN l.id, t.name, l.text, l.learned_from, l.error_before, l.status",
+  "n": 0
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (t:ProductType)-[r:SOLD_IN]->(s:Season) WITH t, collect(s.id+':'+toString(r.units)+'/'+toString(r.styles)+'/'+toString(r.new_styles)) AS x RETURN t.name, t.group, x ORDER BY t.name",
+  "n": 21
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (t:ProductType)-[r:SOLD_MONTH]->(m:Month) WHERE m.ym IN ['2018-09','2018-10','2018-11','2019-09','2019-10','2018-12','2019-01','2019-02'] WITH t, m, r ORDER BY m.ym WITH t, collect(m.ym+':'+toString(r.units)) AS x RETURN t.name, x ORDER BY t.name",
+  "n": 21
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (t:ProductType)-[a:SOLD_MONTH]->(:Month {ym:'2019-10'}), (t)-[b:SOLD_MONTH]->(:Month {ym:'2018-10'}), (t)-[c:SOLD_MONTH]->(:Month {ym:'2019-09'}), (t)-[d:SOLD_MONTH]->(:Month {ym:'2019-08'}), (t)-[e:SOLD_MONTH]->(:Month {ym:'2018-08'}), (t)-[w:SOLD_IN]->(:Season {id:'WI19'}), (t)-[u:SOLD_IN]->(:Season {id:'AU19'}), (t)-[v:SOLD_IN]->(:Season {id:'AU18'}) RETURN t.name, round(1.0*a.units/b.units*1000)/1000 AS yoy_oct, round(1.0*d.units/e.units*1000)/1000 AS yoy_aug, round(1.0*u.styles/v.styles*1000)/1000 AS styles_au_ratio, round(1.0*w.styles/v.styles*1000)/1000 AS wi_au18_styles ORDER BY t.name",
+  "n": 0
+ },
+ {
+  "q": 6,
+  "cypher": "MATCH (t:ProductType)-[r:COLOUR_SHARE]->(c:Colour) WHERE r.season='WI19' WITH t, r, c ORDER BY r.share DESC WITH t, collect(c.name+':'+toString(r.share))[0..6] AS x RETURN t.name, x ORDER BY t.name",
+  "n": 21
+ },
+ {
+  "q": 7,
+  "cypher": "MATCH (t:ProductType)-[r:MATERIAL_SHARE]->(c:Material) WHERE r.season='WI19' WITH t, r, c ORDER BY r.share DESC WITH t, collect(c.name+':'+toString(r.share))[0..6] AS x RETURN t.name, x ORDER BY t.name",
+  "n": 21
+ },
+ {
+  "q": 8,
+  "cypher": "MATCH (t:ProductType)-[a:SOLD_MONTH]->(:Month {ym:'2019-10'}), (t)-[b:SOLD_MONTH]->(:Month {ym:'2018-10'}), (t)-[c:SOLD_MONTH]->(:Month {ym:'2019-09'}), (t)-[d:SOLD_MONTH]->(:Month {ym:'2018-09'}), (t)-[w:SOLD_IN]->(:Season {id:'WI19'}), (t)-[u:SOLD_IN]->(:Season {id:'AU19'}), (t)-[v:SOLD_IN]->(:Season {id:'AU18'}) RETURN t.name, a.units AS oct19, b.units AS oct18, round(1.0*a.units/b.units*1000)/1000 AS yoy_oct, round(1.0*(a.units+c.units)/(b.units+d.units)*1000)/1000 AS yoy_sepoct, round(1.0*u.styles/v.styles*1000)/1000 AS styles_au_ratio ORDER BY t.name",
+  "n": 21
+ },
+ {
+  "q": 9,
+  "cypher": "MATCH (t:ProductType)-[r:COLOUR_SHARE]->(c:Colour) WHERE r.season='WI19' WITH t, r, c ORDER BY r.share DESC WITH t, collect({n:c.name,s:r.share}) AS l WITH t, l[0..4] AS top, 1-reduce(a=0.0, x IN l[0..4] | a+x.s) AS other RETURN t.name, [x IN top | x.n+':'+toString(round(x.s*1000)/1000)] AS top4, round(other*1000)/1000 AS other ORDER BY t.name",
+  "n": 21
+ },
+ {
+  "q": 10,
+  "cypher": "MATCH (t:ProductType)-[r:MATERIAL_SHARE]->(c:Material) WHERE r.season='WI19' WITH t, r, c ORDER BY r.share DESC WITH t, collect({n:c.name,s:r.share}) AS l WITH t, l[0..3] AS top, 1-reduce(a=0.0, x IN l[0..3] | a+x.s) AS other RETURN t.name, [x IN top | x.n+':'+toString(round(x.s*1000)/1000)] AS top3, round(other*1000)/1000 AS other ORDER BY t.name",
+  "n": 21
+ },
+ {
+  "q": 11,
+  "cypher": "MATCH (t:ProductType)-[w:SOLD_IN]->(:Season {id:'WI19'}) RETURN t.name, w.units AS units, w.styles AS styles ORDER BY t.name",
+  "n": 21
+ }
+]

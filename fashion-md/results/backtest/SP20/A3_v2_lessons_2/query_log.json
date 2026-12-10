@@ -1,0 +1,45 @@
+[
+ {
+  "q": 1,
+  "cypher": "MATCH (s:Season) RETURN s.id, s.name, s.start_month, s.end_month, s.months_known, s.complete ORDER BY s.start_month",
+  "n": 6
+ },
+ {
+  "q": 2,
+  "cypher": "MATCH (l:Lesson)-[:ABOUT]->(p:ProductType) RETURN l.id, l.text, l.learned_from, l.error_before, l.status, p.name",
+  "n": 16
+ },
+ {
+  "q": 3,
+  "cypher": "MATCH (p:ProductType)-[m:SOLD_MONTH]->(mo:Month) WHERE mo.ym IN ['2018-12','2019-01','2019-03','2019-04','2019-05','2019-12','2020-01','2019-10','2018-10'] WITH p, collect([mo.ym, m.units]) AS d RETURN p.name, d ORDER BY p.name",
+  "n": 21
+ },
+ {
+  "q": 4,
+  "cypher": "MATCH (p:ProductType)-[s:SOLD_IN]->(se:Season) WHERE se.id IN ['SP19','WI19','WI20','AU19','SU19'] WITH p, collect([se.id, s.units, s.styles, s.new_styles]) AS d RETURN p.name, p.group, d ORDER BY p.name",
+  "n": 21
+ },
+ {
+  "cypher": "MATCH (p:ProductType)-[m:SOLD_MONTH]->(mo:Month) WITH p, collect(mo) AS ms, apply AS x RETURN 1",
+  "error": "{neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: Variable `apply` not defined (line 1, column 77 (offset: 76))\n\"MATCH (p:ProductType)-[m:SOLD_MONTH]->(mo:Month) WITH p, collect(mo) AS ms, apply AS x RETURN 1\"\n                                                                             ^"
+ },
+ {
+  "cypher": "MATCH (p:ProductType)-[a:SOLD_MONTH]->(:Month {ym:'2020-01'}), (p)-[b:SOLD_MONTH]->(:Month {ym:'2019-01'}), (p)-[c:SOLD_MONTH]->(:Month {ym:'2019-12'}), (p)-[d:SOLD_MONTH]->(:Month {ym:'2018-12'}), (p)-[e:SOLD_MONTH]->(:Month {ym:'2019-11'}), (p)-[f:SOLD_MONTH]->(:Month {ym:'2018-11'}), (p)-[g:SOLD_MONTH]->(:Month {ym:'2019-10'}), (p)-[h:SOLD_MONTH]->(:Month {ym:'2018-10'}), (p)-[:SOLD_IN]->(:Season {id:'SP19'}) WITH p, 1.0*a.units/b.units AS jan, 1.0*c.units/d.units AS dec, 1.0*e.units/f.units AS nov, 1.0*g.units/h.units AS oct, 1.0*(a.units+c.units)/(b.units+d.units) AS decjan RETURN p.name, round(jan*100)/100 AS jan, round(dec*100)/100 AS dec, round(nov*100)/100 AS nov, round(oct*100)/100 AS oct, round(decjan*100)/100 AS decjan, a.units AS u_jan20, b.units AS u_jan19 ORDER BY p.name",
+  "error": "{neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: Variable `a` not defined (line 1, column 743 (offset: 742))\n\"MATCH (p:ProductType)-[a:SOLD_MONTH]->(:Month {ym:'2020-01'}), (p)-[b:SOLD_MONTH]->(:Month {ym:'2019-01'}), (p)-[c:SOLD_MONTH]->(:Month {ym:'2019-12'}), (p)-[d:SOLD_MONTH]->(:Mo"
+ },
+ {
+  "q": 5,
+  "cypher": "MATCH (p:ProductType)-[a:SOLD_MONTH]->(:Month {ym:'2020-01'}), (p)-[b:SOLD_MONTH]->(:Month {ym:'2019-01'}), (p)-[c:SOLD_MONTH]->(:Month {ym:'2019-12'}), (p)-[d:SOLD_MONTH]->(:Month {ym:'2018-12'}), (p)-[e:SOLD_MONTH]->(:Month {ym:'2019-11'}), (p)-[f:SOLD_MONTH]->(:Month {ym:'2018-11'}), (p)-[g:SOLD_MONTH]->(:Month {ym:'2019-10'}), (p)-[h:SOLD_MONTH]->(:Month {ym:'2018-10'}), (p)-[sp:SOLD_IN]->(:Season {id:'SP19'}) RETURN p.name AS name, sp.units AS sp19_units, sp.styles AS sp19_styles, sp.new_styles AS sp19_new, round(100.0*a.units/b.units)/100 AS jan, round(100.0*c.units/d.units)/100 AS dec, round(100.0*e.units/f.units)/100 AS nov, round(100.0*g.units/h.units)/100 AS oct, round(100.0*(a.units+c.units)/(b.units+d.units))/100 AS decjan, a.units AS u_jan20, b.units AS u_jan19 ORDER BY p.name",
+  "n": 21
+ },
+ {
+  "q": 6,
+  "cypher": "MATCH (p:ProductType)-[c:COLOUR_SHARE]->(co:Colour) WHERE c.season IN ['SP19'] WITH p, c, co ORDER BY p.name, c.share DESC WITH p, collect({n:co.name, s:c.share, u:c.units}) AS l UNWIND range(0,4) AS i RETURN p.name AS name, i AS rank, l[i].n AS colour, l[i].s AS share, l[i].u AS units ORDER BY name, rank",
+  "n": 105
+ },
+ {
+  "q": 7,
+  "cypher": "MATCH (p:ProductType)-[c:MATERIAL_SHARE]->(m:Material) WHERE c.season IN ['SP19'] WITH p, c, m ORDER BY p.name, c.share DESC WITH p, collect({n:m.name, s:c.share, u:c.units}) AS l UNWIND range(0,4) AS i RETURN p.name AS name, i AS rank, l[i].n AS material, l[i].s AS share, l[i].u AS units ORDER BY name, rank",
+  "n": 105
+ }
+]
