@@ -31,7 +31,7 @@ def one(key):
     user = (f"판매 나라: {c['country']}, 언어: {LANG[c['country']]}\n\n기준 원문:\n{law(c['country'])}\n\n제품 사실표:\n{facts(p, c['country'])}"
             f"\n\n원래 문구:\n{c['text']}\n\n지금 수정본:\n{r['최종 문구']}\n\n되살릴 강점:\n{items}")
     f = call_tool(RESTORE_SYS, user, "submit_fix", F_SCHEMA)
-    hits = engine.review(f["fixed"], c["country"], p)
+    hits = [h for h in engine.review(f["fixed"], c["country"], p) if h["코드"] != "CHECK"]
     if hits:
         return {"상태": "걸려서 버림", "후보": f["fixed"], "걸린 것": hits, "초": round(time.time() - t, 1)}
     first = r["기록"][0]["걸린 것"]

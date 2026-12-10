@@ -36,8 +36,10 @@ if u and J:
     cost = (u["입력"] * PRICE["입력"] + u["출력"] * PRICE["출력"]) / len(J)
     add("검사 1건 비용", cost, f"{cost:.4f}달러")
     ok = [r for c, r in zip(C, J) if not c["labels"]]
-    fp = sum(bool(r["걸린 것"]) for r in ok)
+    fp = sum(any(h["코드"] != "CHECK" for h in r["걸린 것"]) for r in ok)
     add("정상 오탐", fp / max(len(ok), 1), f"{fp} / {len(ok)}")
+    ck = sum(bool(r["걸린 것"]) and all(h["코드"] == "CHECK" for h in r["걸린 것"]) for r in ok)
+    add("정상 문구 실증 확인", ck / max(len(ok), 1), f"{ck} / {len(ok)}")
 F = load("blind_fix.json")
 if F:
     left = sum(bool(r["남은 걸림"]) for r in F.values())

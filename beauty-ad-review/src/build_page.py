@@ -22,6 +22,7 @@ ko = json.load(open(ROOT / "items_ko.json"))
 for n, m in ko.items():
     for c, name in m.items():
         if c in data["items"].get(n, {}): data["items"][n][c] = [name, data["items"][n][c][1]]
+for n in data["items"]: data["items"][n]["CHECK"] = ["실증 자료가 있어야 허용되는 효능 주장", "광고주 실증 자료 확인"]
 data = nodot(data)
 
 tpl = (ROOT / "page_template.html").read_text()

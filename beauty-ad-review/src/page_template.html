@@ -18,6 +18,8 @@
   --fix: light-dark(#d7f0dc, #1f4a2b);
   --seal: light-dark(#b8322a, #ff8a7a);
   --sel: light-dark(#f2eee7, #2a2c30);
+  --chk: light-dark(#cfe3f7, #1d3a55);
+  --chk-ink: light-dark(#1f5a8c, #8cc4f5);
   --bar: light-dark(#c9b9a6, #7d6e5d);
 }
 *{box-sizing:border-box}
@@ -40,6 +42,9 @@ aside h2{font-size:13px;color:var(--soft);font-weight:600;margin:18px 16px 6px}
 .snip{font-size:12.5px;color:var(--soft);font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .row .n{font-size:13px;color:var(--soft);white-space:nowrap}
 .row .n.hit{color:var(--seal)}
+.row .n.chk{color:var(--chk-ink)}
+mark.c{background:var(--chk)}
+.code.c{color:var(--chk-ink);border-color:var(--chk-ink)}
 main{padding:32px 40px 56px;max-width:900px;width:100%;margin:0 auto}
 .meta{font-size:14px;color:var(--soft);margin:0 0 6px}
 h3{font-size:15px;margin:32px 0 10px;font-weight:700}
@@ -131,6 +136,16 @@ function markText(text, spans, tag){
   for (const [a,b] of m){ out += esc(text.slice(p,a)) + `<${tag}>` + esc(text.slice(a,b)) + `</${tag}>`; p = b; }
   return out + esc(text.slice(p));
 }
+function markText2(text, red, blue){
+  const iv = [];
+  for (const [arr, cls] of [[red,""],[blue,"c"]]) for (const s of arr){ if(!s) continue; const i = text.indexOf(s); if (i>=0) iv.push([i, i+s.length, cls]); }
+  iv.sort((a,b)=>a[0]-b[0] || (a[2]===""?-1:1));
+  const m = [];
+  for (const v of iv){ const l = m[m.length-1]; if (l && v[0] <= l[1]){ l[1] = Math.max(l[1], v[1]); if (v[2]==="") l[2]=""; } else m.push(v.slice()); }
+  let out = "", p = 0;
+  for (const [a,b,c] of m){ out += esc(text.slice(p,a)) + `<mark${c?' class="c"':""}>` + esc(text.slice(a,b)) + "</mark>"; p = b; }
+  return out + esc(text.slice(p));
+}
 function itemOf(n, c){ const g = D.items[n] || {}; return g[c] || ["",""]; }
 
 function drawAdList(){
@@ -138,8 +153,8 @@ function drawAdList(){
   D.examples.forEach((e,i) => (groups[e["나라"]] ||= []).push(i));
   list.innerHTML = Object.entries(groups).map(([n, idx]) =>
     `<div class="grp"><h2>${NATION[n]||n}</h2>` + idx.map(i => {
-      const e = D.examples[i], k = (e["걸린 것"]||[]).length;
-      return `<button class="row" data-i="${i}" aria-current="${i===cur}"><span class="lbl"><span><span class="nat">${NATION[n]||n} </span>${esc(e["제품"])}</span><span class="snip">${esc(e["원문"])}</span></span><span class="n${k?" hit":""}">${k?`${k}건`:"통과"}</span></button>`;
+      const e = D.examples[i], hs = e["걸린 것"]||[], k = hs.filter(h=>h["코드"]!=="CHECK").length, kc = hs.length - k;
+      return `<button class="row" data-i="${i}" aria-current="${i===cur}"><span class="lbl"><span><span class="nat">${NATION[n]||n} </span>${esc(e["제품"])}</span><span class="snip">${esc(e["원문"])}</span></span><span class="n${k?" hit":(kc?" chk":"")}">${k?`위반 ${k}`:(kc?`확인 ${kc}`:"통과")}</span></button>`;
     }).join("") + `</div>`).join("");
   list.querySelectorAll(".row").forEach(b => b.onclick = () => { cur = +b.dataset.i; drawAdList(); drawAd(); });
 }
@@ -147,14 +162,20 @@ function drawAd(){
   const e = D.examples[cur], n = e["나라"], hits = e["걸린 것"] || [];
   const kind = e["구분"] ? [KIND[e["구분"]["구분"]] || e["구분"]["구분"], ...(e["구분"]["기능성"]||[])].filter(Boolean).join(", ") : "";
   let h = `<p class="meta">${NATION[n]||n}, ${esc(e["브랜드"])} ${esc(e["제품"])}${kind?", "+esc(kind):""}</p>`;
-  h += `<p class="copy">${markText(e["원문"], hits.map(x=>x["구절"]), "mark")}</p>`;
+  const vh = hits.filter(x=>x["코드"]!=="CHECK"), ch = hits.filter(x=>x["코드"]==="CHECK");
+  h += `<p class="copy">${markText2(e["원문"], vh.map(x=>x["구절"]), ch.map(x=>x["구절"]))}</p>`;
   if (!hits.length){ h += `<h3>걸린 곳</h3><p class="ok">없음</p>`; }
   else {
-    h += `<h3>걸린 곳 ${hits.length}</h3><ol class="hits">` + hits.map(x => {
+    h += `<h3>걸린 곳 ${hits.length}</h3><ol class="hits">` + [...vh, ...ch].map(x => {
       const [name, basis] = itemOf(n, x["코드"]);
-      return `<li><span class="code">${esc(x["코드"])}</span><span class="q">${esc(x["구절"])}</span>
+      const chk = x["코드"]==="CHECK";
+      return `<li><span class="code${chk?" c":""}">${chk?"확인":esc(x["코드"])}</span><span class="q">${esc(x["구절"])}</span>
         <div class="basis">${esc(name)}<br>${esc(basis)}</div><div class="why">${esc(x["이유"])}</div></li>`;
     }).join("") + `</ol>`;
+    if (!e["고친 문구"] && ch.length){
+      const st = DEC[cur] || "";
+      h += `<div class="dec"><button data-d="자료 확인" aria-pressed="${st==="자료 확인"}">자료 확인</button><button data-d="반려" aria-pressed="${st==="반려"}">반려</button><span>${st?esc(st)+"됨":"실증 자료 확인 대기"}</span></div>`;
+    }
     if (e["고친 문구"]){
       const st = DEC[cur] || "";
       h += `<h3>수정 제안</h3><p class="copy">${markText(e["고친 문구"], (e["바꾼 곳"]||[]).map(c=>c.after), "ins")}</p>`;

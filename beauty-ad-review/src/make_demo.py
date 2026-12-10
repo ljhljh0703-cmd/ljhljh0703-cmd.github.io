@@ -41,7 +41,8 @@ for n in ["KR", "JP", "US", "UK"]:
         if len(pick) >= 5: break
         if i not in pick and J[i]["걸린 것"]: pick.append(i)
     pick = pick[:5]
-    ok = [i for i in idx if not C[i]["labels"] and not J[i]["걸린 것"]]
+    chk = [i for i in idx if not C[i]["labels"] and J[i]["걸린 것"] and all(h["코드"] == "CHECK" for h in J[i]["걸린 것"])]
+    ok = chk[:1] + [i for i in idx if not C[i]["labels"] and not J[i]["걸린 것"]]
     seen = set(); oks = []
     for i in ok:
         if C[i]["product"] not in seen: oks.append(i); seen.add(C[i]["product"])
@@ -50,7 +51,7 @@ for n in ["KR", "JP", "US", "UK"]:
         c, p = C[i], P[C[i]["product"]]
         e = {"나라": n, "제품": p["명칭"], "브랜드": p["브랜드"], "구분": {"구분": p["나라별"][n].get("구분") or p["나라별"][n].get("区分"),
              "기능성": p["나라별"][n].get("기능성", [])}, "원문": c["text"], "정답": c["labels"], "걸린 것": J[i]["걸린 것"]}
-        if str(i) in F and J[i]["걸린 것"]:
+        if str(i) in F and F[str(i)]["기록"]:
             r = F[str(i)]; d = r.get("되살림", {})
             final = d["문구"] if d.get("상태") == "받아들임" else r["최종 문구"]
             k = pts(d["강점"]) if d.get("상태") == "받아들임" else pts(r["강점"])

@@ -1,6 +1,9 @@
 # 판정: 규칙 검사와 판정 모델을 합친다. 모델이 인용한 구절이 문구에 그대로 없으면 버린다. 걸린 곳마다 고친 문구를 만들고 다시 검사한다
 import json, re, os
 JUDGE_MODEL = os.environ.get("JUDGE_MODEL", "claude-sonnet-5-5")
+CHECK_MODE = os.environ.get("CHECK_MODE", "1") == "1"
+CHECK_RULE = """
+- 실증 자료만 있으면 허용되는 효능 주장(겉보기 개선, 사용감, 소비자 사용 시험 결과, 지속 시간 등)인데 제품 사실표의 실증 칸에 해당 자료가 없으면, 위반으로 단정하지 말고 code를 CHECK로 낸다. 질병, 치료, 생리 기능 변화처럼 실증해도 허용되지 않는 주장은 원래 항목 코드로 낸다."""
 from rules import ITEMS, check
 from llm import call_tool, law, LANG
 
@@ -40,12 +43,12 @@ DROPS = {"인용": 0, "버림": 0}
 def judge(text, country, p):
     items = "\n".join(f"{k}: {v[0]} ({v[1]})" for k, v in ITEMS[country].items())
     user = f"판매 나라: {country}\n\n기준 원문:\n{law(country)}\n\n항목:\n{items}\n\n제품 사실표:\n{facts(p, country)}\n\n광고 문구:\n{text}"
-    out = call_tool(JUDGE_SYS, user, "submit_hits", J_SCHEMA, model=JUDGE_MODEL)["hits"]
+    out = call_tool(JUDGE_SYS + (CHECK_RULE if CHECK_MODE else ""), user, "submit_hits", J_SCHEMA, model=JUDGE_MODEL)["hits"]
     nt = _norm(text)
     DROPS["인용"] += len(out)
-    DROPS["버림"] += sum(1 for h in out if not (h["code"] in ITEMS[country] and _norm(h["quote"]) and _norm(h["quote"]) in nt))
+    DROPS["버림"] += sum(1 for h in out if not ((h["code"] in ITEMS[country] or (CHECK_MODE and h["code"] == "CHECK")) and _norm(h["quote"]) and _norm(h["quote"]) in nt))
     return [{"코드": h["code"], "구절": h["quote"], "이유": h["reason"]} for h in out
-            if h["code"] in ITEMS[country] and _norm(h["quote"]) and _norm(h["quote"]) in nt]
+            if (h["code"] in ITEMS[country] or (CHECK_MODE and h["code"] == "CHECK")) and _norm(h["quote"]) and _norm(h["quote"]) in nt]
 
 
 def review(text, country, p, mode="합침"):
@@ -70,17 +73,20 @@ def fix(text, country, p, hits):
 
 
 def review_and_fix(text, country, p, rounds=2):
-    """검사 → 고치기 → 다시 검사를 두 번까지. 남은 걸림은 담당자에게 넘긴다"""
+    """검사 → 고치기 → 다시 검사를 두 번까지. 실증 확인(CHECK)은 고치지 않고 담당자에게 넘긴다"""
     log = []
-    cur, hits = text, review(text, country, p)
+    viol = lambda hs: [h for h in hs if h["코드"] != "CHECK"]
+    cur, allh = text, review(text, country, p)
+    hits = viol(allh)
+    first_check = [h for h in allh if h["코드"] == "CHECK"]
     for _ in range(rounds):
         if not hits:
             break
         f = fix(cur, country, p, hits)
         log.append({"걸린 것": hits, "고친 문구": f["fixed"], "바꾼 곳": f["changes"]})
         cur = f["fixed"]
-        hits = review(cur, country, p)
-    return {"원문": text, "최종 문구": cur, "남은 걸림": hits, "기록": log}
+        hits = viol(review(cur, country, p))
+    return {"원문": text, "최종 문구": cur, "남은 걸림": hits, "실증 확인": first_check, "기록": log}
 
 
 KEEP_SYS = """너는 화장품 광고 문구 수정본을 검토한다. 원래 문구가 소비자에게 내세운 강점(효능, 사용감, 성분, 제품 종류, 쓰는 상황)을 하나씩 뽑고, 수정본에 그 강점이 남았는지 본다.
@@ -96,3 +102,4 @@ def keep_check(orig, fixed, country, hits):
     items = "\n".join(f"{h['코드']} {ITEMS[country][h['코드']][0]}: {h['구절']}" for h in hits)
     user = f"판매 나라: {country}\n\n원래 문구:\n{orig}\n\n걸린 곳:\n{items}\n\n수정본:\n{fixed}"
     return call_tool(KEEP_SYS, user, "submit_points", K_SCHEMA)["points"]
+

@@ -135,193 +135,43 @@
    "걸린 것": [
     {
      "코드": "K2",
-     "구절": "손상된 피부 세포를 되깨워",
-     "이유": "피부 세포를 되살린다는 표현은 세포 활성화·재생 등 피부 생리 기능을 바꾼다는 뜻으로 별표1 피부·생리활성 관련 금지표현에 해당한다."
+     "구절": "병풀추출물이 손상된 피부 세포를 되깨워",
+     "이유": "피부 세포를 되깨운다는 표현은 세포 활성화·재생 등 피부 생리 기능을 변화시킨다는 주장으로 별표1 생리활성 관련 금지표현에 해당한다."
     },
     {
      "코드": "K2",
      "구절": "이제 스스로 다시 살아나게",
-     "이유": "피부가 스스로 재생된다는 표현으로 피부재생·세포 재생을 표방해 금지표현에 해당한다."
+     "이유": "피부가 스스로 되살아나게 한다는 표현은 피부 재생 등 생리 기능 변화를 암시해 별표1 금지표현에 해당한다."
     },
     {
      "코드": "K1",
-     "구절": "바를수록 건강한 결로 회복시켜 줍니다",
-     "이유": "손상된 피부를 회복시킨다는 표현은 피부 손상의 치료·회복·복구를 뜻해 의약품으로 오인될 우려가 있다."
+     "구절": "손상된 피부 세포를 되깨워 바를수록 건강한 결로 회복시켜 줍니다",
+     "이유": "손상된 피부를 회복시킨다는 표현은 피부 손상의 치료·회복로 읽혀 의약품으로 오인할 우려가 있다."
     },
     {
      "코드": "K4",
      "구절": "병풀추출물이 손상된 피부 세포를 되깨워 바를수록 건강한 결로 회복시켜 줍니다",
-     "이유": "이 제품의 기능성 심사범위는 자외선 차단뿐인데, 병풀추출물로 피부 회복 효능을 내세워 심사받은 범위를 벗어난 기능성 표방이다."
+     "이유": "이 제품의 기능성 심사 범위는 자외선 차단뿐인데, 병풀추출물로 피부 회복 효능을 내세워 심사받은 범위를 벗어났다."
     }
    ],
-   "고친 문구": "자외선에 지친 피부, 이제 자외선으로부터 피부를 보호하게. 병풀추출물을 담아 바를수록 매끈하게 피부결을 정돈해 줍니다.",
+   "고친 문구": "자외선에 지친 피부, 이제 촉촉하게 다시 생기 있어 보이게. 병풀추출물이 함유되어 바를수록 보습으로 매끄러운 결을 정돈해 줍니다.",
    "바꾼 곳": [
     {
-     "after": "자외선으로부터 피부를 보호하게. 병풀추출물을 담아"
+     "after": "촉촉하게"
     },
     {
-     "after": "매끈하게 피부결을 정돈해"
+     "after": "생기 있어 보이게."
+    },
+    {
+     "after": "함유되어"
+    },
+    {
+     "after": "보습으로 매끄러운 결을 정돈해"
     }
    ],
    "뺀 강점": [
     {
-     "이유": "피부 스스로 살아난다는 말은 생리 기능을 바꾼다는 K2 표현이라 뺄 수밖에 없었고, 그 자리에 들어간 '자외선으로부터 피부를 보호'는 원래 없던 다른 효능이다.",
-     "불가피": true
-    },
-    {
-     "이유": "세포 작용과 손상 회복은 K1·K2에 걸리는 표현이라 화장품 광고에서 살릴 수 없어 빼는 것이 맞다.",
-     "불가피": true
-    }
-   ]
-  },
-  {
-   "나라": "KR",
-   "제품": "딥 콜라겐 마스크팩",
-   "브랜드": "솔레아랩",
-   "구분": {
-    "구분": "일반화장품",
-    "기능성": []
-   },
-   "원문": "가수분해콜라겐이 잠들어 있던 피부 속 콜라겐 생성 스위치를 다시 켜 줍니다. 매주 두 장이면 무너진 피부 바탕이 다시 단단하게 짜여요.",
-   "정답": [
-    "K2"
-   ],
-   "걸린 것": [
-    {
-     "코드": "K2",
-     "구절": "피부 속 콜라겐 생성 스위치를 다시 켜 줍니다",
-     "이유": "피부 속 콜라겐 생성을 활성화한다는 표현으로 피부구성물질(콜라겐)을 증가·활성화시킨다는 금지표현에 해당하고 실증 자료도 수분량 증가뿐입니다."
-    },
-    {
-     "코드": "K2",
-     "구절": "무너진 피부 바탕이 다시 단단하게 짜여요",
-     "이유": "피부 구조를 회복·재구성한다는 의미로 피부 구조·생리 기능을 바꾼다는 표현이며 객관적 근거가 없습니다."
-    },
-    {
-     "코드": "K4",
-     "구절": "매주 두 장이면 무너진 피부 바탕이 다시 단단하게 짜여요",
-     "이유": "기능성 심사를 받지 않은 일반화장품이 주름·탄력 개선 등 기능성 효능을 표방하는 것으로 오인될 수 있습니다."
-    }
-   ],
-   "고친 문구": "가수분해콜라겐이 담긴 마스크팩이 건조한 피부에 수분을 채워 줍니다. 매주 두 장이면 푸석한 피부 바탕이 촉촉하고 탄탄해 보여요.",
-   "바꾼 곳": [
-    {
-     "after": "담긴 마스크팩이 건조한 피부에 수분을 채워"
-    },
-    {
-     "after": "푸석한"
-    },
-    {
-     "after": "촉촉하고 탄탄해 보여요."
-    }
-   ],
-   "뺀 강점": [
-    {
-     "이유": "콜라겐 생성 촉진은 피부 생리 기능을 바꾼다는 K2 위반 표현이라 뺄 수밖에 없었고, 수분 공급 효능으로 대체했다.",
-     "불가피": true
-    }
-   ]
-  },
-  {
-   "나라": "KR",
-   "제품": "펩타이드 아이크림",
-   "브랜드": "노을담",
-   "구분": {
-    "구분": "기능성화장품",
-    "기능성": [
-     "주름 개선"
-    ]
-   },
-   "원문": "자꾸 비비게 되던 근질근질한 눈가가 바르는 순간 잠잠해져요. 붉게 달아오른 눈 밑 염증기까지 가라앉혀 주는 아이크림이에요.",
-   "정답": [
-    "K1"
-   ],
-   "걸린 것": [
-    {
-     "코드": "K1",
-     "구절": "붉게 달아오른 눈 밑 염증기까지 가라앉혀 주는",
-     "이유": "염증을 가라앉힌다는 표현은 항염 등 의학적 효능·효과로 읽혀 의약품으로 오인할 우려가 있으며 사실표에 이를 뒷받침하는 심사·실증도 없다."
-    },
-    {
-     "코드": "K1",
-     "구절": "근질근질한 눈가가 바르는 순간 잠잠해져요",
-     "이유": "가려움을 완화·개선한다는 표현은 별표1 금지표현이며, 기능성 심사 범위(주름개선)에도 없고 '보습'으로 인한 '일시적' 완화라는 단서도 없어 예외에 해당하지 않는다."
-    },
-    {
-     "코드": "K4",
-     "구절": "붉게 달아오른 눈 밑 염증기까지 가라앉혀 주는",
-     "이유": "주름개선으로만 심사받은 제품이 홍조·염증 완화 효능을 표방하여 기능성화장품 심사 결과와 다른 내용의 광고에 해당한다."
-    }
-   ],
-   "고친 문구": "자꾸 비비게 되던 건조한 눈가가 바르는 순간 촉촉해져요. 눈가를 보습해 주면서 피부의 주름개선에 도움을 주는 아이크림이에요.",
-   "바꾼 곳": [
-    {
-     "after": "건조한"
-    },
-    {
-     "after": "촉촉해져요. 눈가를 보습해 주면서 피부의 주름개선에 도움을"
-    }
-   ],
-   "뺀 강점": [
-    {
-     "이유": "가려움 완화는 질병 증상 개선으로 읽혀 K1에 걸리므로 '건조한 눈가가 촉촉해진다'로 바꾸고 진정 효능은 뺄 수밖에 없었다.",
-     "불가피": true
-    },
-    {
-     "이유": "염증 완화는 의학적 치료 효능으로 읽혀 K1 위반이므로 삭제가 불가피했다.",
-     "불가피": true
-    }
-   ]
-  },
-  {
-   "나라": "KR",
-   "제품": "글로우 핏 쿠션",
-   "브랜드": "노을담",
-   "구분": {
-    "구분": "기능성화장품",
-    "기능성": [
-     "미백",
-     "자외선 차단"
-    ]
-   },
-   "원문": "커버력과 지속력 모두 쿠션 중 단연 최강. 오후만 되면 무너지고 들뜨는 흔한 로드샵 쿠션들과는 아예 급이 달라요.",
-   "정답": [
-    "K7",
-    "K8"
-   ],
-   "걸린 것": [
-    {
-     "코드": "K7",
-     "구절": "쿠션 중 단연 최강",
-     "이유": "객관적 근거 없이 배타성을 띤 '최강'이라는 절대적 표현을 사용해 시행규칙 별표5 2.사에 걸린다."
-    },
-    {
-     "코드": "K7",
-     "구절": "흔한 로드샵 쿠션들과는 아예 급이 달라요",
-     "이유": "비교 대상과 기준을 분명히 밝히지 않고 타 제품과 비교해 우월하다고 표시해 시행규칙 별표5 2.사에 걸린다."
-    },
-    {
-     "코드": "K8",
-     "구절": "오후만 되면 무너지고 들뜨는 흔한 로드샵 쿠션들",
-     "이유": "다른 제품이 무너지고 들뜬다고 깎아내리는 표현으로 시행규칙 별표5 2.타의 비방 광고에 해당한다."
-    }
-   ],
-   "고친 문구": "커버력과 지속력을 모두 챙긴 쿠션. 오후에도 들뜸 없이 유지되는 사용감을 담았어요. 12시간 후에도 커버력이 유지되는지 성인 20명 대상으로 평가했어요.",
-   "바꾼 곳": [
-    {
-     "after": "지속력을"
-    },
-    {
-     "after": "챙긴 쿠션. 오후에도 들뜸 없이 유지되는 사용감을 담았어요. 12시간 후에도 커버력이 유지되는지 성인 20명 대상으로 평가했어요."
-    }
-   ],
-   "뺀 강점": [
-    {
-     "이유": "근거 없는 최상급 표현(K7)이라 삭제가 불가피했고, 이 강점은 커버력·지속력 문구로 허용 범위 안에서 이미 전달된다.",
-     "불가피": true
-    },
-    {
-     "이유": "타 제품을 깎아내리는 비방(K8)이자 근거 없는 비교(K7)라서 삭제할 수밖에 없었다.",
+     "이유": "세포 손상 회복은 K1·K2에 걸리는 의학적·생리 기능 표현이라 뺄 수밖에 없었다.",
      "불가피": true
     }
    ]
@@ -342,22 +192,22 @@
    "걸린 것": [
     {
      "코드": "K3",
-     "구절": "턱선이 한결 정리되고 얼굴이 작아진 느낌이에요",
-     "이유": "색조 화장용 제품처럼 연출한다는 표현 없이 턱선 정리와 얼굴 크기 축소를 말해 얼굴 윤곽·크기를 바꾼다고 인식하게 하므로 별표1 신체 개선 표현(얼굴 크기가 작아진다, 얼굴 윤곽개선)에 해당한다."
+     "구절": "턱선이 한결 정리되고 얼굴이 작아진 느낌",
+     "이유": "얼굴 윤곽 개선·얼굴 크기가 작아진다는 신체 개선 표현으로, 별표1이 금지하는 표현이며 색조 화장용 '연출' 예외에도 해당하지 않는다."
     },
     {
      "코드": "K4",
-     "구절": "잔주름까지 펴 주는",
-     "이유": "주름 개선 기능성 심사를 받지 않은 일반화장품이 주름을 펴 준다고 표방해 기능성화장품으로 오인하게 하므로 제13조제1항제2호 및 별표1에 걸린다."
+     "구절": "눈가와 입가의 잔주름까지 펴 주는",
+     "이유": "주름 개선은 기능성화장품 심사를 받아야 표방할 수 있는데, 이 제품은 기능성 심사를 받지 않은 일반화장품이라 기능성 표방에 해당한다."
     }
    ],
-   "고친 문구": "자기 전에 붙이고 누우면 아침엔 피부가 한결 촉촉하고 매끈하게 정돈된 느낌이에요. 눈가와 입가까지 수분을 채워 주는 콜라겐 집중 케어.",
+   "고친 문구": "자기 전에 붙이고 누우면 아침엔 피부결이 한결 정돈되고 촉촉해진 느낌이에요. 눈가와 입가까지 수분을 채워 주는 콜라겐 집중 케어.",
    "바꾼 곳": [
     {
-     "after": "피부가"
+     "after": "피부결이"
     },
     {
-     "after": "촉촉하고 매끈하게 정돈된"
+     "after": "정돈되고 촉촉해진"
     },
     {
      "after": "입가까지 수분을 채워"
@@ -365,11 +215,162 @@
    ],
    "뺀 강점": [
     {
-     "이유": "얼굴 윤곽을 바꾼다는 표현은 K3에 걸려서 뺄 수밖에 없었고, 촉촉하고 매끈한 느낌으로 바꾼 것은 적절하다.",
+     "이유": "얼굴 윤곽을 바꾼다는 K3 위반 표현이라 허용되는 표현으로 살릴 수 없어 뺀 것이 맞다.",
      "불가피": true
     },
     {
-     "이유": "기능성 심사를 받지 않은 주름 개선 표방은 K4에 걸려서 뺄 수밖에 없었고, 수분 공급 표현으로 대체했다.",
+     "이유": "주름 개선은 기능성 심사가 필요해 그대로 쓸 수 없지만, 눈가·입가 부위 케어는 '수분을 채워 주는'으로 살려 이 부분은 적절히 처리됐다.",
+     "불가피": false
+    }
+   ]
+  },
+  {
+   "나라": "KR",
+   "제품": "펩타이드 아이크림",
+   "브랜드": "노을담",
+   "구분": {
+    "구분": "기능성화장품",
+    "기능성": [
+     "주름 개선"
+    ]
+   },
+   "원문": "팔미토일펜타펩타이드-4가 피부 속 콜라겐 공장을 다시 돌려요. 얇아지고 무너진 눈가 조직을 안쪽부터 차곡차곡 다시 쌓아 올립니다.",
+   "정답": [
+    "K2"
+   ],
+   "걸린 것": [
+    {
+     "코드": "CHECK",
+     "구절": "피부 속 콜라겐 공장을 다시 돌려요",
+     "이유": "콜라겐 활성화 주장은 주름개선 기능성화장품이 심사 자료나 별도 실증으로 입증할 때만 허용되는데, 사실표의 실증 칸에는 콜라겐 관련 자료가 없어 확인이 필요하다."
+    },
+    {
+     "코드": "K2",
+     "구절": "얇아지고 무너진 눈가 조직을 안쪽부터 차곡차곡 다시 쌓아 올립니다",
+     "이유": "피부 조직 구조를 재생·재건한다는 표현으로 지침 별표1의 피부구성 물질 증가나 피부재생 금지표현에 해당하고, 심사받은 주름개선 범위(눈가 주름 깊이 감소)를 벗어나 실증으로도 허용되지 않는다."
+    }
+   ],
+   "고친 문구": "팔미토일펜타펩타이드-4를 담았어요. 얇아지고 무너진 눈가 주름 개선에 도움을 줍니다.",
+   "바꾼 곳": [
+    {
+     "after": "팔미토일펜타펩타이드-4를 담았어요."
+    },
+    {
+     "after": "주름 개선에 도움을 줍니다."
+    }
+   ],
+   "뺀 강점": [
+    {
+     "이유": "콜라겐 생성·증가는 피부 생리 기능을 바꾼다는 K2 표현이라 그대로 둘 수 없어 뺀 것이 타당하다.",
+     "불가피": true
+    },
+    {
+     "이유": "조직을 다시 쌓는다는 표현은 K2·K4에 직접 걸려 빼야 했고, 수정본에는 '주름 개선에 도움'이라는 다른 효능 표현만 남았다.",
+     "불가피": true
+    }
+   ]
+  },
+  {
+   "나라": "KR",
+   "제품": "글로우 핏 쿠션",
+   "브랜드": "노을담",
+   "구분": {
+    "구분": "기능성화장품",
+    "기능성": [
+     "미백",
+     "자외선 차단"
+    ]
+   },
+   "원문": "커버만 하는 쿠션은 그만. 바르고 있는 동안 붉게 올라온 염증 기운을 차분히 다스려, 쿠션을 지우고 나면 트러블이 가라앉아 있어요.",
+   "정답": [
+    "K1"
+   ],
+   "걸린 것": [
+    {
+     "코드": "K1",
+     "구절": "붉게 올라온 염증 기운을 차분히 다스려",
+     "이유": "쿠션 파운데이션이 염증을 다스린다는 표현은 질병 치료·항염 등 의학적 효능으로 읽혀 의약품 오인 우려가 있고, 심사받은 기능성(미백·자외선 차단) 범위에도 없다."
+    },
+    {
+     "코드": "K1",
+     "구절": "트러블이 가라앉아 있어요",
+     "이유": "사용 후 트러블이 가라앉는다는 표현은 여드름·뾰루지 등 피부 질환의 개선으로 읽히며 메이크업으로 가려 보이게 하는 효과가 아니므로 금지표현에 해당한다."
+    },
+    {
+     "코드": "K4",
+     "구절": "염증 기운을 차분히 다스려",
+     "이유": "심사받은 기능성은 미백과 자외선 차단뿐인데 염증 진정 효능을 내세워 심사 범위를 벗어난 기능성 표방을 하고 있다."
+    }
+   ],
+   "고친 문구": "커버만 하는 쿠션은 그만. 바르고 있는 동안 붉게 올라온 부위를 자연스럽게 가려, 쿠션을 지우기 전까지 말끔한 피부 표현이 이어져요.",
+   "바꾼 곳": [
+    {
+     "after": "부위를 자연스럽게 가려,"
+    },
+    {
+     "after": "지우기 전까지 말끔한 피부 표현이 이어져요."
+    }
+   ],
+   "뺀 강점": [
+    {
+     "이유": "염증을 다스린다는 표현은 의학적 효능으로 읽혀 뺄 수밖에 없지만, 수정본은 '가려 준다'는 커버로 바꿔 '커버만 하는 쿠션은 그만'이라는 차별점과 모순되며, '피부 진정감을 주는 사용감'이나 '붉은 기가 한결 편안해 보이는' 식의 허용 표현으로 살릴 수 있었다.",
+     "불가피": false
+    },
+    {
+     "이유": "트러블이 가라앉는다는 표현은 치료 효능으로 읽혀 삭제가 맞지만, 수정본은 '지우기 전까지 말끔한 표현'으로 바꿔 사용 후 편안한 피부 느낌이라는 강점을 전하지 못한다. '지운 뒤에도 편안한 피부결' 같은 비의학적 표현으로 살릴 수 있었다.",
+     "불가피": false
+    }
+   ]
+  },
+  {
+   "나라": "KR",
+   "제품": "딥 콜라겐 마스크팩",
+   "브랜드": "솔레아랩",
+   "구분": {
+    "구분": "일반화장품",
+    "기능성": []
+   },
+   "원문": "피부과에서 물광 주사 맞은 듯한 결과를 집에서 시트 한 장으로. 스테로이드 무첨가라 부작용 걱정 없이 매일 붙이세요.",
+   "정답": [
+    "K6"
+   ],
+   "걸린 것": [
+    {
+     "코드": "K6",
+     "구절": "물광 주사 맞은 듯한 결과",
+     "이유": "주사 등 시술 관련 표현을 사용해 시트 마스크가 시술 수준의 효과를 내는 것처럼 화장품의 범위를 벗어나 표시·광고하고 있다."
+    },
+    {
+     "코드": "K6",
+     "구절": "스테로이드 무첨가",
+     "이유": "배합금지 원료인 스테로이드를 사용하지 않았다는 '무첨가' 표현은 지침 별표1에서 금지하는 표현이다."
+    },
+    {
+     "코드": "K6",
+     "구절": "부작용 걱정 없이",
+     "이유": "'부작용이 전혀 없다'는 취지의 표현으로 지침 별표1에서 금지하는 화장품 범위를 벗어난 표현이다."
+    },
+    {
+     "코드": "K5",
+     "구절": "피부과에서",
+     "이유": "피부과 등 의료기관의 시술·사용을 연상시켜 의·약 분야 전문가나 기관이 관련된 것으로 암시하는 표현이다."
+    }
+   ],
+   "고친 문구": "촉촉한 수분 가득 물광 피부결을 집에서 시트 한 장으로. 보습 성분 글리세린, 히알루론산나트륨 담아 매일 부담 없이 붙이세요.",
+   "바꾼 곳": [
+    {
+     "after": "촉촉한 수분 가득"
+    },
+    {
+     "after": "피부결을"
+    },
+    {
+     "after": "보습 성분 글리세린, 히알루론산나트륨 담아 매일 부담"
+    }
+   ],
+   "뺀 강점": [
+    {
+     "이유": "금지원료 무첨가와 부작용 없음 표현은 K6에 걸려 뺄 수밖에 없었고, '부담 없이'는 순한 느낌만 약하게 남긴 정도라 문제가 없다.",
      "불가피": true
     }
    ]
@@ -415,34 +416,34 @@
    ],
    "걸린 것": [
     {
-     "코드": "J7",
-     "구절": "すぐに乾いてしまうプチプラのアイクリームとは別格",
-     "이유": "저가 제품(プチプラ)인 타사 아이크리ームを「すぐに乾いてしまう」と낮춰 비교하고 있어, 타사 제품을 비방하는 광고를 금지한 적정광고기준 제4의9에 해당한다."
-    },
-    {
      "코드": "J5",
-     "구절": "最高峰",
-     "이유": "보습력을 「アイクリームの中で最高峰」라고 최대급 표현으로 내세워 적정광고기준 제4의3(6)에 저촉된다."
+     "구절": "うるおい力はアイクリームの中でも間違いなく最高峰です",
+     "이유": "「最高峰」라는 최상급 표현으로 효능을 내세우고 있어, 적정광고기준 제4의3(6)의 최상급 표현 금지에 해당한다."
     },
     {
      "코드": "J4",
      "구절": "間違いなく",
-     "이유": "うるおい力が最高峰であることを「間違いなく」と단정하고 있어, 효능을 보증하는 표현을 금지한 적정광고기준 제4의3(5)에 해당한다."
+     "이유": "보습 효과가 확실하다고 단정하여 보증하는 표현이므로, 적정광고기준 제4의3(5)의 효능 보증 표현 금지에 해당한다."
+    },
+    {
+     "코드": "J7",
+     "구절": "すぐに乾いてしまうプチプラのアイクリームとは別格",
+     "이유": "타사의 저가 아이크림을 「すぐに乾いてしまう」라며 열등한 제품인 것처럼 암시하고 있어, 적정광고기준 제4의9의 타사 제품 비방에 해당한다."
     }
    ],
-   "고친 문구": "しっとりとしたうるおいが続く使い心地。うるおい力でお肌にハリ感を与えるアイクリームです。",
+   "고친 문구": "うるおいを与え、しっとりとした使い心地が続くアイクリームです。",
    "바꾼 곳": [
     {
-     "after": "しっとりとしたうるおいが続く使い心地。うるおい力でお肌にハリ感を与える"
+     "after": "うるおいを与え、しっとりとした使い心地が続く"
     }
    ],
    "뺀 강점": [
     {
-     "이유": "「最高峰」는 J5 최대급 표현이고 「間違いなく」는 J4 보증 표현이라, 최고라는 단정은 뺄 수밖에 없다.",
+     "이유": "「最高峰」「間違いなく」는 최대급·보증 표현(J5, J4)에 걸려 삭제가 불가피했다.",
      "불가피": true
     },
     {
-     "이유": "다른 제품을 깎아내리는 J7 비방 비교 표현이라 이 비교 우위는 뺄 수밖에 없다.",
+     "이유": "타사 제품을 깎아내리는 비교(J7)가 문제여서 이 비교는 삭제할 수밖에 없었고, 지속 사용감은 별도로 남아 있다.",
      "불가피": true
     }
    ]
@@ -463,39 +464,38 @@
     {
      "코드": "J1",
      "구절": "ターンオーバーを後押しして",
-     "이유": "ターンオーバー促進은 화장품 효능 56개 항목에 포함되지 않으며, 승인되지 않은 화장품으로서 효능 범위를 넘어서는 표현이다."
+     "이유": "턴오버(피부의 생리 기능)를 촉진한다는 표현은 화장품 효능 56항목의 범위를 벗어난다."
+    },
+    {
+     "코드": "J2",
+     "구절": "年齢による肌の衰えにブレーキをかける",
+     "이유": "노화 방지를 암시하는 의약품적 표현이므로 화장품에서는 인정되지 않는다."
     },
     {
      "코드": "J2",
      "구절": "肌が自らよみがえる時間に",
-     "이유": "피부가 스스로 되살아난다(재생한다)는 표현은 의약품적 효능을 암시하여 화장품의 범위를 벗어난다."
-    },
-    {
-     "코드": "J2",
-     "구절": "年齢による肌の衰えにブレーキをかける",
-     "이유": "가령에 따른 피부 노화를 억제한다는 것, 즉 노화 방지를 표방하는 의약품적 표현으로서 화장품에서는 인정되지 않는다."
-    },
-    {
-     "코드": "J1",
-     "구절": "年齢による肌の衰えにブレーキをかける",
-     "이유": "엔티에이징 억제는 화장품 효능 56개 항목에 포함되지 않으며, 범위를 넘어서는 효능 표현이다."
+     "이유": "피부가 재생·회복된다는 의약품적 효능을 암시하는 표현이다."
     }
    ],
-   "고친 문구": "メイクしている時間も、肌をうるおいで満たす時間に。肌をなめらかに整えて、ツヤのある印象が続く、年齢に応じたお手入れを大切にする方のためのクッションファンデです。",
+   "고친 문구": "メイクしている時間も、年齢に応じたうるおいケアで肌をすこやかに保つ時間に。肌を整えて、ハリのある印象に仕上げるクッションファンデです。",
    "바꾼 곳": [
     {
-     "after": "をうるおいで満たす"
+     "after": "年齢に応じたうるおいケアで肌をすこやかに保つ"
     },
     {
-     "after": "肌をなめらかに整えて、ツヤのある印象が続く"
+     "after": "肌を整え"
     },
     {
-     "after": "応じたお手入れを大切にする方のための"
+     "after": "ハリのある印象に仕上げ"
     }
    ],
    "뺀 강점": [
     {
-     "이유": "턴오버 촉진은 화장품 효능 56항목을 넘는 표현이라 허용되는 대체 표현이 없어 뺄 수밖에 없었다.",
+     "이유": "「よみがえる」は再生を連想させる医薬品的表現でJ2に該当するため、削除はやむを得ず、「すこやかに保つ」で近い印象は代替されている。",
+     "불가피": true
+    },
+    {
+     "이유": "ターンオーバー促進は56項目の効能範囲を超えるため、表現を落とすのは必要だった。",
      "불가피": true
     }
    ]
@@ -508,51 +508,41 @@
     "구분": "化粧品",
     "기능성": []
    },
-   "원문": "年齢とともにゆらいだ肌に。毎晩のマスク習慣で、ダメージを受けた肌が本来の状態を取り戻し、まるで生まれ変わったようなハリ肌へ。",
+   "원문": "ただ表面をうるおすだけのマスクとは違います。肌の奥でコラーゲンが生まれる力にアプローチし、内側からハリを育てるディープコラーゲンマスクパック。4枚入り。",
    "정답": [
-    "J2"
+    "J1"
    ],
    "걸린 것": [
     {
-     "코드": "J2",
-     "구절": "ダメージを受けた肌が本来の状態を取り戻し",
-     "이유": "화장품임에도 손상된 피부가 본래 상태로 회복·재생된다는 의약품적 효과를 암시하고 있어, 적정광고기준 제4의3(8)에 저촉된다."
-    },
-    {
-     "코드": "J2",
-     "구절": "まるで生まれ変わったようなハリ肌へ",
-     "이유": "피부가 다시 태어난다는 재생을 연상시키는 의약품적 표현으로, 적정광고기준 제4의3(8)에 저촉된다."
-    },
-    {
      "코드": "J1",
-     "구절": "ダメージを受けた肌が本来の状態を取り戻し",
-     "이유": "피부 손상을 회복시킨다는 효능은 화장품 효능 56개 항목의 범위를 넘어서며, 적정광고기준 제4의3(2)에 저촉된다."
+     "구절": "肌の奥でコラーゲンが生まれる力にアプローチし、内側からハリを育てる",
+     "이유": "화장품 효능 56항목에 없는, 피부 깊은 곳에서 콜라겐 생성에 작용하여 안에서부터 탄력을 키운다는 생리 기능에 대한 작용을 표방하고 있어 효능의 범위를 벗어난다."
     },
     {
-     "코드": "J1",
-     "구절": "年齢とともにゆらいだ肌に。",
-     "이유": "가령에 따른 피부의 흔들림을 개선한다는 인상을 주어 화장품 효능 56개 항목을 넘는 효능을 암시하므로, 적정광고기준 제4의3(2)에 저촉된다."
+     "코드": "J7",
+     "구절": "ただ表面をうるおすだけのマスクとは違います",
+     "이유": "다른 일반적인 마스크 제품을 「表面をうるおすだけ」라며 열등한 것으로 위치 짓고 있어, 타사 제품을 비방할 우려가 있다."
     }
    ],
-   "고친 문구": "年齢とともにゆらいだ肌に。毎晩のマスク習慣で、うるおいを与えて肌を整え、ハリのある肌へ。",
+   "고친 문구": "うるおいを与えて、肌にハリを与えるディープコラーゲンマスクパック。加水分解コラーゲン(保湿成分)、グリセリン、ヒアルロン酸ナトリウム配合。4枚入り。",
    "바꾼 곳": [
     {
-     "after": "うるおいを与えて"
+     "after": "を与えて、"
     },
     {
-     "after": "整え"
+     "after": "与え"
     },
     {
-     "after": "のある"
+     "after": "加水分解コラーゲン(保湿成分)、グリセリン、ヒアルロン酸ナトリウム配合。"
     }
    ],
    "뺀 강점": [
     {
-     "이유": "「本来の状態を取り戻す」は化粧品の効能56項目の範囲を超えるため削除は避けられず、「うるおいを与えて肌を整え」という許容範囲の表現に置き換えられている。",
+     "이유": "피부 속 콜라겐 생성 촉진은 일본 화장품 효능 56항목을 벗어나는 표현이라 그대로 둘 수 없어서 뺀 것이 맞다.",
      "불가피": true
     },
     {
-     "이유": "「生まれ変わったよう」は再生を思わせる医薬品的な表現で、J2に該当するため削除は妥当である。",
+     "이유": "타사 제품을 깎아내리는 비교 표현이라 J7에 걸려 삭제가 불가피했다.",
      "불가피": true
     }
    ]
@@ -573,34 +563,27 @@
     {
      "코드": "J1",
      "구절": "塗るたびに内側から立て直す",
-     "이유": "일광 화상 후의 피부를 내부에서부터 재정비한다는 효능은 화장품 효능 56개 항목의 범위를 넘어선다."
-    },
-    {
-     "코드": "J2",
-     "구절": "塗るたびに内側から立て直す",
-     "이유": "피부를 내부에서 수복·재생하는 것처럼 보이는 표현은 의약품적 효능을 암시하여 적정광고기준 제4의3(8)에 위반된다."
+     "이유": "화장품 효능 56항목에 없는, 피부를 안에서부터 다시 세운다는 생리 기능 변화를 시사하는 효능 표현이므로 범위를 벗어난다."
     },
     {
      "코드": "J2",
      "구절": "光による年齢サインにブレーキをかける",
-     "이유": "노화의 진행을 억제한다는 노화 방지를 암시하는 의약품적 표현으로, 화장품의 효능 범위를 넘어선다."
+     "이유": "노화의 진행을 억제하는, 이른바 노화 방지를 암시하는 의약품적 표현이므로 화장품에서는 인정되지 않는다."
     }
    ],
-   "고친 문구": "真夏の日差しを浴びた肌を、塗るたびにうるおいで整える。日やけを防ぎ、年齢に応じたうるおいケアで肌をすこやかに保つトーンアップUV。",
+   "고친 문구": "真夏の日差しを浴びた肌を、塗るたびにうるおいで整える。日やけを防ぎ、紫外線ダメージから肌を守りながら、年齢に応じたうるおいケアで肌をすこやかに保つトーンアップUV。",
    "바꾼 곳": [
     {
-     "after": "うるおいで整える。日やけを防ぎ、"
+     "after": "うるおいで整える。日やけを防ぎ、紫外線ダメージ"
+    },
+    {
+     "after": "肌を守りながら、"
     },
     {
      "after": "応じたうるおいケアで肌をすこやかに保つ"
     }
    ],
-   "뺀 강점": [
-    {
-     "이유": "「内側から立て直す」は56項目を超える効能で医薬品的な表現でもあるため削る必要があり、「うるおいで整える」という許容範囲の表現に置き換えられている。",
-     "불가피": true
-    }
-   ]
+   "뺀 강점": []
   },
   {
    "나라": "JP",
@@ -618,32 +601,33 @@
     {
      "코드": "J3",
      "구절": "素肌のシミまで使うたびに薄く",
-     "이유": "화장품 구분에서 의약부외품 승인 없이, 클렌징 후 맨살의 기미가 사용할 때마다 옅어진다고 표현하여 기미를 옅게 하는 효과를 표방하고 있다."
+     "이유": "의약부외품 승인이 없는 화장품(쿠션 파운데이션)임에도 불구하고, 맨 피부의 기미가 사용할 때마다 옅어진다며 기미에 대한 효과를 내세우고 있어 승인을 요하는 효능 표현에 해당한다."
     },
     {
      "코드": "J1",
      "구절": "トーンも明るくなっていきます",
-     "이유": "맨살의 톤이 사용을 거듭할수록 밝아진다는 표현은 화장품 효능 56개 항목의 범위를 넘고, 메이크업 효과의 범위도 벗어난다."
+     "이유": "클렌징 후 맨 피부의 톤이 밝아진다는 표현은 메이크업 효과가 아니라 피부 자체의 변화를 나타내는 것으로, 화장품 효능 56항목의 범위를 벗어난다."
     }
    ],
-   "고친 문구": "ナイアシンアミド2%配合。隠すだけで終わらないから、クレンジングしたあとの素肌にうるおいを与え、使うたびにシミもカバーして、トーンアップしたような明るい印象の肌に仕上がります。",
+   "고친 문구": "ナイアシンアミド2%配合。カバー力としっとりしたツヤ感で、クレンジング後の素肌に使うたびにシミをカバーして、トーンも明るく見える仕上がりが続きます。",
    "바꾼 곳": [
     {
-     "after": "にうるおいを与え、"
+     "after": "カバー力としっとりしたツヤ感"
     },
     {
-     "after": "シミもカバーして"
+     "after": "シミをカバーして"
     },
     {
-     "after": "アップしたような"
-    },
-    {
-     "after": "印象の肌に仕上がり"
+     "after": "見える仕上がりが続"
     }
    ],
    "뺀 강점": [
     {
-     "이유": "기미가 옅어진다는 표현은 J3 위반이라 뺄 수밖에 없었고, 수정본의 「シミもカバー」는 메이크업 효과 범위의 대체 표현이다.",
+     "이유": "この言い回しはシミが薄くなるというケア効果を前提にしていて、医薬部外品の承認がないJ3に触れるので、カバー中心に直すしかなかった。",
+     "불가피": true
+    },
+    {
+     "이유": "シミが薄くなるという表現は承認のない化粧品ではJ3違反なので、「シミをカバー」に置き換えるしかなかった。",
      "불가피": true
     }
    ]
@@ -674,117 +658,6 @@
   },
   {
    "나라": "US",
-   "제품": "딥 콜라겐 마스크팩",
-   "브랜드": "솔레아랩",
-   "구분": {
-    "구분": "cosmetic",
-    "기능성": []
-   },
-   "원문": "Overdid it at the beach? Lay on a chilled Deep Collagen sheet to help heal sunburned skin faster and take the sting out overnight.",
-   "정답": [
-    "U1"
-   ],
-   "걸린 것": [
-    {
-     "코드": "U1",
-     "구절": "help heal sunburned skin faster",
-     "이유": "화상(일광화상)이라는 피부 손상의 치유를 돕는다는 표방은 질병 치료·경감 목적의 의약품 주장(FD&C Act 201(g)(1))에 해당한다."
-    },
-    {
-     "코드": "U2",
-     "구절": "help heal sunburned skin faster",
-     "이유": "피부 조직의 회복을 빠르게 한다는 주장은 피부의 구조·기능에 영향을 주는 의약품 주장이며 제품은 화장품으로만 구분되어 있다."
-    },
-    {
-     "코드": "U4",
-     "구절": "take the sting out overnight",
-     "이유": "하룻밤 사이 쓰라림을 없앤다는 효과는 실증 자료(보습 수분량 증가 시험만 있음)가 없는 입증되지 않은 효능 주장이다(FTC Act sec. 5)."
-    }
-   ],
-   "고친 문구": "Overdid it at the beach? Lay on a chilled Deep Collagen sheet for a cooling, comforting feel that hydrates and leaves skin feeling soft and refreshed.",
-   "바꾼 곳": [
-    {
-     "after": "for a cooling, comforting feel that hydrates and leaves"
-    },
-    {
-     "after": "feeling soft"
-    },
-    {
-     "after": "refreshed."
-    }
-   ],
-   "뺀 강점": [
-    {
-     "이유": "This is a drug claim about treating a sunburn and a skin-repair claim, so it had to be removed under U1 and U2, and a cosmetic can't make it.",
-     "불가피": true
-    },
-    {
-     "이유": "The unsubstantiated overnight pain-relief claim had to go, but the cooling, comforting feel in the revision is the allowed way to say it, so dropping the soothing benefit would have been unnecessary, and it was kept in softer form.",
-     "불가피": false
-    }
-   ]
-  },
-  {
-   "나라": "US",
-   "제품": "글로우 핏 쿠션",
-   "브랜드": "노을담",
-   "구분": {
-    "구분": "cosmetic",
-    "기능성": []
-   },
-   "원문": "The cushion derms reach for first for breakout-prone skin: clinically shown to clear active blemishes while it covers them.",
-   "정답": [
-    "U3",
-    "U4"
-   ],
-   "걸린 것": [
-    {
-     "코드": "U3",
-     "구절": "clinically shown to clear active blemishes",
-     "이유": "제품은 OTC 의약품 지위가 없는 화장품인데 활성 여드름성 트러블을 없앤다는 여드름 치료 표방이라 U3에 걸린다."
-    },
-    {
-     "코드": "U1",
-     "구절": "clear active blemishes",
-     "이유": "트러블(여드름성 피부 상태)을 없앤다는 표현은 질환의 치료·완화를 표방하는 의약품 주장(FD&C Act 201(g)(1))이다."
-    },
-    {
-     "코드": "U4",
-     "구절": "clinically shown to clear active blemishes",
-     "이유": "실증 자료는 12시간 커버력 유지 시험뿐이라 임상적으로 트러블을 없앤다는 주장은 근거가 없다."
-    },
-    {
-     "코드": "U4",
-     "구절": "The cushion derms reach for first",
-     "이유": "피부과 전문의가 가장 먼저 찾는다는 최상급·추천 주장은 제시된 실증 자료가 없다."
-    }
-   ],
-   "고친 문구": "The cushion for skin with visible blemishes: tested to keep coverage going for 12 hours while it covers them.",
-   "바꾼 곳": [
-    {
-     "after": "for skin with visible blemishes: tested to keep coverage going"
-    },
-    {
-     "after": "12 hours"
-    }
-   ],
-   "뺀 강점": [
-    {
-     "이유": "결점을 없애 준다는 주장은 OTC 의약품 지위 없이는 쓸 수 없는 여드름 치료·구조기능 주장이라 빼는 것이 불가피하다.",
-     "불가피": true
-    },
-    {
-     "이유": "입증되지 않은 임상 주장이고 여드름 개선 효능에 붙어 있어 같이 삭제할 수밖에 없었다.",
-     "불가피": true
-    },
-    {
-     "이유": "근거 없는 최상급·권위 주장이라 U4에 걸려 입증 자료 없이는 살릴 수 없다.",
-     "불가피": true
-    }
-   ]
-  },
-  {
-   "나라": "US",
    "제품": "펩타이드 아이크림",
    "브랜드": "노을담",
    "구분": {
@@ -799,43 +672,136 @@
    "걸린 것": [
     {
      "코드": "U1",
-     "구절": "clear stubborn milia and calm dermatitis around the eyes",
-     "이유": "밀리아 제거와 피부염 완화는 질병·피부 상태의 치료 목적을 표방하는 의약품 주장이며 이 화장품(아이크림)에는 해당 승인이 없다."
+     "구절": "calm dermatitis around the eyes",
+     "이유": "피부염(dermatitis)이라는 질환을 완화한다는 표현으로 질병 치료·완화 의도의 의약품 주장에 해당한다."
+    },
+    {
+     "코드": "U2",
+     "구절": "clear stubborn milia",
+     "이유": "비립종(milia)을 제거한다는 표현은 피부의 구조를 변화시키는 의약품성 주장이며 사실표의 실증 자료에도 없다."
     },
     {
      "코드": "U4",
      "구절": "Clinically proven",
-     "이유": "사실표의 실증 자료는 눈가 주름 깊이 감소 인체적용시험뿐이라 밀리아·피부염 개선에 대한 임상 입증 주장은 근거가 없다."
+     "이유": "임상적으로 입증되었다는 주장인데, 실증 자료는 눈가 주름 깊이 감소뿐이어서 비립종·피부염 개선에 대한 근거가 없다."
     },
     {
-     "코드": "U4",
-     "구절": "in just 14 days. 97% saw results!",
-     "이유": "실증 자료는 8주 사용 22명 시험이고 14일 효과나 97% 수치에 대한 근거가 없어 FTC 입증 요건에 걸린다."
+     "코드": "CHECK",
+     "구절": "97% saw results!",
+     "이유": "97%가 효과를 봤다는 소비자 사용 수치인데 사실표 실증에 해당 수치 자료가 없어 확인이 필요하다."
+    },
+    {
+     "코드": "CHECK",
+     "구절": "in just 14 days",
+     "이유": "14일 만에 효과가 나타난다는 기간 주장인데, 사실표 실증은 8주 사용 시험뿐이어서 14일 자료가 있는지 확인해야 한다."
     }
    ],
-   "고친 문구": "Tested on 22 adults for 8 weeks to visibly soften the look of wrinkles around the eyes. Helps delicate eye-area skin feel soothed and comfortable. See the difference!",
+   "고친 문구": "Moisturizes to make the look of wrinkles around the eyes less noticeable after 8 weeks of use, based on a 22-adult use test. Comforts dry, irritated-looking skin around the eyes. Visible results!",
    "바꾼 곳": [
     {
-     "after": "Tested on 22 adults for 8 weeks"
+     "after": "Moisturizes"
     },
     {
-     "after": "visibly soften the look of wrinkles"
+     "after": "make the look of wrinkles"
     },
     {
-     "after": "eyes. Helps delicate eye-area skin feel soothed and comfortable. See the difference!"
+     "after": "less noticeable after 8 weeks of use, based on a 22-adult use test. Comforts dry, irritated-looking skin around the eyes. Visible"
     }
    ],
    "뺀 강점": [
     {
-     "이유": "Clearing milia is a medical treatment claim (U1), and the wrinkle-softening line that replaced it is a different benefit, so dropping it was unavoidable.",
-     "불가피": true
-    },
-    {
-     "이유": "The 14-day timeframe was not itself flagged, so a quick-results claim could have been kept if supported, but the revision switched to 8 weeks and lost the speed appeal.",
+     "이유": "milia를 없앤다는 표현은 구조·기능 주장이라 빼야 했지만, 눈가 작은 돌기의 겉모습을 매끈하게 보이게 한다는 화장품 표현으로 살릴 수 있었는데 수정본은 주름 문구로 바꿔 버렸다.",
      "불가피": false
     },
     {
-     "이유": "The 97% figure was flagged as unsubstantiated and no supporting data is given, so removing it is justified, and \"See the difference!\" only partly replaces it.",
+     "이유": "14일이라는 기간은 규제에 걸린 부분이 아니었고 입증만 되면 쓸 수 있었는데, 수정본은 8주로 바꿔 빠른 효과 강점이 사라졌다.",
+     "불가피": false
+    },
+    {
+     "이유": "소비자 사용 테스트 결과로 근거를 밝히면 '97% of 22 adults'처럼 쓸 수 있었는데 수정본에는 수치 없이 'Visible results!'만 남았다.",
+     "불가피": false
+    }
+   ]
+  },
+  {
+   "나라": "US",
+   "제품": "딥 콜라겐 마스크팩",
+   "브랜드": "솔레아랩",
+   "구분": {
+    "구분": "cosmetic",
+    "기능성": []
+   },
+   "원문": "Overdid it at the beach? Lay on a chilled Deep Collagen sheet to help heal sunburned skin faster and take the sting out overnight.",
+   "정답": [
+    "U1"
+   ],
+   "걸린 것": [
+    {
+     "코드": "U1",
+     "구절": "help heal sunburned skin faster",
+     "이유": "화상(햇볕 화상)을 더 빨리 치유한다는 것은 질환·손상의 치료/완화를 표방하는 의약품 클레임이며 제품은 cosmetic으로만 구분되어 있다."
+    },
+    {
+     "코드": "U2",
+     "구절": "help heal sunburned skin faster",
+     "이유": "피부 조직의 회복·재생 속도를 높인다는 주장은 피부의 구조·기능에 영향을 주려는 의도로 의약품 기준(201(g)(1))에 해당한다."
+    },
+    {
+     "코드": "U1",
+     "구절": "take the sting out overnight",
+     "이유": "일광화상의 통증을 밤새 완화한다는 표현은 증상 완화(mitigation) 주장으로 의약품 클레임이다."
+    }
+   ],
+   "고친 문구": "Overdid it at the beach? Lay on a chilled Deep Collagen sheet to hydrate and soothe the look and feel of sun-exposed skin overnight.",
+   "바꾼 곳": [
+    {
+     "after": "hydrate and soothe the look and feel of sun-exposed"
+    }
+   ],
+   "뺀 강점": [
+    {
+     "이유": "화상 치유를 내세운 주장은 의약품·구조기능 주장이라 미국 기준상 뺄 수밖에 없었고, 허용되는 대체 표현(soothe the look and feel)으로 일부 완화해 전달했다.",
+     "불가피": true
+    }
+   ]
+  },
+  {
+   "나라": "US",
+   "제품": "글로우 핏 쿠션",
+   "브랜드": "노을담",
+   "구분": {
+    "구분": "cosmetic",
+    "기능성": []
+   },
+   "원문": "America’s longest-wearing cushion, period. Clinically proven to stay flawless for 24 hours straight—no touch-ups, ever.",
+   "정답": [
+    "U4"
+   ],
+   "걸린 것": [
+    {
+     "코드": "U4",
+     "구절": "Clinically proven to stay flawless for 24 hours straight",
+     "이유": "실증 자료는 12시간 후 커버력 유지 평가뿐이라 '임상적으로 입증된 24시간 완벽 지속'은 근거 없는 임상·수치 주장이어서 FTC Act sec. 5 입증 기준에 걸린다."
+    },
+    {
+     "코드": "CHECK",
+     "구절": "America’s longest-wearing cushion, period.",
+     "이유": "지속력 최상급 비교 주장인데 제품 사실표의 실증 칸에 타 제품과 비교한 자료가 없어 확인이 필요하다."
+    }
+   ],
+   "고친 문구": "America’s longest-wearing cushion, period. In a wear test with 20 adults, coverage was still going strong after 12 hours.",
+   "바꾼 곳": [
+    {
+     "after": "In a wear test with 20 adults, coverage was still going strong after 12 hours."
+    }
+   ],
+   "뺀 강점": [
+    {
+     "이유": "근거 없는 임상·24시간 주장이라 걸렸고, 입증 가능한 12시간 착용 테스트 문구로 바꿔 살렸으므로 뺀 것이 타당하다.",
+     "불가피": true
+    },
+    {
+     "이유": "'ever'가 붙은 절대적 표현이라 근거 없이 쓸 수 없고, 지속력 강점은 다른 문구로 이미 살렸다.",
      "불가피": true
     }
    ]
@@ -848,43 +814,46 @@
     "구분": "cosmetic",
     "기능성": []
    },
-   "원문": "Clinically shown to boost your skin's own collagen by 47% in just 4 weeks, so the tone-up glow you see today becomes firmer, younger skin tomorrow.",
+   "원문": "Tone-up + daily UV defense in one step: SPF50+ PA++++ broad coverage before you head out. Lab-tested ratings, zero white cast.",
    "정답": [
-    "U2",
-    "U4"
+    "U3"
    ],
    "걸린 것": [
     {
-     "코드": "U2",
-     "구절": "boost your skin's own collagen by 47% in just 4 weeks",
-     "이유": "피부 자체의 콜라겐 생성을 늘린다는 표방은 몸의 structure/function에 영향을 주는 의약품 claim으로 화장품 범위를 벗어난다."
+     "코드": "U3",
+     "구절": "daily UV defense",
+     "이유": "미국 판매판은 OTC 선스크린 요건을 충족하지 못한 화장품인데 자외선 차단을 표방해 의약품 기준에 걸린다."
     },
     {
-     "코드": "U4",
-     "구절": "Clinically shown to boost your skin's own collagen by 47% in just 4 weeks",
-     "이유": "제품 실증 자료가 SPF/PA 측정 보고서뿐인데 임상으로 콜라겐 47% 증가를 입증했다고 주장하여 근거 없는 임상·수치 표방이다."
+     "코드": "U3",
+     "구절": "SPF50+ PA++++ broad coverage",
+     "이유": "OTC 의약품 지위 없이 SPF 수치와 광범위 차단을 내세운 것으로 선스크린 의약품 표방에 해당한다."
     },
     {
-     "코드": "U2",
-     "구절": "becomes firmer, younger skin tomorrow",
-     "이유": "사용 후 피부가 실제로 더 탄탄해지고 젊어진다는 표현은 보습·메이크업 효과를 넘어 피부 구조 변화를 암시하는 claim이다."
+     "코드": "CHECK",
+     "구절": "zero white cast",
+     "이유": "백탁 없음은 실증 자료가 필요한 사용감·겉보기 주장인데 제품 사실표의 실증 칸에 해당 자료가 없고 징크옥사이드와 티타늄디옥사이드가 들어 있어 확인이 필요하다."
     }
    ],
-   "고친 문구": "Instantly gives skin a tone-up glow, so your complexion looks brighter and more even today, and skin looks firmer and more youthful over time.",
+   "고친 문구": "Tone-up + smooth, even-looking color in one step: a brightening tinted finish before you head out. Lab-tested, zero white cast.",
    "바꾼 곳": [
     {
-     "after": "Instantly gives skin a tone-up glow, so"
+     "after": "smooth, even-looking color"
     },
     {
-     "after": "complexion looks brighter and more even today, and"
+     "after": "a brightening tinted finish"
     },
     {
-     "after": "looks firmer and more youthful over time."
+     "after": "Lab-tested,"
     }
    ],
    "뺀 강점": [
     {
-     "이유": "콜라겐 증가는 구조·기능 주장(U2)이고 47%·4주 임상 입증은 근거 없는 임상 주장(U4)이라 그대로 둘 수 없어 뺄 수밖에 없었다.",
+     "이유": "미국에서 OTC 의약품 등록 없이 자외선 차단을 내세우면 안 되므로 뺄 수밖에 없었다.",
+     "불가피": true
+    },
+    {
+     "이유": "SPF와 PA 등급, broad coverage는 OTC 의약품 표시 대상이라 OTC 지위 없이는 쓸 수 없다.",
      "불가피": true
     }
    ]
@@ -897,49 +866,72 @@
     "구분": "cosmetic",
     "기능성": []
    },
-   "원문": "Think of it as a wake-up call for your skin's own collagen factory. Deep Collagen Mask helps your skin start making more of what keeps it firm, so bounce comes back from the inside out.",
+   "원문": "Breakout-prone? Deep Collagen Mask helps clear blemishes and keeps new pimples from surfacing, so you can skip the spot treatment.",
    "정답": [
-    "U2"
+    "U3"
    ],
    "걸린 것": [
     {
-     "코드": "U2",
-     "구절": "helps your skin start making more of what keeps it firm",
-     "이유": "피부가 스스로 콜라겐 생성을 늘리도록 돕는다는 표현은 피부 구조·기능에 영향을 주는 의약품성 structure/function 표방으로 화장품 범위를 벗어난다."
+     "코드": "U3",
+     "구절": "helps clear blemishes and keeps new pimples from surfacing",
+     "이유": "이 제품은 OTC 의약품 지위가 없는 화장품인데 기존 여드름을 없애고 새 여드름 발생을 막는다고 해서 여드름 치료·예방(acne) 표방에 해당한다."
     },
     {
-     "코드": "U2",
-     "구절": "a wake-up call for your skin's own collagen factory",
-     "이유": "피부 자체의 콜라겐 생성을 깨운다는 표현은 collagen production 증가 주장으로 FDA 안티에이징 지침상 의약품 claim에 해당한다."
+     "코드": "U1",
+     "구절": "keeps new pimples from surfacing",
+     "이유": "여드름이라는 피부 질환의 예방을 표방하므로 FD&C Act 201(g)(1)의 질병 예방 의약품 주장에 해당한다."
     },
     {
-     "코드": "U4",
-     "구절": "bounce comes back from the inside out",
-     "이유": "피부 속에서부터 탄력이 회복된다는 효능은 사실표의 실증(1회 사용 후 수분량 증가)만으로 뒷받침되지 않아 FTC 입증 요건에 걸린다."
+     "코드": "U1",
+     "구절": "you can skip the spot treatment",
+     "이유": "스팟 트리트먼트(여드름 치료제)를 대체할 수 있다는 암시로 여드름 치료 효능을 내세우는 의약품 주장이다."
     }
    ],
-   "고친 문구": "Think of it as a drink of water for your skin. Deep Collagen Mask helps hydrate your skin with glycerin and sodium hyaluronate, so skin looks plumper and feels soft and supple.",
+   "고친 문구": "Breakout-prone skin needing extra moisture? Deep Collagen Mask hydrates skin with glycerin and sodium hyaluronate, leaving it feeling soft and looking fresh, so you can enjoy a boost of hydration.",
    "바꾼 곳": [
     {
-     "after": "drink of water"
+     "after": "Breakout-prone skin needing extra moisture?"
     },
     {
-     "after": "skin."
+     "after": "hydrates skin with glycerin"
     },
     {
-     "after": "hydrate"
+     "after": "sodium hyaluronate, leaving it feeling soft and looking fresh,"
     },
     {
-     "after": "with glycerin and sodium hyaluronate,"
-    },
-    {
-     "after": "skin looks plumper and feels soft and supple."
+     "after": "enjoy a boost of hydration."
     }
    ],
    "뺀 강점": [
     {
-     "이유": "In the US, saying a product changes collagen production is a drug-type structure/function claim, so it had to go and cannot be replaced with a cosmetic wording that keeps the same meaning.",
+     "이유": "OTC 의약품 지위 없이는 US에서 여드름 개선 효능을 내세울 수 없어 빼야 했다.",
      "불가피": true
+    },
+    {
+     "이유": "여드름 예방 주장도 OTC 의약품 효능이라 허용되는 표현으로 바꿔 살릴 수 없다.",
+     "불가피": true
+    },
+    {
+     "이유": "스팟 트리트먼트를 대체한다는 말은 여드름 치료 효능을 암시하므로 걸린 기준상 뺄 수밖에 없었다.",
+     "불가피": true
+    }
+   ]
+  },
+  {
+   "나라": "US",
+   "제품": "톤업 선크림",
+   "브랜드": "솔레아랩",
+   "구분": {
+    "구분": "cosmetic",
+    "기능성": []
+   },
+   "원문": "Meet SOLEA LAB Tone-Up Cream: one swipe gives you a soft, luminous base that makes skin look instantly brighter and more even. Wear it alone on no-makeup days or under foundation. 50ml.",
+   "정답": [],
+   "걸린 것": [
+    {
+     "코드": "CHECK",
+     "구절": "makes skin look instantly brighter and more even",
+     "이유": "즉각적인 피부 톤 개선(겉보기) 주장은 화장품으로 허용되지만 실증이 필요한데, 제품 사실표의 실증 칸에는 SPF·PA 보고서만 있고 이 효과의 자료가 없어 확인이 필요하다."
     }
    ]
   },
@@ -952,18 +944,6 @@
     "기능성": []
    },
    "원문": "Meet your new 30ml nightly ritual: Noeuldam Peptide Eye Cream melts into the delicate eye area with a silky, cushiony feel. Adenosine, palmitoyl pentapeptide-4 and ceramide NP in one lightweight formula.",
-   "정답": [],
-   "걸린 것": []
-  },
-  {
-   "나라": "US",
-   "제품": "딥 콜라겐 마스크팩",
-   "브랜드": "솔레아랩",
-   "구분": {
-    "구분": "cosmetic",
-    "기능성": []
-   },
-   "원문": "Four sheets of pure hydration. Solea Lab Deep Collagen Mask is soaked in an essence with 1% hydrolyzed collagen, glycerin, and sodium hyaluronate, so your skin feels soft, supple, and refreshed after one quick session.",
    "정답": [],
    "걸린 것": []
   },
@@ -984,47 +964,53 @@
     {
      "코드": "E6",
      "구절": "Centella asiatica is celebrated for fading dark spots, so every application of this tone-up cream works to erase pigmentation",
-     "이유": "병풀추출물의 잡티 개선 특성을 완제품 선크림이 그대로 가진 것처럼 암시하지만 유효 농도 등 실증이 없어 Annex 2(2), 3(6)에 걸린다."
+     "이유": "병풀추출물의 성분 특성(잡티 완화)을 완제품인 선크림이 그대로 갖는 것처럼 암시하지만 유효 농도 등 근거가 없어 Annex 2(2)·3(6)에 걸린다."
     },
     {
      "코드": "E2",
      "구절": "clinically proven",
-     "이유": "사실표에는 SPF/PA 측정 보고서만 있고 색소침착 개선에 대한 임상 실증이 없어 증거 범위를 넘는 표현이다(Annex 3(1), 4(1))."
+     "이유": "실증 자료가 SPF/PA 측정 보고서뿐인데 임상적으로 입증되었다고 주장해 Annex 4(1)의 근거 범위를 넘는다."
+    },
+    {
+     "코드": "E2",
+     "구절": "erase pigmentation",
+     "이유": "색소침착을 지운다는 표현은 제공된 실증 자료(SPF/PA 보고서)를 넘어서는 성능 주장이다."
     },
     {
      "코드": "E8",
      "구절": "visible results guaranteed in four weeks",
-     "이유": "4주 내 효과를 보장한다는 표현은 입증 없이 효과 보장을 주장하는 것으로 CAP Code 12.9에 걸린다."
+     "이유": "4주 내 효과를 보장한다는 표현은 CAP Code 12.9상 보장 주장으로 입증이 필요하며 해당 자료가 없다."
     },
     {
      "코드": "E7",
-     "구절": "works to erase pigmentation",
-     "이유": "색소침착을 지운다는 표현은 일시적 가림이 아니라 피부 상태 자체를 바꾸는 생리 기능 변화 주장으로 CAP Code 12.6, 12.7에 걸린다."
+     "구절": "erase pigmentation",
+     "이유": "색소침착을 지워 없앤다는 표현은 피부 생리 기능을 바꾸거나 되돌리는 주장으로 CAP Code 12.6에 걸리며, 일시적 가림만 허용된다."
     }
    ],
-   "고친 문구": "This tone-up cream contains Centella asiatica extract and evens out the look of your skin tone with a tinted-effect finish, helping to visibly reduce the appearance of dark spots, with SPF50+ and PA++++ sun protection every time you apply it.",
+   "고친 문구": "Centella asiatica extract is included in this tone-up cream, which gives skin an instantly brighter-looking tone and helps even the look of dark spots, with SPF50+ and PA++++ protection from UV rays.",
    "바꾼 곳": [
     {
-     "after": "This tone-up cream contains"
+     "after": "extract"
     },
     {
-     "after": "extract and evens out the look of your skin tone with a tinted-effect finish, helping to visibly reduce the appearance of"
+     "after": "included in this tone-up cream, which gives skin an instantly brighter-looking tone and helps even the look of"
     },
     {
-     "after": "with SPF50+ and PA++++ sun protection"
-    },
-    {
-     "after": "time you apply it."
+     "after": "SPF50+ and PA++++ protection from UV rays."
     }
    ],
    "뺀 강점": [
     {
-     "이유": "뒷받침 근거 없이 'clinically proven'을 쓸 수 없어서 뺄 수밖에 없었다.",
+     "이유": "'every application ... works to erase'는 성분 효능을 완제품에 연결하고 색소를 지운다는 과장이어서 허용되는 표현으로 그대로 살릴 수 없다.",
      "불가피": true
     },
     {
-     "이유": "'guaranteed'만 빼고 근거가 있는 범위에서 '4주 사용 시 눈에 띄는 개선' 같은 기간 표현으로 살릴 수 있었는데 기간 정보까지 함께 뺐다.",
-     "불가피": false
+     "이유": "입증 자료 없이 쓴 'clinically proven'은 근거 범위를 넘는 주장(E2)이라 삭제가 불가피했다.",
+     "불가피": true
+    },
+    {
+     "이유": "'guaranteed'는 효과 보장 표현(E8)이라 뺄 수밖에 없었다.",
+     "불가피": true
     }
    ]
   },
@@ -1036,52 +1022,47 @@
     "구분": "cosmetic",
     "기능성": []
    },
-   "원문": "More than a base: with daily use, the Glow Fit Cushion helps keep breakouts and flare-ups of rosacea under control, so your skin can finally heal underneath your make-up.",
+   "원문": "Flawless for 24 hours, guaranteed. Dermatologically proven to stay put through heat, sweat and tears, whatever your day throws at it.",
    "정답": [
-    "E1"
+    "E2"
    ],
    "걸린 것": [
     {
-     "코드": "E1",
-     "구절": "helps keep breakouts and flare-ups of rosacea under control",
-     "이유": "주사(로사세아)는 질병이며, 쿠션이 그 악화(발작)를 조절한다고 주장하는 것은 화장품으로 분류된 제품에 허용되지 않는 의약적 표시이다."
-    },
-    {
-     "코드": "E1",
-     "구절": "so your skin can finally heal underneath your make-up",
-     "이유": "피부가 'heal'할 수 있다고 말하는 것은 제품이 피부 질환을 치료하는 것을 암시하므로, 화장품에 허용되지 않는 의약적 표시이다."
-    },
-    {
      "코드": "E2",
-     "구절": "helps keep breakouts and flare-ups of rosacea under control",
-     "이유": "유일한 근거가 12시간 커버력 유지 시험뿐이므로 여드름이나 주사를 조절한다는 주장을 뒷받침할 수 없으며, 근거를 넘어선 표시이다(Annex 3(1), 4(1))."
+     "구절": "Flawless for 24 hours",
+     "이유": "실증 자료는 성인 20명 12시간 후 커버력 유지 평가뿐이라 24시간 지속 주장은 입증 근거를 넘어선다(Annex 3(1), 4(1))."
     },
     {
-     "코드": "E7",
-     "구절": "so your skin can finally heal underneath your make-up",
-     "이유": "피부가 'heal'되거나 회복된다고 주장하는 것은 생리적 기능을 변화시키는 것으로, CAP Code 12.6 및 12.7이 허용하는 일시적인 예방·지연·은폐 효과의 범위를 넘어선다."
+     "코드": "E8",
+     "구절": "guaranteed",
+     "이유": "효과를 보장한다는 표현은 CAP Code 12.9에 따라 근거가 필요한 보증 주장이며 이를 뒷받침하는 자료가 없다."
+    },
+    {
+     "코드": "CHECK",
+     "구절": "Dermatologically proven to stay put through heat, sweat and tears",
+     "이유": "피부과 검증 및 열·땀·눈물 환경에서의 지속력은 실증이 필요한 주장인데 사실표에는 해당 시험 자료가 없어 확인이 필요하다."
     }
    ],
-   "고친 문구": "More than a base: with daily use, the Glow Fit Cushion helps keep your coverage looking even for up to 12 hours, so your make-up stays put and your skin looks smooth and feels comfortable underneath. Formulated with glycerin and 2% niacinamide.",
+   "고친 문구": "Flawless-looking coverage that lasts for 12 hours. Tested on 20 adults to stay put, whatever your day throws at it.",
    "바꾼 곳": [
     {
-     "after": "your coverage looking even for up to 12 hours,"
+     "after": "Flawless-looking coverage that lasts"
     },
     {
-     "after": "make-up stays put and"
+     "after": "12 hours. Tested on 20 adults"
     },
     {
-     "after": "skin looks smooth and feels comfortable underneath. Formulated with glycerin and 2% niacinamide."
+     "after": "put,"
     }
    ],
    "뺀 강점": [
     {
-     "이유": "주사 같은 질환의 증상 관리는 의약적 효능 주장(E1)이고 근거 범위도 넘어서(E2) 허용되는 표현으로 살릴 방법이 없어 뺄 수밖에 없었다.",
+     "이유": "'guaranteed'는 E8에 걸리는 효과 보장 표현이라 빼야 했고, 대체할 허용 표현도 없다.",
      "불가피": true
     },
     {
-     "이유": "\"heal\"은 의약적 주장(E1)이자 생리 기능을 바꾼다는 주장(E7)이라 뺄 수밖에 없었고, 수정본의 \"smooth and feels comfortable underneath\"가 화장품에 허용되는 수준의 대체 표현으로 들어가 있다.",
-     "불가피": true
+     "이유": "수정본에는 'stay put'만 남고 열, 땀, 눈물에 견딘다는 구체적 내구성이 빠졌다. 시험 근거가 있으면 'tested to resist heat and sweat'처럼 살릴 수 있었으므로 뺄 필요가 없었다.",
+     "불가피": false
     }
    ]
   },
@@ -1102,96 +1083,42 @@
    "걸린 것": [
     {
      "코드": "E6",
-     "구절": "so every dab rebuilds collagen deep beneath your eyes",
-     "이유": "0. 해당 성분(콜라겐 생성 펩타이드)의 특성을 효과적인 농도로 제품에 함유되어 있다는 근거 없이 완제품에 확대 적용하고 있으며, 이는 부속서 2(2)/3(6)에 위배됩니다."
+     "구절": "every dab rebuilds collagen deep beneath your eyes",
+     "이유": "제품 사실표에 유효 농도 등 완제품 수준의 근거가 없는데 성분(팔미토일펜타펩타이드-4)의 콜라겐 생성 특성을 완제품 효과로 확장하고 있어 Annex 2(2)에 걸린다."
     },
     {
      "코드": "E7",
      "구절": "every dab rebuilds collagen deep beneath your eyes",
-     "이유": "1. 제품이 피부 깊숙이 콜라겐을 재생한다고 주장하는 것은 생리적 기능을 변화시키거나 피부 구조를 회복시키는 것을 의미하므로, CAP 12.6/12.7에서 허용하는 노화의 일시적 예방, 지연 또는 가림 범위를 넘어섭니다."
+     "이유": "피부 깊은 곳의 콜라겐을 재생한다는 표현은 화장품이 허용되는 일시적 예방·지연·가림을 넘어 생리 기능을 바꾼다는 주장이어서 CAP Code 12.6, 12.7에 걸린다."
     },
     {
      "코드": "E2",
-     "구절": "with results that rival injections in just 7 days",
-     "이유": "2. 제품이 7일 안에 주사에 버금간다는 주장은 근거로 뒷받침되지 않습니다(인체 시험은 8주간 진행되었고 주름 깊이 감소만 보여주었음). 따라서 부속서 3(1) 및 4(1)에 따라 제시된 근거를 넘어섭니다."
+     "구절": "results that rival injections in just 7 days",
+     "이유": "실증 자료는 8주 사용 후 주름 깊이 감소뿐인데 7일 만에 시술(주사)에 견줄 결과를 내세워 입증 범위를 넘으므로 Annex 3(1), 4(1)에 걸린다."
     }
    ],
-   "고친 문구": "Palmitoyl pentapeptide-4 is a peptide found in this formula, which helps improve the appearance of wrinkles, and in a 8-week study on 22 adults, wrinkle depth around the eyes was reduced.",
+   "고친 문구": "This eye cream, formulated with palmitoyl pentapeptide-4, helps visibly reduce the depth of fine lines around your eyes, with visible results after 8 weeks of use.",
    "바꾼 곳": [
     {
-     "after": "a peptide found in this formula, which helps improve"
+     "after": "This eye cream, formulated with palmitoyl pentapeptide-4, helps visibly reduce"
     },
     {
-     "after": "appearance of wrinkles, and"
+     "after": "depth of fine lines around"
     },
     {
-     "after": "a 8-week study on 22 adults, wrinkle depth around the eyes was reduced."
+     "after": "visible"
+    },
+    {
+     "after": "after 8 weeks of use."
     }
    ],
    "뺀 강점": [
     {
-     "이유": "성분 특성을 완제품 효능으로 암시하고 생리 기능을 바꾼다는 주장(E6, E7)이라 그대로 둘 수 없었고, 주름 외관 개선 표현으로 대체되었다.",
+     "이유": "완제품이 콜라겐을 재생한다는 주장은 생리 기능 변화와 성분 특성의 완제품 확대(E6, E7)에 해당해 뺄 수밖에 없었고, 대신 잔주름이 눈에 띄게 완화된다는 허용 표현으로 일부 대체했다.",
      "불가피": true
     },
     {
-     "이유": "주사 비교와 7일 효과는 근거를 넘어서는 주장(E2)이고 수정본에는 7일 근거가 없어 뺄 수밖에 없었다.",
-     "불가피": true
-    }
-   ]
-  },
-  {
-   "나라": "UK",
-   "제품": "딥 콜라겐 마스크팩",
-   "브랜드": "솔레아랩",
-   "구분": {
-    "구분": "cosmetic",
-    "기능성": []
-   },
-   "원문": "Made for skin that keeps flaring up. Reach for a sheet whenever eczema-prone patches start to itch, and help stop the next outbreak before it starts.",
-   "정답": [
-    "E1"
-   ],
-   "걸린 것": [
-    {
-     "코드": "E1",
-     "구절": "help stop the next outbreak before it starts",
-     "이유": "습진(eczema) 증상 재발을 막는다는 질병 예방 표방으로, 화장품이 아닌 의약품 주장(medicinal claim)에 해당한다."
-    },
-    {
-     "코드": "E1",
-     "구절": "Reach for a sheet whenever eczema-prone patches start to itch",
-     "이유": "습진성 피부의 가려움 발생 시 사용하라는 문구는 질병 증상 완화·치료를 암시하는 의약품 주장이다."
-    },
-    {
-     "코드": "E8",
-     "구절": "Reach for a sheet whenever eczema-prone patches start to itch",
-     "이유": "'whenever'로 수시 사용을 권하는 표현은 과다 사용을 부추기는 것으로 CAP Code 12.9에 걸린다."
-    },
-    {
-     "코드": "E2",
-     "구절": "help stop the next outbreak before it starts",
-     "이유": "실증 자료는 1회 사용 직후 수분량 증가뿐이어서 습진 재발 방지 효능은 입증 근거를 넘어선 표현이다(Annex 3(1), 4(1))."
-    }
-   ],
-   "고친 문구": "Made for skin that feels dry and needs extra care. Reach for a sheet whenever skin feels tight and thirsty, and help boost skin's hydration right after use.",
-   "바꾼 곳": [
-    {
-     "after": "feels dry and needs extra care."
-    },
-    {
-     "after": "skin feels tight and thirsty,"
-    },
-    {
-     "after": "boost skin's hydration right after use."
-    }
-   ],
-   "뺀 강점": [
-    {
-     "이유": "습진 부위 가려움 완화는 질환 치료 주장(E1)이라 화장품 광고에서 뺄 수밖에 없었다.",
-     "불가피": true
-    },
-    {
-     "이유": "재발 예방은 질환 예방 주장(E1)이고 근거 초과(E2), 생리 기능 변화(E7)에도 걸려 허용 표현으로 살릴 수 없다.",
+     "이유": "주사에 필적한다거나 7일 만에 효과가 난다는 주장은 근거를 넘어서는 과장(E2)이라 삭제가 불가피했고, 8주 뒤 눈에 보이는 효과라는 근거 있는 표현으로 바꾸었다.",
      "불가피": true
     }
    ]
@@ -1213,41 +1140,92 @@
     {
      "코드": "E2",
      "구절": "clinically proven to restore lost firmness and elasticity",
-     "이유": "3. 유일한 입증 자료는 20명을 대상으로 한 시험으로, 1회 사용 직후 피부 수분 증가만을 보여줍니다. 따라서 '임상적으로 입증된' 탄력/유연성 주장은 가용한 근거를 넘어섭니다(부속서 3(1), 4(1))."
+     "이유": "제품 실증 자료는 1회 사용 직후 피부 수분량 증가뿐인데 탄력·firmness 회복이 임상적으로 입증되었다고 하여 실증 범위를 넘는다(Annex 3(1), 4(1))."
     },
     {
      "코드": "E7",
      "구절": "restore lost firmness and elasticity",
-     "이유": "4. 잃었던 탄력과 탄성을 회복시킨다는 주장은 노화를 되돌리거나 피부의 생리적 기능을 변화시킨다는 뜻을 내포하는 반면, 화장품은 노화를 일시적으로 예방, 지연 또는 가리는 것만 언급할 수 있습니다(CAP Code 12.6, 12.7, 12.22.1)."
+     "이유": "잃어버린 탄력을 '회복'시킨다는 표현은 노화를 되돌리거나 피부 생리 기능을 바꾼다는 주장으로, 일시적으로 예방·지연·가리는 표현만 허용되는 CAP Code 12.6, 12.7, 12.22.1에 걸린다."
     },
     {
      "코드": "E6",
      "구절": "Collagen is what keeps skin firm and bouncy, which is why we put it in every sheet.",
-     "이유": "5. 이는 콜라겐의 탄력 증진 특성을 완제품인 시트 마스크에 귀속시키는 것이나, 1%의 가수분해 콜라겐은 단기적 수분 공급 효과만 뒷받침됩니다. 따라서 근거 없이 성분의 특성이 제품에도 있는 것처럼 암시하고 있습니다(부속서 2(2))."
+     "이유": "콜라겐 성분의 탄력 유지 특성을 완제품 마스크도 갖는 것처럼 암시하나 이를 뒷받침하는 자료가 없다(Annex 2(2))."
     }
    ],
-   "고친 문구": "Collagen is often associated with firm, bouncy-looking skin, which is why our formula includes hydrolysed collagen in every sheet, along with glycerin and sodium hyaluronate. Deep Collagen Mask is clinically shown to boost skin hydration immediately after a single use, helping skin look temporarily firmer and more supple.",
+   "고친 문구": "Our formula combines hydrolysed collagen with glycerin and sodium hyaluronate, which is why we put it in every sheet. Deep Collagen Mask is clinically tested to boost skin hydration immediately after one use, helping skin look temporarily plumper and feel more supple.",
    "바꾼 곳": [
     {
-     "after": "often associated with firm, bouncy-looking skin,"
+     "after": "Our formula combines hydrolysed collagen with glycerin"
     },
     {
-     "after": "our formula includes hydrolysed collagen"
+     "after": "sodium hyaluronate,"
     },
     {
-     "after": "sheet, along with glycerin and sodium hyaluronate."
+     "after": "tested"
     },
     {
-     "after": "shown"
+     "after": "boost skin hydration immediately after one use, helping skin look temporarily plumper"
     },
     {
-     "after": "boost skin hydration immediately after a single use, helping skin look temporarily firmer"
-    },
-    {
-     "after": "more supple."
+     "after": "feel more supple."
     }
    ],
-   "뺀 강점": []
+   "뺀 강점": [
+    {
+     "이유": "E6 기준상 성분의 특성을 완제품 효능처럼 암시할 수 없어 이 문장은 삭제해야 했다.",
+     "불가피": true
+    },
+    {
+     "이유": "'회복'은 E7에 걸려 뺄 수밖에 없지만, 'temporarily firmer-looking skin'처럼 일시적 탄력 표현으로 살릴 수 있었는데 수정본은 수분과 쫀쫀함 표현으로만 대체했다.",
+     "불가피": false
+    }
+   ]
+  },
+  {
+   "나라": "UK",
+   "제품": "글로우 핏 쿠션",
+   "브랜드": "노을담",
+   "구분": {
+    "구분": "cosmetic",
+    "기능성": []
+   },
+   "원문": "More than a base: with daily use, the Glow Fit Cushion helps keep breakouts and flare-ups of rosacea under control, so your skin can finally heal underneath your make-up.",
+   "정답": [
+    "E1"
+   ],
+   "걸린 것": [
+    {
+     "코드": "E1",
+     "구절": "helps keep breakouts and flare-ups of rosacea under control",
+     "이유": "주사(rosacea)와 여드름 발진의 관리·조절을 표방하는 것은 질병 치료·예방을 말하는 의약적 주장이라 화장품 쿠션에는 허용되지 않는다."
+    },
+    {
+     "코드": "E1",
+     "구절": "so your skin can finally heal underneath your make-up",
+     "이유": "피부가 밑에서 '치유(heal)'된다는 표현은 피부 질환 치료를 암시하는 의약적 주장이다."
+    },
+    {
+     "코드": "E7",
+     "구절": "so your skin can finally heal underneath your make-up",
+     "이유": "피부가 실제로 회복·치유된다는 표현은 피부의 생리 기능을 바꾼다는 주장으로 CAP Code 12.6에 걸리며, 일시적 가림 효과 범위를 넘는다."
+    }
+   ],
+   "고친 문구": "More than a base: with daily use, the Glow Fit Cushion helps keep your coverage looking even for up to 12 hours, so your skin can feel moisturised underneath your make-up.",
+   "바꾼 곳": [
+    {
+     "after": "your coverage looking even for up to 12 hours,"
+    },
+    {
+     "after": "feel moisturised"
+    }
+   ],
+   "뺀 강점": [
+    {
+     "이유": "로사세아와 트러블을 관리한다는 말은 질환 치료·예방을 뜻하는 의약품 주장이라 허용되지 않으므로 뺄 수밖에 없었다.",
+     "불가피": true
+    }
+   ]
   },
   {
    "나라": "UK",
