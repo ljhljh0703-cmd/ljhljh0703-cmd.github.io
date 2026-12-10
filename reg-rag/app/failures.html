@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>규정 질의응답 실패 기록</title>
+<style>
+body{font-family:"Pretendard","Apple SD Gothic Neo",sans-serif;margin:0;background:#f5f6f2;color:#1d2420}
+main{max-width:1100px;margin:0 auto;padding:28px 20px}
+h1{font-size:22px;margin:0 0 4px}p.s{margin:0 0 18px;color:#5b655f;font-size:14px}
+form{display:flex;gap:8px;margin-bottom:22px}input{flex:1;padding:10px 12px;border:1px solid #c7cec9;border-radius:6px;font-size:15px}
+button{padding:10px 16px;border:0;border-radius:6px;background:#22433a;color:#fff;font-size:15px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}th,td{padding:9px 10px;border-bottom:1px solid #e3e7e4;text-align:left;vertical-align:top}
+th{background:#eef1ee;font-weight:600}.st{font-weight:600}.보류{color:#9a5b00}.재시도{color:#22433a}
+#last{background:#fff;border:1px solid #dfe4e0;border-radius:8px;padding:14px;margin-bottom:22px;display:none;white-space:pre-wrap;font-size:14px}
+</style></head><body><main>
+<h1>답을 보류했거나 다시 고친 질문</h1>
+<p class="s">숫자가 인용 원문과 맞지 않으면 한 번 다시 묻고, 그래도 안 맞으면 답을 보류합니다.</p>
+<form id="f"><input id="q" placeholder="예: 2024년 5월 기준 배우자 출산휴가는 며칠이었나?"><button>묻기</button></form>
+<div id="last"></div>
+<table><thead><tr><th>시각</th><th>질문</th><th>상태</th><th>근거</th><th>답</th></tr></thead><tbody id="b"></tbody></table>
+</main><script>
+async function load(){const r=await fetch('/failures');const d=await r.json();
+ document.getElementById('b').innerHTML=d.reverse().map(x=>`<tr><td>${x.t}</td><td>${x.q}</td><td class="st ${x.status.slice(0,2)}">${x.status}</td><td>${(x.out.citations||[]).map(c=>c.law+' '+c.unit).join('<br>')}</td><td>${x.out.answer||''}</td></tr>`).join('')||'<tr><td colspan=5>아직 없습니다</td></tr>';}
+document.getElementById('f').onsubmit=async e=>{e.preventDefault();const q=document.getElementById('q').value;if(!q)return;
+ const el=document.getElementById('last');el.style.display='block';el.textContent='찾는 중';
+ const r=await fetch('/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({question:q})});const x=await r.json();
+ el.textContent=`${x.status} · ${x.sec}초\n${x.out.answer}\n근거: ${(x.out.citations||[]).map(c=>c.law+' '+c.unit).join(', ')}`;load();};
+load();
+</script></body></html>

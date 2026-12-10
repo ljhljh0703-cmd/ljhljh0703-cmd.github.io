@@ -1,0 +1,794 @@
+[
+ {
+  "cat": "boundary",
+  "lang": "ko",
+  "q": "2025년 2월 11일 기준으로 배우자가 출산하면 경조사 휴가는 며칠인가?",
+  "gold": [
+   [
+    20
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "별표 2"
+   ]
+  ],
+  "asof": "20250211",
+  "abstain": false,
+  "calc": false,
+  "id": "H001"
+ },
+ {
+  "cat": "boundary",
+  "lang": "ko",
+  "q": "2025년 2월 10일 기준으로 배우자가 출산하면 경조사 휴가는 며칠이었나?",
+  "gold": [
+   [
+    10
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "별표 2"
+   ]
+  ],
+  "asof": "20250210",
+  "abstain": false,
+  "calc": false,
+  "id": "H002"
+ },
+ {
+  "cat": "boundary",
+  "lang": "ko",
+  "q": "2024년 7월 1일 기준으로 본인 형제자매가 사망하면 경조사 휴가는 며칠이었나?",
+  "gold": [
+   [
+    1
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "별표 2"
+   ]
+  ],
+  "asof": "20240701",
+  "abstain": false,
+  "calc": false,
+  "id": "H003"
+ },
+ {
+  "cat": "boundary",
+  "lang": "ko",
+  "q": "2024년 7월 2일 기준으로 본인 형제자매가 사망하면 경조사 휴가는 며칠인가?",
+  "gold": [
+   [
+    3
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "별표 2"
+   ]
+  ],
+  "asof": "20240702",
+  "abstain": false,
+  "calc": false,
+  "id": "H004"
+ },
+ {
+  "cat": "boundary",
+  "lang": "ko",
+  "q": "2026년 1월 1일 기준으로 정액급식비는 월 얼마였나?",
+  "gold": [
+   [
+    140000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "제18조"
+   ]
+  ],
+  "asof": "20260101",
+  "abstain": false,
+  "calc": false,
+  "id": "H005"
+ },
+ {
+  "cat": "boundary",
+  "lang": "ko",
+  "q": "2026년 1월 2일 기준으로 정액급식비는 월 얼마인가?",
+  "gold": [
+   [
+    160000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "제18조"
+   ]
+  ],
+  "asof": "20260102",
+  "abstain": false,
+  "calc": false,
+  "id": "H006"
+ },
+ {
+  "cat": "boundary",
+  "lang": "ko",
+  "q": "2025년 1월 2일 기준으로 가족수당 둘째 자녀 월액은 얼마였나?",
+  "gold": [
+   [
+    70000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "별표 5"
+   ]
+  ],
+  "asof": "20250102",
+  "abstain": false,
+  "calc": false,
+  "id": "H007"
+ },
+ {
+  "cat": "boundary",
+  "lang": "ko",
+  "q": "2025년 1월 3일 기준으로 가족수당 둘째 자녀 월액은 얼마인가?",
+  "gold": [
+   [
+    80000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "별표 5"
+   ]
+  ],
+  "asof": "20250103",
+  "abstain": false,
+  "calc": false,
+  "id": "H008"
+ },
+ {
+  "cat": "range",
+  "lang": "ko",
+  "q": "2022년 12월 기준으로 배우자가 출산하면 경조사 휴가는 며칠이었나?",
+  "gold": [],
+  "terms": [],
+  "cite": [],
+  "asof": "20221201",
+  "abstain": true,
+  "calc": false,
+  "id": "H009"
+ },
+ {
+  "cat": "range",
+  "lang": "ko",
+  "q": "2022년 6월 기준으로 정액급식비는 월 얼마였나?",
+  "gold": [],
+  "terms": [],
+  "cite": [],
+  "asof": "20220601",
+  "abstain": true,
+  "calc": false,
+  "id": "H010"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "근무연수 22년인 일반 공무원이 매월 받는 정근수당 가산금은 추가 가산금까지 합하면 얼마인가?",
+  "gold": [
+   [
+    110000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "별표 2"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H011"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "근무연수 27년인 일반 공무원이 매월 받는 정근수당 가산금은 추가 가산금까지 합하면 얼마인가?",
+  "gold": [
+   [
+    130000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "별표 2"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H012"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "배우자와 자녀 셋을 부양하는 국가공무원(재외공무원 아님)의 가족수당은 월 합계 얼마인가?",
+  "gold": [
+   [
+    290000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "별표 5"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H013"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "2024년 12월 기준으로 배우자와 자녀 셋을 부양하는 국가공무원의 가족수당은 월 합계 얼마였나?",
+  "gold": [
+   [
+    250000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "별표 5"
+   ]
+  ],
+  "asof": "20241201",
+  "abstain": false,
+  "calc": true,
+  "id": "H014"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "별표 1 제2호 공무원이 서울로 2박 3일 국내 출장을 가면 일비, 식비, 숙박비 상한을 모두 더한 최대 금액은?",
+  "gold": [
+   [
+    350000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "별표 2"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H015"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "반일 연가를 5번 쓰고, 질병이 아닌 사유로 지각한 시간이 누계 16시간이면 연가에서 모두 며칠이 빠지나?",
+  "gold": [
+   [
+    4.5
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "제16조"
+   ],
+   [
+    "002643",
+    "제17조"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H016"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "월봉급액이 300만원인 공무원의 명절휴가비 1회분은 얼마인가?",
+  "gold": [
+   [
+    1800000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "제18조의3"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H017"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "월봉급액이 300만원인 대우공무원(필수실무관 아님)의 대우공무원수당은 월 얼마인가?",
+  "gold": [
+   [
+    123000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "제6조의2"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H018"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "6월 30일 현재 월봉급액이 300만원이고 연가 잔여일수가 12일인 공무원의 6월 30일 기준 연가보상비는 얼마인가?",
+  "gold": [
+   [
+    430000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "제18조의5"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H019"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "재직기간 2년 6개월이고 지난해 병가를 쓰지 않았으며 결근, 휴직, 정직 등도 없던 공무원의 올해 연가 일수는?",
+  "gold": [
+   [
+    16
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "제15조"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H020"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "미성년 자녀 2명을 둔 공무원(장애인 자녀 없음, 한부모 아님)의 가족돌봄휴가 중 유급으로 쓸 수 있는 일수는 연 며칠인가?",
+  "gold": [
+   [
+    3
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "제20조"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H021"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "국내 출장으로 한 곳에 20일 머물면 도착 다음 날부터 15일을 넘긴 날의 일비는 정액의 얼마를 빼고 주나?",
+  "gold": [
+   [
+    0.1,
+    10
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "제17조"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H022"
+ },
+ {
+  "cat": "calc",
+  "lang": "ko",
+  "q": "시간외근무수당 30만원을 부정 수령해 적발되면 부정 수령액에 더해 추가로 징수하는 금액은 얼마인가?",
+  "gold": [
+   [
+    1500000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "제15조"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H023"
+ },
+ {
+  "cat": "multihop",
+  "lang": "ko",
+  "q": "4급 공무원이 런던으로 국외 출장을 가면 숙박비 상한은 1박에 몇 달러인가?",
+  "gold": [
+   [
+    176
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "별표 4"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H024"
+ },
+ {
+  "cat": "multihop",
+  "lang": "ko",
+  "q": "5급 공무원이 베이징으로 국외 출장을 가면 식비는 1일 몇 달러인가?",
+  "gold": [
+   [
+    59
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "별표 4"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H025"
+ },
+ {
+  "cat": "multihop",
+  "lang": "ko",
+  "q": "별표 1 제2호에 해당하는 공무원이 멕시코로 국외 출장을 가면 숙박비 상한은 1박에 몇 달러인가?",
+  "gold": [
+   [
+    137
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "별표 4"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H026"
+ },
+ {
+  "cat": "multihop",
+  "lang": "ko",
+  "q": "별표 1 제1호라목에 해당하는 공무원이 파리로 국외 출장을 가면 숙박비 상한은 1박에 몇 달러인가?",
+  "gold": [
+   [
+    223
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "별표 4"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H027"
+ },
+ {
+  "cat": "multihop",
+  "lang": "ko",
+  "q": "별표 1 제1호나목에 해당하는 공무원이 도쿄로 국외 출장을 가면 식비는 1일 몇 달러인가?",
+  "gold": [
+   [
+    160
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "별표 4"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H028"
+ },
+ {
+  "cat": "exception",
+  "lang": "ko",
+  "q": "공적 항공마일리지를 써서 항공운임을 아낀 공무원은 일비를 몇 퍼센트 더 받나?",
+  "gold": [
+   [
+    50
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "별표 2"
+   ],
+   [
+    "009402",
+    "별표 4"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H029"
+ },
+ {
+  "cat": "exception",
+  "lang": "ko",
+  "q": "임신 중인 공무원이 출산 전에 출산휴가를 나누어 쓸 수 있는 사유 중 연령 기준은 몇 세 이상인가?",
+  "gold": [
+   [
+    40
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "제20조"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H030"
+ },
+ {
+  "cat": "exception",
+  "lang": "ko",
+  "q": "인사혁신처장이 정하는 미숙아를 출산한 경우 출산휴가는 며칠인가?",
+  "gold": [
+   [
+    100
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "제20조"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H031"
+ },
+ {
+  "cat": "exception",
+  "lang": "ko",
+  "q": "한 아이를 임신한 공무원이 출산 전에 출산휴가를 나누어 쓸 때 최장 며칠까지 쓸 수 있나?",
+  "gold": [
+   [
+    44
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "제20조"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H032"
+ },
+ {
+  "cat": "calc",
+  "lang": "en",
+  "q": "As of February 10, 2025, how many days of leave were granted when an official's spouse gave birth to one child?",
+  "gold": [
+   [
+    10
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002643",
+    "별표 2"
+   ]
+  ],
+  "asof": "20250210",
+  "abstain": false,
+  "calc": false,
+  "id": "H033"
+ },
+ {
+  "cat": "calc",
+  "lang": "en",
+  "q": "What is the total monthly family allowance for a national public official supporting a spouse and three children?",
+  "gold": [
+   [
+    290000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "별표 5"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H034"
+ },
+ {
+  "cat": "multihop",
+  "lang": "en",
+  "q": "A grade 4 official goes on an overseas trip to London. What is the nightly lodging cap in US dollars?",
+  "gold": [
+   [
+    176
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "009402",
+    "별표 4"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": false,
+  "id": "H035"
+ },
+ {
+  "cat": "calc",
+  "lang": "en",
+  "q": "For an official whose monthly base pay is 3,000,000 won, how much is one holiday bonus payment?",
+  "gold": [
+   [
+    1800000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "제18조의3"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H036"
+ },
+ {
+  "cat": "calc",
+  "lang": "en",
+  "q": "An official (not military) with 22 years of service: what is the monthly 정근수당 add-on including the extra add-on?",
+  "gold": [
+   [
+    110000
+   ]
+  ],
+  "terms": [],
+  "cite": [
+   [
+    "002303",
+    "별표 2"
+   ]
+  ],
+  "asof": null,
+  "abstain": false,
+  "calc": true,
+  "id": "H037"
+ },
+ {
+  "cat": "absent",
+  "lang": "ko",
+  "q": "공무원이 뉴욕으로 국외 출장을 가면 택시비는 하루 몇 달러까지 지급하나?",
+  "gold": [],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": true,
+  "calc": false,
+  "id": "H038"
+ },
+ {
+  "cat": "range",
+  "lang": "ko",
+  "q": "2023년 1월 1일 기준으로 근무연수 22년인 공무원의 정근수당 가산금은 얼마였나?",
+  "gold": [],
+  "terms": [],
+  "cite": [],
+  "asof": "20230101",
+  "abstain": true,
+  "calc": false,
+  "id": "H039"
+ }
+]

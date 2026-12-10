@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!-- 공무원 규정 질의응답 시연 화면: 단계별 정답률과 오답 유형, 질문별 답과 근거, 개정 이력 -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공무원 규정 질의응답</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&display=swap">
+<style>
+:root{
+  color-scheme: light dark;
+  --bg: light-dark(#f3f4f1, #121513);
+  --panel: light-dark(#ffffff, #1a1e1b);
+  --line: light-dark(#dcdfd9, #2f3530);
+  --ink: light-dark(#17201b, #e6ebe7);
+  --soft: light-dark(#5f6862, #9aa49d);
+  --sel: light-dark(#e7ebe6, #252b27);
+  --law: light-dark(#1e6a55, #79c9ae);
+  --lawbg: light-dark(#e4f0eb, #1c3229);
+  --bad: light-dark(#ad3b28, #f08f7c);
+  --badbg: light-dark(#f8e7e3, #3a221d);
+  --hold: light-dark(#8a6a12, #d9bb62);
+  --holdbg: light-dark(#f5efdc, #332c17);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;font-size:16px;line-height:1.6}
+header{display:flex;align-items:center;gap:24px;padding:14px 24px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:3;flex-wrap:wrap}
+header h1{font-size:17px;margin:0;font-weight:700}
+nav{display:flex;gap:4px}
+nav button{font:inherit;font-size:15px;border:0;background:none;color:var(--soft);padding:6px 12px;border-radius:6px;cursor:pointer}
+nav button[aria-selected=true]{color:var(--ink);background:var(--sel);font-weight:600}
+header .links{margin-left:auto;display:flex;gap:14px;font-size:14px}
+a{color:var(--law)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--law);outline-offset:2px}
+section{display:none}section.on{display:block}
+.page{max-width:1120px;margin:0 auto;padding:28px 24px 64px}
+h2{font-size:19px;margin:36px 0 10px}h2:first-child{margin-top:0}
+.src{color:var(--soft);font-size:14px;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);font-size:14.5px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{font-weight:600;color:var(--soft);font-size:13px;background:var(--sel)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{display:flex;align-items:center;gap:10px;min-width:180px}
+.bar i{display:block;height:10px;border-radius:2px;background:var(--law)}
+.bar b{font-weight:600;font-variant-numeric:tabular-nums;width:52px}
+.tag{display:inline-block;font-size:12.5px;padding:1px 7px;border-radius:4px;margin:1px 3px 1px 0;white-space:nowrap}
+.tag.e{background:var(--badbg);color:var(--bad)}.tag.h{background:var(--holdbg);color:var(--hold)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}.grid2>div{min-width:0}
+.fix{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin-bottom:10px}
+.fix h3{margin:0 0 4px;font-size:15.5px}.fix p{margin:0;font-size:14.5px}
+/* 질문별 */
+.wrap{display:grid;grid-template-columns:330px 1fr;min-height:calc(100vh - 58px)}
+aside{border-right:1px solid var(--line);background:var(--panel);position:sticky;top:58px;align-self:start;max-height:calc(100vh - 58px);overflow-y:auto}
+.filters{display:flex;flex-wrap:wrap;gap:4px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:none;color:var(--soft);padding:3px 9px;border-radius:14px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.row{display:block;width:100%;text-align:left;font:inherit;font-size:14px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);padding:9px 14px;cursor:pointer}
+.row[aria-current=true]{background:var(--sel)}
+.row .q{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dots{display:flex;gap:3px;margin-top:4px}
+.dot{width:9px;height:9px;border-radius:2px;background:var(--law)}
+.dot.x{background:var(--bad)}.dot.h{background:var(--hold)}.dot.n{background:var(--line)}
+.detail{padding:26px 30px 60px;max-width:900px}
+.qhead{font-size:20px;font-weight:600;margin:0 0 6px;line-height:1.45}
+.meta{color:var(--soft);font-size:14px;margin-bottom:20px}
+.steps{display:grid;gap:10px}
+.st{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--law);border-radius:6px;padding:12px 16px}
+.st.x{border-left-color:var(--bad)}.st.h{border-left-color:var(--hold)}
+.st header{all:unset;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.st .nm{font-weight:600;font-size:14.5px}
+.st .ans{font-family:"Noto Serif KR",serif;font-size:15px;margin:6px 0 4px}
+.st .kv{font-size:14px}
+.st .got{font-size:13px;color:var(--soft);margin-top:4px}
+.st .calc{font-size:13.5px;color:var(--soft)}
+/* 개정 이력 */
+.tl{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin-bottom:16px}
+.tl h3{margin:0 0 12px;font-size:16px}
+.axis{position:relative;height:46px;margin:0 8px}
+.axis .ln{position:absolute;left:0;right:0;top:14px;height:2px;background:var(--line)}
+.axis .tk{position:absolute;top:8px;width:2px;height:14px;background:var(--soft)}
+.axis .tk.c{background:var(--law);width:4px;top:5px;height:20px}
+.axis .yr{position:absolute;top:28px;font-size:12px;color:var(--soft);transform:translateX(-50%)}
+.chg{font-size:14.5px;margin:8px 0 0;padding-left:0;list-style:none}
+.chg li{padding:6px 0;border-top:1px solid var(--line)}
+.chg .d{font-variant-numeric:tabular-nums;color:var(--law);font-weight:600;margin-right:10px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:860px){
+  .tw table{min-width:720px}.tw table#tr,.tw table#to{min-width:420px}td:first-child{white-space:nowrap}
+  header{gap:10px;padding:12px 16px}header .links{margin-left:0}.page{padding:20px 16px 48px}
+  .wrap{grid-template-columns:1fr}aside{position:static;max-height:320px}
+  .grid2{grid-template-columns:1fr}.detail{padding:20px 16px}
+  td,th{padding:7px 6px}.bar{min-width:110px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>공무원 규정 질의응답</h1>
+  <nav role="tablist">
+    <button role="tab" data-t="m" aria-selected="true">측정</button>
+    <button role="tab" data-t="q" aria-selected="false">질문별</button>
+    <button role="tab" data-t="h" aria-selected="false">개정 이력</button>
+  </nav>
+  <div class="links"><a href="EVAL.md">측정 기록</a><a href="https://github.com/ljhljh0703-cmd/ljhljh0703-cmd.github.io/tree/main/reg-rag">코드</a></div>
+</header>
+
+<section id="m" class="on"><div class="page">
+  <h2>기본 세트 130문항</h2>
+  <p class="src">공무원 여비 규정, 국가공무원 복무규정, 공무원수당 등에 관한 규정. 2023년 이후 시행된 판 33개(국가법령정보 공동활용 API). 답 모델 Claude Haiku 5.5.</p>
+  <div class="tw"><table id="tm"></table></div>
+  <h2>어려운 세트 39문항</h2>
+  <p class="src">시행일 경계, 자료 범위 밖 날짜, 계산, 별표 두 개를 건너는 질문, 단서 조항, 영어.</p>
+  <div class="tw"><table id="th"></table></div>
+  <div class="grid2">
+    <div><h2>같은 설정 세 번</h2><div class="tw"><table id="tr"></table></div></div>
+    <div><h2>모델 바꾸기</h2><div class="tw"><table id="to"></table></div></div>
+  </div>
+  <h2>측정하며 고친 것</h2>
+  <div id="fixes"></div>
+</div></section>
+
+<section id="q"><div class="wrap">
+  <aside><div class="filters" id="flt"></div><div id="list"></div></aside>
+  <div class="detail" id="det"></div>
+</div></section>
+
+<section id="h"><div class="page" id="hist"></div></section>
+
+<script>
+const $=s=>document.querySelector(s);
+const ERR=["원문에 없는 숫자","옛 판 값","다른 조항 인용","지어냄","표나 조문 잘못 읽음","기타 오답"];
+const CAT={clause:"조문",table:"표",time:"시점",time_absent:"시점",confuse:"비슷한 조항",absent:"문서에 없음",boundary:"시행일 경계",range:"범위 밖 날짜",calc:"계산",multihop:"별표 건너기",exception:"단서 조항"};
+let D,sel=null,flt="전체";
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;measure();list();hist();});
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected",x===b));
+  document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===b.dataset.t));scrollTo(0,0);});
+function errTags(e,n){return Object.entries(e).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<span class="tag ${k==="답 보류"?"h":"e"}">${k} ${v}</span>`).join("")||"없음"}
+function stepTable(id,rows){
+  $(id).innerHTML=`<thead><tr><th>단계</th><th>정답</th><th>틀린 답, 보류</th><th class="n">출처 맞음</th><th class="n">응답 중간값</th><th class="n">문항당 비용</th></tr></thead><tbody>`+
+  rows.map(s=>`<tr><td><b>${s.step}</b> ${s.name}</td><td><div class="bar"><b>${s.ok}/${s.n}</b><i style="width:${Math.round(s.acc*120)}px"></i></div></td><td>${errTags(s.errs)}</td><td class="n">${s.cite_ok}/${s.answered}</td><td class="n">${s.p50}초</td><td class="n">$${(s.cost/s.n).toFixed(4)}</td></tr>`).join("")+"</tbody>";
+}
+function measure(){
+  stepTable("#tm",D.steps);stepTable("#th",D.hard);
+  $("#tr").innerHTML=`<thead><tr><th>어려운 세트</th><th class="n">1회</th><th class="n">2회</th><th class="n">3회</th></tr></thead><tbody>`+
+   Object.entries(D.repeat).map(([k,v])=>`<tr><td>${k}</td>${v.map(x=>`<td class="n">${x}/39</td>`).join("")}</tr>`).join("")+"</tbody>";
+  $("#to").innerHTML=`<thead><tr><th>실행</th><th class="n">정답</th><th class="n">문항당 비용</th><th class="n">응답 중간값</th></tr></thead><tbody>`+
+   D.models.map(m=>`<tr><td>${m.run.replace("_sonnet"," Sonnet 5.5").replace("_hard"," 어려운 세트").replace(/^(S\d) Sonnet 5.5$/,"$1 Sonnet 5.5 기본 세트")}</td><td class="n">${m.ok}/${m.n}</td><td class="n">$${(m.cost/m.n).toFixed(4)}</td><td class="n">${m.p50}초</td></tr>`).join("")+"</tbody>";
+  $("#fixes").innerHTML=D.fixes.map(f=>`<div class="fix"><h3>${f.t}</h3><p>${f.d}</p></div>`).join("");
+}
+function cls(r){if(!r)return"n";if(r.ok)return"";return r.abstain&&r.err==="답 보류"?"h":"x"}
+function list(){
+  const cats=["전체","어려운",...new Set(D.questions.map(q=>CAT[q.cat])),"영어"];
+  $("#flt").innerHTML=cats.map(c=>`<button aria-pressed="${c===flt}">${c}</button>`).join("");
+  $("#flt").querySelectorAll("button").forEach(b=>b.onclick=()=>{flt=b.textContent;list();});
+  const qs=D.questions.filter(q=>flt==="전체"||(flt==="어려운"&&q.set==="어려운")||(flt==="영어"&&q.lang==="en")||CAT[q.cat]===flt);
+  const steps=["S0","S1","S2","S3","S4","S5","S6"];
+  $("#list").innerHTML=qs.map(q=>`<button class="row" data-id="${q.id}" aria-current="${q.id===sel}"><span class="q">${q.q}</span><span class="dots">${steps.map(s=>`<i class="dot ${cls(q.runs[s])}" title="${s}"></i>`).join("")}</span></button>`).join("");
+  $("#list").querySelectorAll(".row").forEach(b=>b.onclick=()=>{sel=b.dataset.id;list();detail();});
+  if(!sel&&qs.length){sel=qs[0].id;list();detail();}
+}
+function detail(){
+  const q=D.questions.find(x=>x.id===sel);
+  const head=`<p class="qhead">${q.q}</p><div class="meta"><span>${q.id}</span>&emsp;<span>${CAT[q.cat]}</span>&emsp;<span>정답 ${q.abstain?"자료에 없음, 답 보류":q.gold.join(", ")}</span>${q.cite.length?"&emsp;<span>근거 "+q.cite.join(", ")+"</span>":""}</div>`;
+  const names=Object.fromEntries([...D.steps,...D.hard].map(s=>[s.step,s.name]));
+  $("#det").innerHTML=head+`<div class="steps">`+Object.entries(q.runs).map(([s,r])=>{
+    const c=cls(r);const st=r.ok?"맞음":(r.err||"틀림");
+    return `<div class="st ${c}"><header><span class="nm">${s} ${names[s]||""}</span><span class="tag ${c==="h"?"h":c==="x"?"e":""}">${st}</span>${r.note==="retry"?'<span class="tag h">숫자 대조 후 다시 답함</span>':""}${r.note==="held"?'<span class="tag h">숫자 대조로 보류</span>':""}</header>
+      <div class="ans">${esc(r.answer)}</div>${r.kv&&r.kv.length?`<div class="kv">핵심 값: ${r.kv.map(esc).join(", ")}</div>`:""}${r.calc?`<div class="calc">계산: ${esc(r.calc)}</div>`:""}
+      ${r.cites.length?`<div class="got">인용: ${r.cites.map(esc).join(", ")}</div>`:""}<div class="got">찾은 조각: ${r.got.map(esc).join(", ")}</div>${r.search_q?`<div class="got">찾기용 질문: ${esc(r.search_q)}</div>`:""}</div>`;}).join("")+`</div>`;
+}
+function esc(s){return String(s??"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"})[c])}
+function hist(){
+  const a=new Date("2023-01-01"),b=new Date("2026-12-31"),pos=d=>((new Date(d.slice(0,4)+"-"+d.slice(4,6)+"-"+d.slice(6))-a)/(b-a)*100).toFixed(2);
+  $("#hist").innerHTML=D.history.map(h=>`<div class="tl"><h3>${h.law}</h3><div class="axis"><div class="ln"></div>
+    ${["2023","2024","2025","2026"].map(y=>`<span class="yr" style="left:${pos(y+"0101")}%">${y}</span>`).join("")}
+    ${h.versions.map(v=>`<span class="tk ${h.changes.some(c=>c.date===v)?"c":""}" style="left:${pos(v)}%" title="${v}"></span>`).join("")}</div>
+    <ul class="chg">${h.changes.map(c=>`<li><span class="d">${c.date.slice(0,4)}.${+c.date.slice(4,6)}.${+c.date.slice(6)}</span>${c.text}</li>`).join("")}</ul></div>`).join("");
+}
+</script>
+</body>
+</html>

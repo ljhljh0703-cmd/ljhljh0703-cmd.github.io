@@ -1,0 +1,8 @@
+anthropic
+fastapi
+uvicorn
+sentence-transformers
+rank_bm25
+kiwipiepy
+numpy
+mcp>=2
