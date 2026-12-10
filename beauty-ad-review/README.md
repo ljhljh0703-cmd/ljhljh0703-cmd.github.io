@@ -4,6 +4,7 @@
 
 - 시연 화면: https://ljhljh0703-cmd.github.io/beauty-ad-review/
 - 평가 기록: [EVAL.md](EVAL.md)
+- 운영 안내: [GUIDE.md](GUIDE.md)
 
 ## 흐름
 
@@ -38,6 +39,7 @@
 | src/make_blind.py | 시험 문구 만들기(검사 규칙을 넘기지 않는 별도 호출) |
 | src/run_copies.py, run_fix.py, run_restore.py, score.py | 판정, 고치기, 되살리기, 채점 |
 | src/run_real.py | 규제 기관이 판단한 실제 문구 시험 |
+| src/monitor.py | 매주 점검표, 기준 원문 바뀜 경고 |
 | src/make_demo.py, build_page.py, page_template.html | 시연 화면 만들기 |
 | src/review_mine.py, ideas_check.py | 리뷰 불만 분류, 대조, 신제품 후보 문구 검사 |
 | src/data/ | 제품 사실표, 시험 문구, 실제 사례, 기준 원문 |

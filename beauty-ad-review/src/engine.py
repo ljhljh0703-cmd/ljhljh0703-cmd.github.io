@@ -1,5 +1,6 @@
 # 판정: 규칙 검사와 판정 모델을 합친다. 모델이 인용한 구절이 문구에 그대로 없으면 버린다. 걸린 곳마다 고친 문구를 만들고 다시 검사한다
-import json, re
+import json, re, os
+JUDGE_MODEL = os.environ.get("JUDGE_MODEL", "claude-sonnet-5-5")
 from rules import ITEMS, check
 from llm import call_tool, law, LANG
 
@@ -39,7 +40,7 @@ DROPS = {"인용": 0, "버림": 0}
 def judge(text, country, p):
     items = "\n".join(f"{k}: {v[0]} ({v[1]})" for k, v in ITEMS[country].items())
     user = f"판매 나라: {country}\n\n기준 원문:\n{law(country)}\n\n항목:\n{items}\n\n제품 사실표:\n{facts(p, country)}\n\n광고 문구:\n{text}"
-    out = call_tool(JUDGE_SYS, user, "submit_hits", J_SCHEMA)["hits"]
+    out = call_tool(JUDGE_SYS, user, "submit_hits", J_SCHEMA, model=JUDGE_MODEL)["hits"]
     nt = _norm(text)
     DROPS["인용"] += len(out)
     DROPS["버림"] += sum(1 for h in out if not (h["code"] in ITEMS[country] and _norm(h["quote"]) and _norm(h["quote"]) in nt))
