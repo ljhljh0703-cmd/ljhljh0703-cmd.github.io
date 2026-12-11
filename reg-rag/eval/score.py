@@ -21,6 +21,11 @@ def judge(x, r):
     got = values(kv)
     cites = {(law_id(c.get("law")), norm_unit(c.get("unit"))) for c in (o.get("citations") or [])}
     res = {"id": x["id"], "cat": x["cat"], "lang": x["lang"], "abstain": abst, "sec": r.get("sec"), "cost": r.get("cost", 0)}
+    if x["cat"] == "underspec":
+        hit = {o for o in x["options"] if match(o, got)}
+        res["ok"] = abst or len(hit) >= 2
+        res["err"] = None if res["ok"] else "조건 지어냄"
+        return res
     if x["abstain"]:
         res["ok"] = abst
         res["err"] = None if abst else "지어냄"
@@ -28,6 +33,9 @@ def judge(x, r):
     if abst:
         res["ok"] = False; res["err"] = "답 보류"; return res
     ok = all(any(match(g, got) for g in slot) for slot in x["gold"]) and all(t in kv or t in (o.get("answer") or "") for t in x["terms"])
+    # 조건이 다 주어진 질문에 다른 경우의 값까지 늘어놓으면(계산 문항 제외) 하나를 고르지 못한 답으로 본다
+    if ok and x["cat"] != "calc" and len(o.get("key_values") or []) >= len(x["gold"]) + 2:
+        res["ok"] = False; res["err"] = "경우별 나열"; res["cite_ok"] = False; return res
     gold_cites = {tuple(c) for c in x["cite"]}
     res["cite_ok"] = bool(cites & gold_cites)
     res["ok"] = ok
@@ -44,7 +52,7 @@ def judge(x, r):
     return res
 
 def summarize(path):
-    Q = {x["id"]: x for f in ("questions", "questions_hard") for x in json.load(open(ROOT / f"eval/{f}.json"))}
+    Q = {x["id"]: x for f in ("questions", "questions_hard", "questions_underspec", "questions_para") for x in json.load(open(ROOT / f"eval/{f}.json"))}
     rows = [json.loads(l) for l in open(path)]
     J = [judge(Q[r["id"]], r) for r in rows if r["id"] in Q and "error" not in r]
     n = len(J); ok = sum(j["ok"] for j in J)

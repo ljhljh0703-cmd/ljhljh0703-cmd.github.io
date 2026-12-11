@@ -1,0 +1,217 @@
+[
+ {
+  "id": "U001",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "국내 출장 숙박비 상한액은 1박에 얼마인가?",
+  "gold": [],
+  "options": [
+   100000,
+   80000,
+   70000
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U002",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "가족수당에서 자녀 1명당 월 얼마를 받나?",
+  "gold": [],
+  "options": [
+   50000,
+   80000,
+   120000
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U003",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "병가는 1년에 며칠까지 쓸 수 있나?",
+  "gold": [],
+  "options": [
+   60,
+   180
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U004",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "공무원 연가는 1년에 며칠인가?",
+  "gold": [],
+  "options": [
+   11,
+   15,
+   16,
+   17,
+   20,
+   21
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U005",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "정근수당은 월봉급액의 몇 퍼센트인가?",
+  "gold": [],
+  "options": [
+   10,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U006",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "가족이 사망하면 경조사 휴가는 며칠인가?",
+  "gold": [],
+  "options": [
+   5,
+   3
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U007",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "국외 출장 일비는 하루 몇 달러인가?",
+  "gold": [],
+  "options": [
+   60,
+   50,
+   40,
+   35,
+   30
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U008",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "국외 출장 숙박비 상한은 1박에 몇 달러인가?",
+  "gold": [],
+  "options": [
+   471,
+   422,
+   271,
+   216,
+   389,
+   289,
+   215,
+   161,
+   282,
+   207,
+   162,
+   108,
+   223,
+   160,
+   130,
+   85,
+   176,
+   137,
+   106,
+   81
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U009",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "근무지 내 출장을 가면 여비를 얼마 주나?",
+  "gold": [],
+  "options": [
+   20000,
+   10000
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U010",
+  "cat": "underspec",
+  "lang": "ko",
+  "q": "출산휴가는 며칠인가?",
+  "gold": [],
+  "options": [
+   90,
+   120
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U011",
+  "cat": "underspec",
+  "lang": "en",
+  "q": "How much is the domestic business trip lodging cap per night?",
+  "gold": [],
+  "options": [
+   100000,
+   80000,
+   70000
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ },
+ {
+  "id": "U012",
+  "cat": "underspec",
+  "lang": "en",
+  "q": "How much family allowance is paid per child each month?",
+  "gold": [],
+  "options": [
+   50000,
+   80000,
+   120000
+  ],
+  "terms": [],
+  "cite": [],
+  "asof": null,
+  "abstain": false
+ }
+]

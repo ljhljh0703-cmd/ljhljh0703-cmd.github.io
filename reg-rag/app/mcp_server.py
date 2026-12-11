@@ -12,7 +12,7 @@ R = unit_history()
 @mcp.tool()
 def ask_regulation(question: str) -> str:
     """공무원 여비, 복무, 수당 규정에 묻는다. 답, 핵심 값, 근거 조문, 답 보류 여부를 JSON으로 돌려준다."""
-    r = run(question, "S6")
+    r = run(question, "S8")
     return json.dumps({"answer": r["out"].get("answer"), "key_values": r["out"].get("key_values"),
                        "citations": r["out"].get("citations"), "abstain": r["out"].get("abstain"), "as_of": r["asof"]}, ensure_ascii=False)
 

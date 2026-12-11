@@ -5,6 +5,7 @@ from index import Index
 from corpus import NAMES
 from nums import values, match
 from calc import check as calc_check
+from cells import check as cell_check, shape as shape_check
 
 KEY = os.environ.get("ANTHROPIC_API_KEY") or pathlib.Path(os.environ.get("ANTHROPIC_KEY_FILE", "/dev/null")).read_text().strip()
 CLI = anthropic.Anthropic(api_key=KEY)
@@ -19,6 +20,9 @@ STEPS = {
     "S4": dict(index="dated", hybrid=True, dated=True, verify=True, ko=True),    # 숫자 대조 후 답 보류
     "S5": dict(index="dated", hybrid=True, dated=True, verify=True, ko=True, calc=True),  # 계산한 값은 계산식을 검산
     "S6": dict(index="dated", hybrid=True, dated=True, verify=True, ko=True, calc=True, link=True),  # 가리키는 별표와 같은 표의 나머지 조각을 함께
+    "S7": dict(index="dated", hybrid=True, dated=True, verify=True, ko=True, calc=True, link=True, cell=True),  # 표 값은 줄과 칸까지 대조
+    "S8": dict(index="dated", hybrid=True, dated=True, verify=True, ko=True, calc=True, link=True, cell=True, shape=True),  # 핵심 값이 묻는 값인지(조문 번호, 칸 이름, 질문 속 숫자가 아닌지) 확인
+    "S8cond": dict(index="dated", hybrid=True, dated=True, verify=True, ko=True, calc=True, link=True, cell=True, shape=True, cond=True),  # 시도 후 뺌: 조건이 빠지면 조건별로 답하라는 지시
 }
 _IX = {}
 def ix(name):
@@ -42,6 +46,10 @@ SYS = """너는 공공기관 규정 질의응답 도우미다. 아래 [조각]�
 JSON 하나만 출력한다: {"answer": "...", "key_values": ["..."], "citations": [{"law": "...", "unit": "..."}], "abstain": false}"""
 
 SYS_CALC = SYS.replace('JSON 하나만 출력한다: {"answer": "...", "key_values": ["..."],', '- 원문 값을 더하거나 곱해 답을 낸 경우 calculation에 원문 숫자로 쓴 계산식을 적는다(예: "25,000원 × 3 + 100,000원 × 2"). 계산이 없으면 빈 문자열. 이때 key_values에는 계산 결과(최종 답 값)를 넣는다.\nJSON 하나만 출력한다: {"answer": "...", "key_values": ["..."], "calculation": "",')
+
+SYS_CELL = SYS_CALC.replace('JSON 하나만 출력한다: {"answer": "...", "key_values": ["..."], "calculation": "",', '- key_values 값을 표에서 읽었으면 cells에 값마다 그 값이 놓인 줄과 칸을 표에 적힌 말 그대로 적는다(형식: {"value": "값", "row": ["줄을 가리키는 칸의 말", "..."], "col": "값이 있는 칸의 머리말"}). 표에서 읽지 않았으면 빈 목록.\nJSON 하나만 출력한다: {"answer": "...", "key_values": ["..."], "cells": [], "calculation": "",')
+
+SYS_COND = SYS_CELL.replace("- 질문이 영어면", "- 질문에 답을 가르는 조건(직급, 지역, 근무연수, 자녀 순서, 사유 등)이 빠져 값이 둘 이상으로 갈리면, 조건 하나를 골라 답하지 말고 조건별 값을 모두 key_values에 넣고 answer에 조건과 값을 짝지어 적는다. 질문에 조건이 다 있으면 그 조건에 맞는 값만 넣고 다른 경우의 값은 넣지 않는다.\n- 질문이 영어면")
 
 def call(model, system, user, meter):
     for i in range(4):
@@ -102,30 +110,38 @@ def norm_unit(u):
 def ctx(chunks):
     return "\n\n".join(f"[조각 {i + 1}]\n{c['text']}" for i, c in enumerate(chunks))
 
-def run(q, step, model="claude-haiku-5-5", k=8):
+def run(q, step, model="claude-haiku-5-5", k=8, today=TODAY):
+    """today: 질문에 날짜가 없을 때 기준일. 개정 반영 전 색인을 흉내 낼 때 바꾼다."""
     cfg = STEPS[step]; meter = {"cost": 0.0, "calls": 0}
     t0 = time.time()
     asof = parse_asof(q) if cfg["dated"] else None
     sq = q
     if cfg.get("ko") and len(re.findall(r"[가-힣]", q)) < len(q) * 0.2:
         sq = to_korean(q, meter)
-    chunks = ix(cfg["index"]).search(sq, k=k, asof=(asof or TODAY) if cfg["dated"] else None, hybrid=cfg["hybrid"])
+    chunks = ix(cfg["index"]).search(sq, k=k, asof=(asof or today) if cfg["dated"] else None, hybrid=cfg["hybrid"])
     if cfg.get("link"):
-        chunks = expand(chunks, ix(cfg["index"]), asof or TODAY)  # 덧붙인 조각도 찾은 조각 목록에 남긴다
+        chunks = expand(chunks, ix(cfg["index"]), asof or today)  # 덧붙인 조각도 찾은 조각 목록에 남긴다
     user = f"[조각]\n{ctx(chunks)}\n\n[질문]\n{q}"
-    sysp = SYS_CALC if cfg.get("calc") else SYS
+    sysp0 = SYS_COND if cfg.get("cond") else SYS_CELL if cfg.get("cell") else SYS_CALC if cfg.get("calc") else SYS
+    sysp = sysp0.replace("2026년 12월 10일", f"{today[:4]}년 {int(today[4:6])}월 {int(today[6:])}일")
     out = call(model, sysp, user, meter)
     note = None
+    def problems(o):
+        bad = unsupported(o, chunks, q if cfg.get("calc") else None)
+        if not bad and cfg.get("shape"): bad = shape_check(o, q)
+        if not bad and cfg.get("cell"): bad = cell_check(o, chunks)
+        return bad
     if cfg["verify"] and not out.get("abstain"):
-        bad = unsupported(out, chunks, q if cfg.get("calc") else None)
+        bad = problems(out)
+        first_bad = bad
         if bad:
-            fb = f"{user}\n\n[검토] 직전 답의 다음 값이 인용한 조각 원문에서 확인되지 않는다: {', '.join(bad)}. 조각을 다시 보고 원문에 있는 값으로 고치거나, 확인할 수 없으면 abstain을 true로 하라."
+            fb = f"{user}\n\n[검토] 직전 답의 다음 값이 인용한 조각 원문에서 확인되지 않는다: {'; '.join(bad)}. 조각을 다시 보고 질문 조건에 맞는 줄과 칸의 값으로 고치거나, 확인할 수 없으면 abstain을 true로 하라."
             out = call(model, sysp, fb, meter)
             note = "retry"
-            if not out.get("abstain") and unsupported(out, chunks, q if cfg.get("calc") else None):
+            if not out.get("abstain") and problems(out):
                 out = {"answer": "인용한 원문에서 값을 확인하지 못해 답을 보류합니다.", "key_values": [], "citations": out.get("citations", []), "abstain": True, "held": True}
                 note = "held"
-    return {"out": out, "asof": asof, "search_q": sq if sq != q else None, "retrieved": [{"id": c["id"], "lid": c["lid"], "unit": c.get("unit"), "start": c.get("start"), "end": c.get("end")} for c in chunks],
+    return {"out": out, "flags": (first_bad if cfg["verify"] and not locals().get("first_bad") is None else None), "asof": asof, "search_q": sq if sq != q else None, "retrieved": [{"id": c["id"], "lid": c["lid"], "unit": c.get("unit"), "start": c.get("start"), "end": c.get("end")} for c in chunks],
             "sec": round(time.time() - t0, 2), "cost": round(meter["cost"], 6), "calls": meter["calls"], "note": note}
 
 def unsupported(out, chunks, question=None):

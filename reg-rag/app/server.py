@@ -14,12 +14,12 @@ R = unit_history()
 
 class Ask(BaseModel):
     question: str
-    step: str = "S6"
+    step: str = "S8"
     model: str = "claude-haiku-5-5"
 
 @app.on_event("startup")
 def warm():
-    ix(STEPS["S6"]["index"])
+    ix(STEPS["S8"]["index"])
 
 @app.get("/health")
 def health():

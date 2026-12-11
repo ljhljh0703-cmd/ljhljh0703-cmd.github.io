@@ -8,7 +8,7 @@ def main(step, model="claude-haiku-5-5", qset="questions", only=None, workers=6)
     Q = json.load(open(ROOT / f"eval/{qset}.json"))
     if only: Q = [x for x in Q if x["id"] in only]
     ix(STEPS[step]["index"])  # 색인을 먼저 올린다
-    out = ROOT / "results" / (f"{step}_{model.split('-')[1]}" + ("" if qset == "questions" else "_hard") + os.environ.get("RUN_TAG", "") + ".jsonl"); out.parent.mkdir(exist_ok=True)
+    out = ROOT / "results" / (f"{step}_{model.split('-')[1]}" + ("" if qset == "questions" else "_" + qset.split("_", 1)[1]) + os.environ.get("RUN_TAG", "") + ".jsonl"); out.parent.mkdir(exist_ok=True)
     done = {}
     if out.exists():
         for l in open(out): r = json.loads(l); done[r["id"]] = r

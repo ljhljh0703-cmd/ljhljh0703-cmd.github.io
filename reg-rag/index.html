@@ -117,6 +117,8 @@ aside{border-right:1px solid var(--line);background:var(--panel);position:sticky
     <div><h2>같은 설정 세 번</h2><div class="tw"><table id="tr"></table></div></div>
     <div><h2>모델 바꾸기</h2><div class="tw"><table id="to"></table></div></div>
   </div>
+  <div id="xw"></div>
+  <div id="amw"></div>
   <div id="exw"></div>
   <h2>측정하며 고친 것</h2>
   <div id="fixes"></div>
@@ -132,7 +134,7 @@ aside{border-right:1px solid var(--line);background:var(--panel);position:sticky
 <script>
 const $=s=>document.querySelector(s);
 const ERR=["원문에 없는 숫자","옛 판 값","다른 조항 인용","지어냄","표나 조문 잘못 읽음","기타 오답"];
-const CAT={clause:"조문",table:"표",time:"시점",time_absent:"시점",confuse:"비슷한 조항",absent:"문서에 없음",boundary:"시행일 경계",range:"범위 밖 날짜",calc:"계산",multihop:"별표 건너기",exception:"단서 조항"};
+const CAT={underspec:"조건 빠짐",clause:"조문",table:"표",time:"시점",time_absent:"시점",confuse:"비슷한 조항",absent:"문서에 없음",boundary:"시행일 경계",range:"범위 밖 날짜",calc:"계산",multihop:"별표 건너기",exception:"단서 조항"};
 let D,sel=null,flt="전체";
 fetch("data.json").then(r=>r.json()).then(d=>{D=d;measure();list();hist();});
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
@@ -149,18 +151,22 @@ function measure(){
    Object.entries(D.repeat).map(([k,v])=>`<tr><td>${k}</td>${v.map(x=>`<td class="n">${x}/39</td>`).join("")}</tr>`).join("")+"</tbody>";
   $("#to").innerHTML=`<thead><tr><th>실행</th><th class="n">정답</th><th class="n">문항당 비용</th><th class="n">응답 중간값</th></tr></thead><tbody>`+
    D.models.map(m=>`<tr><td>${m.run.replace("_sonnet"," Sonnet 5.5").replace("_hard"," 어려운 세트").replace(/^(S\d) Sonnet 5.5$/,"$1 Sonnet 5.5 기본 세트")}</td><td class="n">${m.ok}/${m.n}</td><td class="n">$${(m.cost/m.n).toFixed(4)}</td><td class="n">${m.p50}초</td></tr>`).join("")+"</tbody>";
-  if(D.exaone){const e=D.exaone,h=e.haiku,x=e.exaone,keys=Object.keys(x.by);
-   $("#exw").innerHTML=`<h2>엑사원 4.0 1.2B로 바꾸기</h2><p class="src">S6 그대로, 답 모델만 바꿈. 같은 ${x.n}문항(어려운 세트 일부와 기본 세트 표본). 엑사원은 CPU 2개에서 실행.</p><div class="tw"><table><thead><tr><th>모델</th><th class="n">정답</th>${keys.map(k=>`<th class="n">${k}</th>`).join("")}<th>틀린 답, 보류</th><th class="n">응답 중간값</th></tr></thead><tbody>`+
-   [["Claude Haiku 5.5",h],["엑사원 4.0 1.2B",x]].map(([n,r])=>`<tr><td>${n}</td><td class="n">${r.ok}/${r.n}</td>${keys.map(k=>`<td class="n">${(r.by[k]||[0,0])[0]}/${(r.by[k]||[0,0])[1]}</td>`).join("")}<td>${errTags(r.errs)}</td><td class="n">${r.p50}초</td></tr>`).join("")+`</tbody></table></div><p class="src">엑사원의 틀린 답 9개는 모두 인용한 조각 안 다른 칸의 숫자라 숫자 대조를 통과했다. 1.2B로는 쓸 수 없고, 더 큰 엑사원은 GPU에서 다시 재야 한다.</p>`;}
+  if(D.extra){$("#xw").innerHTML=`<h2>조건 빠짐과 말투 바꿈</h2><p class="src">조건 빠짐 12문항은 직급, 지역, 근무연수 없이 묻는다. 값 둘 이상을 내거나 보류하면 정답. 말투 바꿈 40문항은 기본 세트 20문항을 두 가지 말투로 다시 묻는다.</p><div class="tw"><table><thead><tr><th>단계</th><th class="n">조건 빠짐</th><th class="n">말투 바꿈</th><th class="n">세 표현 모두 정답</th></tr></thead><tbody>`+
+   D.extra.map(r=>`<tr><td><b>${r.step}</b></td><td class="n">${r.u}/${r.un}</td><td class="n">${r.p}/${r.pn}</td><td class="n">${r.same}/${r.sn}</td></tr>`).join("")+"</tbody></table></div>";}
+  if(D.amend){const a=D.amend.s;$("#amw").innerHTML=`<h2>개정 뒤 다시 채점</h2><p class="src">색인이 2024년 1월 1일 판에서 2026년 12월 10일 판으로 바뀌었다고 보고 S8로 잼. 그사이 바뀐 조문 ${a.changed_units}개를 근거로 하는 질문만 골라 개정 전후로 두 번 물음.</p><p class="src">다시 물은 질문 ${a.affected}/${a.questions}. 답이 달라진 질문 ${a.answer_changed}개 중 개정 전 답이 개정 전 원문에 있는 것 ${a.changed_before_in_old_text}개, 개정 후 답이 정답인 것 ${a.changed_after_ok}개.</p><div class="tw"><table><thead><tr><th>질문</th><th>개정 전</th><th>개정 후</th></tr></thead><tbody>`+
+   D.amend.ex.map(r=>`<tr><td>${esc(r.q)}</td><td>${(r.before||[]).map(esc).join(", ")||"보류"}</td><td>${(r.after||[]).map(esc).join(", ")}</td></tr>`).join("")+"</tbody></table></div>";}
+  if(D.exaone){const rows=D.exaone.rows,keys=Object.keys(rows[0].by);
+   $("#exw").innerHTML=`<h2>엑사원으로 바꾸기</h2><p class="src">찾기와 대조 규칙은 그대로, 답 모델만 바꿈. 같은 ${rows[0].n}문항(어려운 세트 일부와 기본 세트 표본). 엑사원 4.0 1.2B는 CPU 2개에서 실행, K-엑사원 2.5는 LG AI연구원 API.</p><div class="tw"><table><thead><tr><th>모델, 단계</th><th class="n">정답</th>${keys.map(k=>`<th class="n">${k}</th>`).join("")}<th>틀린 답, 보류</th><th class="n">응답 중간값</th></tr></thead><tbody>`+
+   rows.map(r=>`<tr><td>${r.name}</td><td class="n">${r.ok}/${r.n}</td>${keys.map(k=>`<td class="n">${(r.by[k]||[0,0])[0]}/${(r.by[k]||[0,0])[1]}</td>`).join("")}<td>${errTags(r.errs)}</td><td class="n">${r.p50}초</td></tr>`).join("")+`</tbody></table></div>`;}
   $("#fixes").innerHTML=D.fixes.map(f=>`<div class="fix"><h3>${f.t}</h3><p>${f.d}</p></div>`).join("");
 }
 function cls(r){if(!r)return"n";if(r.ok)return"";return r.abstain&&r.err==="답 보류"?"h":"x"}
 function list(){
-  const cats=["전체","어려운",...new Set(D.questions.map(q=>CAT[q.cat])),"영어"];
+  const cats=["전체","어려운","말투 바꿈",...new Set(D.questions.map(q=>CAT[q.cat])),"영어"];
   $("#flt").innerHTML=cats.map(c=>`<button aria-pressed="${c===flt}">${c}</button>`).join("");
   $("#flt").querySelectorAll("button").forEach(b=>b.onclick=()=>{flt=b.textContent;list();});
-  const qs=D.questions.filter(q=>flt==="전체"||(flt==="어려운"&&q.set==="어려운")||(flt==="영어"&&q.lang==="en")||CAT[q.cat]===flt);
-  const steps=["S0","S1","S2","S3","S4","S5","S6"];
+  const qs=D.questions.filter(q=>flt==="전체"||(flt==="어려운"&&q.set==="어려운")||(flt==="말투 바꿈"&&q.set==="말투 바꿈")||(flt==="영어"&&q.lang==="en")||(CAT[q.cat]===flt&&q.set!=="말투 바꿈"));
+  const steps=["S0","S1","S2","S3","S4","S5","S6","S7","S8"];
   $("#list").innerHTML=qs.map(q=>`<button class="row" data-id="${q.id}" aria-current="${q.id===sel}"><span class="q">${q.q}</span><span class="dots">${steps.map(s=>`<i class="dot ${cls(q.runs[s])}" title="${s}"></i>`).join("")}</span></button>`).join("");
   $("#list").querySelectorAll(".row").forEach(b=>b.onclick=()=>{sel=b.dataset.id;list();detail();});
   if(!sel&&qs.length){sel=qs[0].id;list();detail();}
@@ -168,10 +174,10 @@ function list(){
 function detail(){
   const q=D.questions.find(x=>x.id===sel);
   const head=`<p class="qhead">${q.q}</p><div class="meta"><span>${q.id}</span>&emsp;<span>${CAT[q.cat]}</span>&emsp;<span>정답 ${q.abstain?"자료에 없음, 답 보류":q.gold.join(", ")}</span>${q.cite.length?"&emsp;<span>근거 "+q.cite.join(", ")+"</span>":""}</div>`;
-  const names=Object.fromEntries([...D.steps,...D.hard].map(s=>[s.step,s.name]));names["엑사원"]="S6, 엑사원 4.0 1.2B";
+  const names=Object.fromEntries([...D.steps,...D.hard].map(s=>[s.step,s.name]));["엑사원 1.2B S6","엑사원 1.2B S8","K-엑사원 2.5 S8"].forEach(k=>names[k]="");
   $("#det").innerHTML=head+`<div class="steps">`+Object.entries(q.runs).map(([s,r])=>{
     const c=cls(r);const st=r.ok?"맞음":(r.err||"틀림");
-    return `<div class="st ${c}"><header><span class="nm">${s==="엑사원"?"":s+" "}${names[s]||""}</span><span class="tag ${c==="h"?"h":c==="x"?"e":""}">${st}</span>${r.note==="retry"?'<span class="tag h">숫자 대조 후 다시 답함</span>':""}${r.note==="held"?'<span class="tag h">숫자 대조로 보류</span>':""}</header>
+    return `<div class="st ${c}"><header><span class="nm">${s+" "}${names[s]||""}</span><span class="tag ${c==="h"?"h":c==="x"?"e":""}">${st}</span>${r.note==="retry"?'<span class="tag h">대조 후 다시 답함</span>':""}${r.note==="held"?'<span class="tag h">대조로 보류</span>':""}</header>
       <div class="ans">${esc(r.answer)}</div>${r.kv&&r.kv.length?`<div class="kv">핵심 값: ${r.kv.map(esc).join(", ")}</div>`:""}${r.calc?`<div class="calc">계산: ${esc(r.calc)}</div>`:""}
       ${r.cites.length?`<div class="got">인용: ${r.cites.map(esc).join(", ")}</div>`:""}<div class="got">찾은 조각: ${r.got.map(esc).join(", ")}</div>${r.search_q?`<div class="got">찾기용 질문: ${esc(r.search_q)}</div>`:""}</div>`;}).join("")+`</div>`;
 }
