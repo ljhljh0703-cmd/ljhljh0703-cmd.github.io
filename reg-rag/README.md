@@ -1,6 +1,6 @@
 # 공무원 규정 질의응답
 
-공무원 여비 규정, 국가공무원 복무규정, 공무원수당 등에 관한 규정을 묻고 답한다. 2023년 이후 시행된 판 33개를 모두 넣고, 질문에 날짜가 있으면 그날 시행 중이던 판으로 답한다. 답의 숫자는 인용한 원문과 대조하고, 맞지 않으면 답을 보류한다.
+공무원 여비 규정, 국가공무원 복무규정, 공무원수당 등에 관한 규정을 묻고 답한다. 2023년 이후 시행된 판 33개를 모두 넣고, 질문에 날짜가 있으면 그날 시행 중이던 판으로 답한다. 답의 숫자는 인용한 원문과 대조하고, 표에서 읽은 값은 줄과 칸까지 확인해 맞지 않으면 다시 묻거나 보류한다.
 
 시연 화면: https://ljhljh0703-cmd.github.io/reg-rag/
 측정 기록: [EVAL.md](EVAL.md)
@@ -49,6 +49,9 @@ python3 eval/run.py S8                    # 기본 세트
 python3 eval/run.py S8 claude-haiku-5-5 questions_hard
 python3 eval/score.py results/S8_haiku.jsonl
 python3 eval/amend_check.py 20240101     # 개정 뒤 다시 채점
+# K-엑사원 2.5: API_BASE, API_KEY_FILE을 정하고
+python3 eval/exaone_job.py build cache/items.json all S8
+python3 eval/exaone_job.py run cache/items.json results/S8_k-exaone-2.5.jsonl api:k-exaone 1
 ```
 
 도커:

@@ -43,7 +43,7 @@ for st, tagname in (("S3", "S3"), ("S6", "S6")):
 for p in sorted(glob.glob(str(ROOT / "results/*_sonnet*.jsonl"))):
     s, _ = summ(p); name = pathlib.Path(p).stem
     out["models"].append({"run": name, "ok": s["ok"], "n": s["n"], "cost": s["cost"], "p50": s["p50"], "errs": s["errs"]})
-for exn, exf in (("엑사원 1.2B S6", ROOT / "results/S6_exaone-1.2b_mixed.jsonl"), ("엑사원 1.2B S8", ROOT / "results/S8_exaone-1.2b_mixed.jsonl"), ("K-엑사원 2.5 S8", ROOT / "results/S8_k-exaone-2.5_mixed.jsonl"), ("K-엑사원 2.5 S8", ROOT / "results/S8_k-exaone-2.5_hardrest.jsonl"), ("K-엑사원 2.5 S8", ROOT / "results/S8_k-exaone-2.5_underspec.jsonl")):
+for exn, exf in (("엑사원 1.2B S6", ROOT / "results/S6_exaone-1.2b_mixed.jsonl"), ("엑사원 1.2B S8", ROOT / "results/S8_exaone-1.2b_mixed.jsonl"), ("K-엑사원 2.5 S8", ROOT / "results/S8_k-exaone-2.5_mixed.jsonl"), ("K-엑사원 2.5 S8", ROOT / "results/S8_k-exaone-2.5_hardrest.jsonl"), ("K-엑사원 2.5 S8", ROOT / "results/S8_k-exaone-2.5_underspec.jsonl"), ("K-엑사원 2.5 S8", ROOT / "results/S8_k-exaone-2.5_basic.jsonl"), ("K-엑사원 2.5 S8", ROOT / "results/S8_k-exaone-2.5_para.jsonl")):
     if not exf.exists(): continue
     ex = load(exf)
     for qid, o in ex.items():
@@ -108,7 +108,7 @@ out["fixes"] = [
  {"t": "채점 기준", "d": "일비의 2분의 1을 묻는 질문에 12,500원으로 답한 것을 오답으로 셌다. 맞는 답이라 정답 값에 넣고 모든 단계를 다시 매겼다."},
  {"t": "같은 표 다른 칸", "d": "숫자 대조는 값이 원문 어딘가에 있으면 통과시켰다. 표에서 읽은 값은 줄과 칸을 함께 받고, 표를 줄과 칸으로 풀어 그 자리에 그 값이 있는지 대조했다(S7). 첫판은 조문 글에도 있는 작은 숫자까지 칸 정보를 요구해 기본 세트가 98/130으로 떨어졌고, 표에만 있는 값으로 좁혀 128/130."},
  {"t": "조문 번호를 답으로 냄", "d": "엑사원 1.2B 오답 9개 중 5개는 핵심 값에 숫자 대신 별표 번호나 칸 이름을 넣은 답이었다. 별표 번호 숫자가 원문에 있어 숫자 대조를 통과했다. 핵심 값이 조문 번호, 칸 이름, 질문 속 숫자뿐이면 다시 묻게 했다(S8)."},
- {"t": "조건별로 답하라는 지시", "d": "조건이 빠진 질문 12개는 모두 맞았지만 조건이 다 있는 기본 세트에서 다른 경우 값까지 늘어놓은 답이 8건 나와 120/130으로 떨어졌다. 지시를 뺐다."},
+ {"t": "조건별로 답하라는 지시", "d": "조건이 빠지면 조건별 값을 모두 적으라는 지시를 더하자 조건 빠진 질문 12개는 모두 맞았지만, 조건이 다 있는 기본 세트에서 다른 경우 값까지 늘어놓은 답이 8건 나와 120/130으로 떨어졌다. 지시를 뺐다."},
  {"t": "경우별 나열 채점", "d": "조건이 다 주어진 질문에 다른 경우의 값까지 늘어놓은 답을 정답으로 세고 있었다. 따로 세고 모든 단계를 다시 매겼다(S0 87에서 86)."},
 ]
 json.dump(out, open(dst, "w"), ensure_ascii=False)
