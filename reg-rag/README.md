@@ -5,6 +5,8 @@
 시연 화면: https://ljhljh0703-cmd.github.io/reg-rag/
 측정 기록: [EVAL.md](EVAL.md)
 
+답 모델은 Claude Haiku 5.5. 같은 단계에 엑사원 4.0 1.2B를 넣은 비교도 EVAL에 있다(33문항 중 11개 정답, 틀린 답 9개).
+
 ## 단계
 
 | 단계 | 내용 |
@@ -29,12 +31,11 @@
 - `eval/run.py`, `eval/score.py` 실행과 채점(오답 유형 분류)
 - `app/server.py` API(`/ask`, `/unit`, `/failures`, `/health`)와 실패 기록 화면
 - `app/mcp_server.py` MCP 도구 `ask_regulation`, `get_unit`
-- `raw.tgz` 국가법령정보 공동활용 API 응답(판별 JSON), 풀면 `raw/`
+- `raw/` 국가법령정보 공동활용 API 응답(판별 JSON)
 
 ## 실행
 
 ```bash
-tar xzf raw.tgz        # 법령 원문(판별 JSON)
 pip install -r requirements.txt
 export ANTHROPIC_API_KEY=...
 uvicorn app.server:app --port 8000        # 처음 켤 때 색인을 만들어 cache/에 저장
@@ -46,6 +47,6 @@ python3 eval/score.py results/S6_haiku.jsonl
 도커:
 
 ```bash
-tar xzf raw.tgz && tar xzf raw.tgz && docker build -t reg-rag .
+docker build -t reg-rag .
 docker run -p 8000:8000 -e ANTHROPIC_API_KEY=... -v $(pwd)/cache:/app/cache reg-rag
 ```

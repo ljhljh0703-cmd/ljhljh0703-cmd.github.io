@@ -41,6 +41,20 @@ for st, tagname in (("S3", "S3"), ("S6", "S6")):
 for p in sorted(glob.glob(str(ROOT / "results/*_sonnet*.jsonl"))):
     s, _ = summ(p); name = pathlib.Path(p).stem
     out["models"].append({"run": name, "ok": s["ok"], "n": s["n"], "cost": s["cost"], "p50": s["p50"], "errs": s["errs"]})
+exf = ROOT / "results/S6_exaone-1.2b_mixed.jsonl"
+if exf.exists():
+    ex = load(exf)
+    for qid, o in ex.items():
+        j = judge(Q[qid], o)
+        per_q.setdefault(qid, {})["엑사원"] = {
+            "ok": j["ok"], "err": j["err"], "abstain": j["abstain"],
+            "answer": (o.get("out") or {}).get("answer", ""), "kv": (o.get("out") or {}).get("key_values", []),
+            "calc": (o.get("out") or {}).get("calculation", ""),
+            "cites": [f'{c.get("law","")} {c.get("unit","")}'.strip() for c in (o.get("out") or {}).get("citations", []) if isinstance(c, dict)],
+            "got": [f'{SHORT.get(x["lid"], "")} {x["unit"]}' + (f' ({x["start"][:4]}.{int(x["start"][4:6])}.{int(x["start"][6:])}~)' if x.get("start") else "") for x in o.get("retrieved", [])],
+            "note": o.get("note"), "sec": o.get("sec"), "search_q": None}
+    cmp = ROOT / "results/exaone_compare.json"
+    if cmp.exists(): out["exaone"] = json.load(open(cmp))
 for qid, x in Q.items():
     out["questions"].append({"id": qid, "set": "어려운" if qid.startswith("H") else "기본", "cat": x["cat"], "lang": x["lang"], "q": x["q"],
                              "gold": ["/".join(f"{v:g}" for v in s) for s in x["gold"]] + x["terms"], "abstain": x["abstain"],
