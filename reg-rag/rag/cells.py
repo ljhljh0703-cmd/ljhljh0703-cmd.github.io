@@ -54,12 +54,16 @@ def parse(lines):
         if not bounds or x - bounds[-1] > 2: bounds.append(x)
     if len(bounds) < 2: return None
     ncol = len(bounds) - 1
+    JUNC = VERT | set("┼┿╂╋┬┴┯┷├┤┠┨┝┥┌┐└┘┏┓┗┛")
     def segs(p):
+        # 이 줄에 세로선이 없는 경계는 건너뛴다. 아래 줄에서만 나뉘는 칸 위로 글이 이어질 때 왼쪽 칸에 붙인다
+        here = {x for x, ch in p if ch in JUNC}
+        live = [j for j in range(ncol) if j == 0 or any(abs(bounds[j] - x) <= 2 for x in here)]
         c = [""] * ncol
         for x, ch in p:
             for j in range(ncol):
                 if bounds[j] <= x < bounds[j + 1]:
-                    c[j] += ch; break
+                    k = max(l for l in live if l <= j); c[k] += ch; break
         return c
     rows, cuts = {}, {}
     for i, p in enumerate(P):

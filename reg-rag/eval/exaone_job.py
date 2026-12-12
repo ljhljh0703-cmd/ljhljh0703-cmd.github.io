@@ -55,6 +55,7 @@ def run(inp, out, model_path, threads):
         from llama_cpp import Llama, LlamaRAMCache
         m = Llama(model_path, n_ctx=16384, n_threads=threads, n_batch=1024, verbose=False)
         m.set_cache(LlamaRAMCache(capacity_bytes=600 << 20))  # 다시 묻기는 앞부분이 같아 이어서 계산
+    finish = []
     done = set()
     if pathlib.Path(out).exists():
         done = {json.loads(l)["id"] for l in open(out)}
@@ -65,7 +66,7 @@ def run(inp, out, model_path, threads):
             for i in range(5):
                 try:
                     resp = requests.post(f"{base}/chat/completions", headers={"Authorization": f"Bearer {key}"}, timeout=180,
-                                         json={"model": mname, "messages": msgs, "max_tokens": 4000, "temperature": 0, **extra})
+                                         json={"model": mname, "messages": msgs, "max_tokens": int(os.environ.get("MAX_TOKENS", "4000")), "temperature": 0, **extra})
                     resp.raise_for_status(); r = resp.json(); break
                 except Exception:
                     if i == 4: raise
@@ -73,6 +74,7 @@ def run(inp, out, model_path, threads):
         else:
             r = m.create_chat_completion(messages=msgs, max_tokens=500, temperature=0)
         txt = r["choices"][0]["message"]["content"] or ""
+        finish.append(r["choices"][0].get("finish_reason"))
         mm = re.search(r"\{.*\}", txt, re.S)
         try: o = json.loads(mm.group(0))
         except Exception: o = {"answer": txt, "key_values": [], "citations": [], "abstain": False, "parse_error": True}
@@ -94,7 +96,7 @@ def run(inp, out, model_path, threads):
     with open(out, "a") as f:
         for it in json.load(open(inp)):
             if it["id"] in done: continue
-            t0 = time.time(); toks = 0
+            t0 = time.time(); toks = 0; finish.clear()
             o, s, u = gen(it["system"], it["user"]); toks += u["prompt_tokens"]
             note = None; first = o; flags = None
             if not o.get("abstain"):
@@ -105,7 +107,7 @@ def run(inp, out, model_path, threads):
                     o, s, u = gen(it["system"], fb); toks += u["prompt_tokens"]; note = "retry"
                     if not o.get("abstain") and problems(o, it):
                         o = {"answer": "인용한 원문에서 값을 확인하지 못해 답을 보류합니다.", "key_values": [], "citations": o.get("citations", []), "abstain": True, "held": True}; note = "held"
-            rec = {"id": it["id"], "out": o, "first": first if note else None, "flags": flags, "asof": it["asof"], "note": note, "sec": round(time.time() - t0, 1), "cost": 0, "prompt_tokens": toks,
+            rec = {"id": it["id"], "out": o, "first": first if note else None, "flags": flags, "asof": it["asof"], "note": note, "finish": list(finish), "sec": round(time.time() - t0, 1), "cost": 0, "prompt_tokens": toks,
                    "retrieved": [{k: c[k] for k in ("id", "lid", "unit", "start", "end")} for c in it["chunks"]]}
             f.write(json.dumps(rec, ensure_ascii=False) + "\n"); f.flush()
             print(it["id"], rec["sec"], flush=True)
