@@ -51,12 +51,14 @@ pick = collections.defaultdict(list)
 for r in ev['rows']:
     pick[r['type']].append(r)
 want = {'최신값': 4, '충돌': 3, '보류': 3, '공시 지분': 2, '공시 지분(2단계)': 1, '공시 실적(재작성)': 2, '공시 실적': 1, '시점 지정': 3}
-demo = []
+PIN = '2026-05-19자 SK증권 자료 기준 LG NAV 대비 할인율 알려줘'
+demo = [r for r in ev['rows'] if r['q'] == PIN]
 for t, n in want.items():
     rows = sorted(pick[t], key=lambda r: (not r['ok_archive'], r['ok_top']))
-    demo += rows[:n]
+    demo += [r for r in rows if r['q'] != PIN][:n]
 for r in demo:
-    for k in ('archive', 'base_top', 'base_latest'):
+    for k in ('archive', 'base_top', 'base_latest', 'base_rag'):
+        if k not in r: continue
         a = re.sub(r'\s+', ' ', r[k]['answer'])[:400]
         a = re.sub(r'(?<![\d.,-])(\d{4,7})(?=원)', lambda m: f"{int(m.group(1)):,}", a)
         r[k]['answer'] = re.sub(r'(20\d\d)Q([1-4])', r'\1년 \2분기', a)
@@ -64,6 +66,11 @@ meta = {'reports': len(reports), 'reports_range': [min(r['date'] for r in report
         'chunks': q('MATCH (c:Chunk) RETURN count(c) AS n')[0]['n'], 'facts': q('MATCH (f:Fact) RETURN count(f) AS n')[0]['n'],
         'companies': q('MATCH (c:Company) RETURN count(c) AS n')[0]['n'], 'owns': q('MATCH ()-[o:OWNS]->() RETURN count(o) AS n')[0]['n'],
         'price_date': cos[0]['close_date']}
+def _jq(t):
+    for w, j in (('할인율는', '할인율은'), ('목표주가은', '목표주가는'), ('투자의견는', '투자의견은'), ('배당성향는', '배당성향은')):
+        t = t.replace(w, j)
+    return t
+for r in demo: r['q'] = _jq(r['q'])
 data = {'meta': meta, 'companies': cos, 'demo': demo, 'eval': {k: v for k, v in ev.items() if k != 'rows'}, 'checker': {k: v for k, v in ck.items() if k != '놓친 예와 오탐 예'},
         'comment': {'text': cm['text'], 'tries': [{'try': x['try'], 'errors': x['errors']} for x in cm['log']], 'refs': cm['refs']},
         'brief': {k: brief[k] for k in ('since', 'until', 'total', 'head', 'stats')}}

@@ -22,6 +22,10 @@ SK증권 지주회사 커버리지 9곳(SK, SK스퀘어, 삼성물산, 한화, L
 보고서      SK 분기 실적 코멘트(모델 작성 → 규칙 검산 → 막히면 다시 쓰기), 지주회사 공시 브리프(건수 검산)
 ```
 
+## 결과
+
+리포트 문항 187개 정답 수: 아카이브 탐색 181, 일반 검색 1순위 79, 최신 문서 우선 검색 75, 같은 검색 결과를 K-엑사원이 읽고 답한 경우 97. 공시 문항까지 208개에서는 아카이브 탐색 202. 표와 오답 목록은 [EVAL.md](EVAL.md).
+
 ## 그래프
 
 | 노드 | 내용 |
@@ -65,7 +69,7 @@ SK증권 지주회사 커버리지 9곳(SK, SK스퀘어, 삼성물산, 한화, L
 | src/facts.py, facts_clean.py | 숫자 사실 추출(Claude Haiku 5.5)과 정리 규칙 |
 | src/build_graph.py, verify_graph.py, load_chunks.py, fin.py, nav.py | 그래프 적재, 공시 원본과 전수 대조, 조각 색인, 분기 실적, NAV 자동 부분 |
 | src/explorer.py | 아카이브 탐색과 비교 기준선 두 개 |
-| src/checker.py, report.py, brief.py | 규칙 검산기, 실적 코멘트(Claude Sonnet 5.5), 공시 브리프 |
+| src/checker.py, report.py, brief.py | 규칙 검산기, 실적 코멘트(K-엑사원), 공시 브리프(Claude Sonnet 5.5) |
 | src/qset.py, eval_run.py, eval_checker.py | 시험 문제, 채점, 검산기 시험 |
 | src/export.py | 화면 데이터와 회사 노트 |
 

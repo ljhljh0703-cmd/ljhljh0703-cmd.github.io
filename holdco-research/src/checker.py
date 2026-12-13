@@ -62,4 +62,13 @@ def check(text, table, target, base_yoy, base_qoq, extra_allowed=()):
                 up = re.search(r'증가|늘|개선|성장|상승|확대', sent); down = re.search(r'감소|줄|악화|하락|축소|부진', sent)
                 if (ch > 0 and down and not up) or (ch < 0 and up and not down):
                     errors.append(('방향', f'{acc} {word}'))
+    # 부호로 쓴 증감(+38.4%)도 계산 부호와 대조
+    for m in re.finditer(r'([+-−])\s*(\d+\.?\d*)\s*%', text):
+        x = float(m.group(2)); up = m.group(1) == '+'
+        cands = [v for a, v in chg if abs(round(a, 1) - x) < 0.051]
+        if cands and all((v > 0) != up for v in cands):
+            errors.append(('방향', m.group(0)))
+    # 표에 없는 해석과 평가: 숫자 검산이 못 잡으므로 표현으로 막음
+    for w in re.findall(r'큰 폭|크게|대폭|급증|급감|증가세|감소세|호조|견인|기여|덕분|때문|영향|힘입|우려|기대|긍정|부정적|눈에 띄', text):
+        errors.append(('표현', w))
     return errors

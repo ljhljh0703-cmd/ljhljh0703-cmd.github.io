@@ -9,6 +9,10 @@ METRIC = [('목표 할인율', r'목표\s*할인율|타깃\s*할인율|Target\s*
           ('실적', r'매출|영업이익|순이익|지분법|실적')]
 ACC = [('영업이익', r'영업이익'), ('지배주주순이익', r'순이익'), ('지분법손익', r'지분법'), ('매출', r'매출')]
 _e = None
+def josa(w, a='은', b='는'):
+    c = ord(w[-1]) - 0xAC00
+    return a if 0 <= c <= 11171 and c % 28 else b
+
 def embed(t):
     global _e
     _e = _e or TextEmbedding('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')
@@ -58,7 +62,7 @@ def archive_answer(question):
                     RETURN m.name AS mid, o1.rate AS r1, o2.rate AS r2, o1.rcept AS id1, o2.rcept AS id2 LIMIT 3''', a=ent, b=r['entity2'])
         if path:
             p = path[0]; eff = round(p['r1'] * p['r2'] / 100, 2)
-            return ans('답', f"직접 보유 없음, {p['mid']} 경유 {eff}%", f"{ent}는 {r['entity2']}를 직접 보유하지 않고 {p['mid']}({p['r1']}%)를 거쳐 보유합니다. {p['mid']}의 {r['entity2']} 지분율 {p['r2']}%를 곱한 간접 지분은 {eff}%입니다(2026-06-30 기준, 공시 {p['id1']}, {p['id2']}).", [p['id1'], p['id2']], tr)
+            return ans('답', f"직접 보유 없음, {p['mid']} 경유 {eff}%", f"{ent}{josa(ent)} {r['entity2']}{josa(r['entity2'],'을','를')} 직접 보유하지 않고 {p['mid']}({p['r1']}%)를 거쳐 보유합니다. {p['mid']}의 {r['entity2']} 지분율 {p['r2']}%를 곱한 간접 지분은 {eff}%입니다(2026-06-30 기준, 공시 {p['id1']}, {p['id2']}).", [p['id1'], p['id2']], tr)
         return ans('보류', '', f"공시 그래프에 {ent}와 {r['entity2']} 사이 지분 관계가 없어 답하지 않습니다.", [], tr)
     if met == '실적' and r['account']:
         rows = {(x['p'], x['rs']): x for x in q("MATCH (:Company {key:'00181712'})-[:REPORTED]->(f:FinFact)-[:FROM]->(fi:Filing) WHERE f.account=$a RETURN f.period AS p, f.value AS v, f.restated AS rs, fi.rcept AS id", a=r['account'])}
@@ -78,7 +82,7 @@ def archive_answer(question):
                 p0 = round((cur['v'] - orig['v']) / abs(orig['v']) * 100, 1)
                 note = f" 원래 {base} 보고서 값 {orig['v'] / 1e12:.2f}조원으로 계산하면 {p0:+.1f}%가 되지만, 최신 보고서가 비교 수치를 {b['v'] / 1e12:.2f}조원으로 고쳐 실었습니다."
             return ans('답', f'{pct:+.1f}%', f"SK {r['period']} 연결 {r['account']} {cur['v'] / 1e12:.2f}조원은 {base} {b['v'] / 1e12:.2f}조원 대비 {pct:+.1f}%입니다(공시 {cur['id']}).{note}", [cur['id'], b['id']], tr)
-        return ans('답', f"{cur['v'] / 1e12:.2f}조원", f"SK {r['period']} 연결 {r['account']}는 {cur['v'] / 1e12:.2f}조원입니다(공시 {cur['id']}).", [cur['id']], tr)
+        return ans('답', f"{cur['v'] / 1e12:.2f}조원", f"SK {r['period']} 연결 {r['account']}{josa(r['account'])} {cur['v'] / 1e12:.2f}조원입니다(공시 {cur['id']}).", [cur['id']], tr)
     if met in ('NAV 대비 할인율', '목표 할인율', '목표주가', '투자의견', '순차입금', 'NAV') and ent:
         rows = q('''MATCH (f:Fact {entity:$e, metric:$m})-[:FROM]->(c:Chunk)-[:PART_OF]->(d:Report)
                     RETURN f.value AS v, f.unit AS u, f.eff_date AS ed, f.report_date AS rd, f.history_row AS h, f.quote AS quote, c.page AS page, d.title AS title, c.id AS id''', e=ent, m=met)
@@ -99,7 +103,7 @@ def archive_answer(question):
             per = '; '.join(f"{v}{unit}: " + ', '.join(sorted({f"{x['title']} {x['page']}쪽" for x in latest if norm_val(x['v']) == v})) for v in vals)
             return ans('충돌', vals, f"{top} 기준 {ent}의 {met} 값이 출처마다 다릅니다. {per}. 어느 값이 맞는지 확인이 필요합니다.", [x['id'] for x in latest], tr)
         prev = next((o for o in older if o[1] != vals[0]), None)
-        txt = f"{top} 기준 {ent}의 {met}는 {vals[0]}{unit}입니다(근거: {src})." + (f" 이전 {prev[0]} 값 {prev[1]}{unit}에서 바뀌었습니다." if prev and not r['date'] else '')
+        txt = f"{top} 기준 {ent}의 {met}{josa(met)} {vals[0]}{unit}입니다(근거: {src})." + (f" 이전 {prev[0]} 값 {prev[1]}{unit}에서 바뀌었습니다." if prev and not r['date'] else '')
         return ans('답', vals[0], txt, [x['id'] for x in latest], tr)
     return ans('보류', '', '질문을 아카이브 항목으로 판별하지 못해 답하지 않습니다.', [], tr)
 _sc = {}

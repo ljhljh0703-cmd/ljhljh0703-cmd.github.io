@@ -41,3 +41,19 @@ def jparse(t):
             depth -= 1
             if depth == 0: return json.loads(t[st:i + 1])
     raise ValueError('unclosed json: ' + t[-200:])
+
+def ex_chat(prompt, system='', max_tokens=6000):
+    """K-엑사원(OpenAI 호환 API) 호출. 추론 과정을 뺀 답만 돌려줌"""
+    import pathlib, re as _re, time as _t
+    k = pathlib.Path('/root/.exaone_key').read_text().strip()
+    msgs = ([{'role': 'system', 'content': system}] if system else []) + [{'role': 'user', 'content': prompt}]
+    body = json.dumps({'model': 'k-exaone', 'messages': msgs, 'max_tokens': max_tokens, 'temperature': 0, 'reasoning_effort': 'low'}).encode()
+    for i in range(4):
+        try:
+            req = urllib.request.Request('https://api.exaone.ai/v1/chat/completions', data=body, headers={'Authorization': 'Bearer ' + k, 'content-type': 'application/json'})
+            d = json.load(urllib.request.urlopen(req, timeout=240))
+            return _re.sub(r'<think>.*?</think>', '', d['choices'][0]['message']['content'], flags=_re.S).strip()
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403): raise
+            _t.sleep(10 * (i + 1))
+    raise RuntimeError('엑사원 호출 실패')
