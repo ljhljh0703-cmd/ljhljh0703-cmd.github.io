@@ -22,13 +22,24 @@ def sub_names():
     global _subs
     _subs = _subs or [r['n'] for r in q("MATCH (:Company {holdco:true})-[:OWNS]->(c:Company) WHERE c.listed RETURN DISTINCT c.name AS n")]
     return _subs
+_rdates = None
+def report_dates():
+    global _rdates
+    _rdates = _rdates or [r['d'] for r in q("MATCH (r:Report) RETURN DISTINCT r.date AS d ORDER BY d")]
+    return _rdates
 def parse_date(t):
     m = re.search(r'(20\d\d)[.\-년\s]+(\d{1,2})[.\-월\s]+(\d{1,2})', t)
-    return f'{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}' if m else ''
+    if m: return f'{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}'
+    # 연도 없는 날짜(10/31, 9월 23일자): 같은 월일의 가장 최근 리포트로 읽고, 없으면 그 월일 그대로 둬서 보류로 보낸다
+    m = re.search(r'(?<![\d.])(\d{1,2})\s*/\s*(\d{1,2})(?![\d/])', t) or re.search(r'(?<!\d)(\d{1,2})\s*월\s*(\d{1,2})\s*일', t)
+    if not m: return ''
+    md = f'{int(m.group(1)):02d}-{int(m.group(2)):02d}'
+    hit = [d for d in report_dates() if d.endswith(md)]
+    return hit[-1] if hit else f'0000-{md}'
 def route(question):
     qq = question.replace(' ', '')
     tail = question
-    toks = [re.sub(r'(의|은|는|이|가|을|를|에서|와|과)$', '', t) for t in re.findall(r'[0-9A-Za-z가-힣㈜]+', question)]
+    toks = [re.sub(r'(의|은|는|이|가|을|를|에서|에|와|과)$', '', t) for t in re.findall(r'[0-9A-Za-z가-힣㈜]+', question)]
     ent = next((t for t in toks if t in HOLD), '')
     if '합산' in question or '9개사' in qq or '커버리지' in question: ent = '9개사 합산' if not ent or ent == 'SK' else ent
     met = next((m for m, p in METRIC if re.search(p, question)), '기타')

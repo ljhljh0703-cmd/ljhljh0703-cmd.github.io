@@ -56,6 +56,9 @@ demo = [r for r in ev['rows'] if r['q'] == PIN]
 for t, n in want.items():
     rows = sorted(pick[t], key=lambda r: (not r['ok_archive'], r['ok_top']))
     demo += [r for r in rows if r['q'] != PIN][:n]
+pr = json.load(open(D + 'para/para_run.json'))
+PARA = ['SK증권 10/31 리포트에서 SK TP 얼마였어?', 'SK증권 9월 23일자 리포트의 삼성물산 디스카운트율은?', 'SK증권 5/19 리포트에서 CJ에 대한 의견은?']
+demo = [dict(r, type='바꿔 말한 질문') for q0 in PARA for r in pr['rows'] if r['q'] == q0] + demo
 for r in demo:
     for k in ('archive', 'base_top', 'base_latest', 'base_rag'):
         if k not in r: continue
@@ -73,6 +76,6 @@ def _jq(t):
 for r in demo: r['q'] = _jq(r['q'])
 data = {'meta': meta, 'companies': cos, 'demo': demo, 'eval': {k: v for k, v in ev.items() if k != 'rows'}, 'checker': {k: v for k, v in ck.items() if k != '놓친 예와 오탐 예'},
         'comment': {'text': cm['text'], 'tries': [{'try': x['try'], 'errors': x['errors']} for x in cm['log']], 'refs': cm['refs']},
-        'brief': {k: brief[k] for k in ('since', 'until', 'total', 'head', 'stats')}}
+        'brief': {k: brief[k] for k in ('since', 'until', 'total', 'head', 'stats')}, 'para': {k: v for k, v in pr.items() if k != 'rows'}}
 open(OUT + 'data.js', 'w').write('window.DATA=' + json.dumps(data, ensure_ascii=False) + ';\n')
 print('ok', len(demo), os.path.getsize(OUT + 'data.js'))
