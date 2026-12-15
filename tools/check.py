@@ -109,6 +109,7 @@ def main():
     for p in pages:
         t = p.read_text(encoding="utf-8", errors="ignore")
         t = re.sub(r"<style.*?</style>", "", t, flags=re.S)
+        t = re.sub(r"^const D = \{.*$", "", t, flags=re.M)   # 페이지에 박은 시연 기록(모델 답 원문)은 금지 표현 검사에서 뺌 (작가 승인 2026-12-15)
         for b in BANNED:
             if b in t: errors.append(f"{p.relative_to(ROOT)}: 금지 표현 「{b}」")
     for w in warnings: print(" ⚠", w)
