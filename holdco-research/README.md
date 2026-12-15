@@ -3,6 +3,7 @@
 증권사 공개 리포트와 DART 공시를 지식 그래프 하나로 묶어, 애널리스트 질문에 기준일과 근거 쪽수를 붙여 답한다. 같은 날 값이 둘이면 충돌로 표시하고, 근거가 없으면 보류한다. 그래프 위에서 분기 실적 코멘트와 공시 브리프를 쓰고, 숫자는 규칙 검산을 통과한 것만 내보낸다.
 
 - 시연 화면: https://ljhljh0703-cmd.github.io/holdco-research/
+- 시연 영상(94초): [demo.mp4](demo.mp4)
 - 평가 기록: [EVAL.md](EVAL.md)
 - 회사 노트(그래프에서 만든 위키 문서): [notes/index.md](notes/index.md)
 
