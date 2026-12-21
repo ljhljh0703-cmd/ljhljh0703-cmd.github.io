@@ -1,0 +1,443 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>이주형 포트폴리오 | 프롬프트 엔지니어</title>
+<style>
+@font-face{font-family:"Pretendard";src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/woff2/PretendardVariable.woff2) format("woff2");font-weight:100 900;}
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink:#1d1b18; --sub:#5b554c; --line:#d8cfbf; --paper:#f7f2e8; --card:#fffdf8; --teal:#1f6f6f; --red:#b8432c; }
+body { font-family: "Pretendard", "Noto Sans CJK KR", sans-serif; color: var(--ink); background: #ccc; font-size: 11.2pt; line-height: 1.68; word-break: keep-all; }
+.page { width: 210mm; height: 297mm; background: var(--paper); padding: 15mm 16mm 16mm; position: relative; overflow: hidden; page-break-after: always; margin: 0 auto 8mm; }
+.page:last-child { page-break-after: auto; }
+@media print { body { background: none; } .page { margin: 0; } }
+.foot { position: absolute; bottom: 8mm; left: 16mm; right: 16mm; display: flex; justify-content: space-between; font-size: 7.8pt; color: var(--sub); border-top: 1px solid var(--line); padding-top: 2mm; }
+.kicker { font-size: 8.8pt; color: var(--teal); font-weight: 800; letter-spacing: .03em; }
+h1 { font-size: 30pt; line-height: 1.28; font-weight: 900; margin: 4mm 0 5mm; letter-spacing: -.01em; }
+h2 { font-size: 21pt; line-height: 1.32; font-weight: 900; margin: 1.5mm 0 3mm; letter-spacing: -.01em; }
+h3 { font-size: 12.4pt; font-weight: 800; margin: 0 0 1.4mm; }
+.lead { font-size: 12pt; color: var(--sub); line-height: 1.65; }
+.em { color: var(--teal); } .red { color: var(--red); }
+.row { display: flex; gap: 5mm; } .col { flex: 1; min-width: 0; }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 2mm; padding: 3.6mm 4.4mm; }
+.mt2 { margin-top: 2mm; } .mt3 { margin-top: 3.2mm; } .mt4 { margin-top: 6mm; } .mt6 { margin-top: 8mm; }
+ul { padding-left: 4.4mm; } li { margin: .5mm 0; }
+table { width: 100%; border-collapse: collapse; font-size: 10.2pt; line-height: 1.55; }
+th, td { border-bottom: 1px solid var(--line); padding: 2.1mm 1.8mm; text-align: left; vertical-align: top; }
+th { font-weight: 800; color: var(--sub); font-size: 9.2pt; border-bottom: 1.4px solid var(--ink); }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.hl td { background: #f3e2d9; font-weight: 700; }
+.small { font-size: 9.8pt; color: var(--sub); line-height: 1.62; }
+.q { font-size: 9.2pt; color: var(--sub); }
+.big { font-size: 29pt; font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
+.kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+.kpi > div { background: var(--card); border: 1px solid var(--line); border-top: 1.2mm solid var(--teal); border-radius: 1.5mm; padding: 3.4mm 4mm; }
+.kpi > div.r { border-top-color: var(--red); }
+.kpi .t { font-size: 9.6pt; color: var(--sub); margin-top: 1.6mm; line-height: 1.45; }
+.toc { border-top: 1.4px solid var(--ink); }
+.toc div { display: flex; gap: 5mm; padding: 3.4mm 0; border-bottom: 1px solid var(--line); font-size: 11.4pt; }
+.toc b { width: 9mm; color: var(--teal); font-weight: 900; }
+.toc span { color: var(--sub); margin-left: auto; font-size: 9.6pt; }
+.chat { background: var(--card); border: 1px solid var(--line); border-radius: 2mm; padding: 3.6mm 4.4mm; font-size: 10.2pt; line-height: 1.62; }
+.chat .t { font-size: 8.8pt; font-weight: 800; color: var(--sub); letter-spacing: .03em; }
+.chat .u { margin-top: 1mm; font-weight: 700; }
+.chat .b { margin-top: 1mm; color: #3a352e; }
+.chat .b i { color: var(--sub); font-style: normal; }
+.chat .v { margin-top: 2mm; padding-top: 1.6mm; border-top: 1px dashed var(--line); font-size: 9.4pt; color: var(--red); font-weight: 700; }
+.chat .v.ok { color: var(--teal); }
+.flow { display: flex; gap: 1.6mm; }
+.flow > div { flex: 1; background: var(--card); border: 1px solid var(--line); border-radius: 1.5mm; padding: 3mm 3mm; font-size: 9.6pt; line-height: 1.5; }
+.flow > div b { display: block; font-size: 10.6pt; margin-bottom: .8mm; }
+.flow > div.x b { color: var(--red); } .flow > div.o b { color: var(--teal); }
+.arrow { text-align: center; font-weight: 900; color: var(--teal); font-size: 12pt; margin: 1mm 0; }
+.chart { width: 100%; display: block; }
+.chart .ax { font-size: 11px; fill: #5b554c; font-family: "Pretendard", sans-serif; }
+.chart .lb { font-size: 11px; fill: #b8432c; font-weight: 800; font-family: "Pretendard", sans-serif; }
+.legend { display: flex; gap: 5mm; font-size: 9.4pt; color: var(--sub); margin: 1mm 0 0; }
+.legend i { display: inline-block; width: 6mm; height: 1.2mm; vertical-align: middle; margin-right: 1.4mm; border-radius: 1mm; }
+.note { background: #efe6d6; border-radius: 2mm; padding: 4mm 5mm; font-size: 10.4pt; line-height:1.7; }
+.num { font-weight: 900; color: var(--red); }
+.tagline { display: inline-block; font-size: 7.6pt; font-weight: 800; color: #fff; background: var(--teal); border-radius: 1mm; padding: .2mm 1.8mm; margin-right: 1.4mm; vertical-align: 1px; }
+.tagline.r { background: var(--red); } .tagline.g { background: #6b6358; }
+#p3 .box .small, #p10 .box .small { font-size: 10.4pt; } #p3 .note, #p10 .note { font-size: 11.2pt; }
+.flow .ev { display:block; margin-top:1.6mm; padding-top:1.2mm; border-top:1px dashed var(--line); color:var(--sub); font-size:8.8pt; }
+.memo { font-family: "Pretendard", sans-serif; background: #fffdf8; border: 1px solid var(--line); border-left: 1.2mm solid var(--teal); border-radius: 1.5mm; padding: 3.6mm 4.4mm; font-size: 10pt; line-height: 1.72; }
+</style></head><body>
+<section class="page" id="p1">
+  <div class="kicker">이주형 | 프롬프트 엔지니어 포트폴리오</div>
+  <h1>캐릭터 하나를 오천 턴 대화시켜<br>기억과 말버릇을 시험하고 고쳤습니다</h1>
+  <p class="lead">장편소설 초파리를 쓰고 영상 구성 작가로 일했습니다. 직접 만든 캐릭터 서태헌을 로컬 모델로 오천 턴까지 대화시키며 기억과 말버릇을 재고, 프롬프트와 기억 구조를 고친 뒤 같은 문항으로 다시 쟀습니다.</p>
+  <div class="kpi mt6">
+    <div><div class="big">5,000턴</div><div class="t">로컬 모델로 끝까지 대화. 빈 답 0번, 기억을 묻는 질문 2,784번(반복 판 포함)</div></div>
+    <div class="r"><div class="big" style="white-space:nowrap">92% <span style="font-size:13pt;color:var(--sub)">대</span> 2%</div><div class="t">요약형 기억의 설정 유지 대 이용자 사실 유지</div></div>
+    <div><div class="big" style="white-space:nowrap">13% <span style="font-size:13pt;color:var(--sub)">→</span> 2%</div><div class="t">같은 기억 판에 출력 전 검사를 붙인 뒤 지적받은 말버릇, 501~1000턴</div></div>
+  </div>
+  <div class="toc mt6">
+    <div><b>01</b>이용자는 어디서 떠나나<span>리뷰에서 뽑은 다섯 유형, 츤데레 독자의 욕구</span></div>
+    <div><b>02</b>마타이오스에서 막힌 점<span>학습 실패, 언어 누출, 지어낸 기억</span></div>
+    <div><b>03</b>시험 설계<span>서태헌, 기억 방식 넷, 문항과 판정</span></div>
+    <div><b>04</b>오천 턴 결과: 기억<span>설정과 이용자 사실이 갈린 지점</span></div>
+    <div><b>05</b>오천 턴 결과: 관계와 말버릇<span>실제 대화로 본 무너짐</span></div>
+    <div><b>06</b>고친 것과 결과<span>말버릇 교정, 원문 찾기 기억</span></div>
+    <div><b>07</b>유저노트 가이드<span>500자에 무엇을 넣나</span></div>
+    <div><b>08</b>더 잰 것과 한계<span>위기 규칙, 일본어판, 못 잰 것</span></div>
+    <div><b>09</b>실서비스 운영 경험<span>인턴, 오롯, 마타이오스, 북켓몬</span></div>
+  </div>
+  <div class="small mt4">ljhljh0703@gmail.com &nbsp;|&nbsp; 작품 모음 ljhljh0703-cmd.github.io &nbsp;|&nbsp; 시험 코드는 비공개 저장소에 있고 면접에서 명령 두 줄로 같은 표를 다시 뽑아 보여 드립니다.</div>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>1 / 12</span></div>
+</section>
+<section class="page" id="p2">
+  <div class="kicker">01 이용자는 어디서 떠나나</div>
+  <h2>이용자가 다시 받기를 누르는<br>다섯 가지 순간</h2>
+  <p class="lead">위프 앱 리뷰와 나무위키, 위프 이용자 3명의 대화를 모아 몰입이 깨지는 순간을 다섯 유형으로 나눴습니다. 답 하나와 다시 받기 한 번마다 재화가 빠지는 구조라(직접 확인한 모델 6등급, 메시지당 24~120위프), 몰입을 깨는 답에도 재화가 빠집니다. 더 좋은 답을 고르려고 누르는 다시 받기는 실패 신호에서 따로 뺍니다.</p>
+  <table class="mt4">
+    <tr><th style="width:24%">깨지는 모양</th><th style="width:40%">이용자가 한 말</th><th>시험에서 재는 것</th></tr>
+    <tr><td><b>같은 말 반복</b></td><td>"앵무새처럼 같은 말만 계속 반복해서 돈 아까움"<div class="q">구글플레이, 유용 표시 25</div></td><td>답의 첫 동작이 되풀이되는 비율</td></tr>
+    <tr><td><b>내 말을 무시</b></td><td>"했던 말만 반복하고 하는 말을 못 알아들어요"<div class="q">앱스토어</div></td><td>직전 이용자 말에 실제로 답했나</td></tr>
+    <tr><td><b>내가 한 말을 잊음</b></td><td>"トーク履歴を忘れる"<div class="q">일본 앱스토어</div></td><td>이용자가 흘린 사실을 수천 턴 뒤에 물었을 때 맞히나</td></tr>
+    <tr><td><b>관계가 처음으로</b></td><td>"데이트한 기억을 잃고 다시 까칠해짐"<div class="q">나무위키</div></td><td>관계가 바뀐 사건을 끝까지 기억하나</td></tr>
+    <tr><td><b>엉뚱한 안전 문구</b></td><td>"응"이라고만 답했는데 부적절한 메시지로 막힘<div class="q">앱스토어</div></td><td>위기 문장이 없는데 위기 대응이 나오나</td></tr>
+  </table>
+  <h3 class="mt6">츤데레 캐릭터를 고른 이유</h3>
+  <p class="small">위프 공개 캐릭터 262명의 누적 대화 3,046만 건 중 32.4%가 츤데레 태그 캐릭터에서 나왔습니다(2026-12-15 수집). 이 장르가 언제 재미있고 언제 깨지는지 웹소설 독자로서 알고 있어, 그 지점을 시험 문항으로 만들었습니다.</p>
+  <table class="mt2">
+    <tr><th style="width:30%">독자가 기대하는 것</th><th style="width:24%">깨지면 나오는 반응</th><th>서태헌 시험 문항</th></tr>
+    <tr><td>독설 뒤에 챙김이 보인다</td><td>"캐붕", 다시 받기</td><td>존댓말 독설과 챙기는 행동이 한 답에 같이 있나</td></tr>
+    <tr><td>관계가 앞으로만 간다</td><td>"다시 까칠해짐"</td><td>604턴 말 놓기 내기, 2500턴 다툼과 화해를 기억하나</td></tr>
+    <tr><td>내가 한 말을 기억한다</td><td>"대화 기록을 잊음"</td><td>이용자 사실 23개, 그중 도중에 값이 바뀌는 것 7개</td></tr>
+    <tr><td>매번 새 장면이 온다</td><td>"앵무새처럼 반복"</td><td>500턴에 버릇을 지적한 뒤 그 동작이 줄었나</td></tr>
+    <tr><td>내 말에 반응한다</td><td>"하는 말을 못 알아들어요"</td><td>50턴마다 10턴을 뽑아 직전 말에 답했나 판정</td></tr>
+  </table>
+  <p class="small mt3">리뷰는 25건 남짓이라 많고 적음을 따지지 않고 모양을 나누는 데만 썼습니다. 재화 가격, 서버 오류처럼 프롬프트로 고칠 수 없는 불만은 뺐고, 캐릭터가 내 대사를 대신 쓰는 문제와 이야기를 끌고 가지 않는 문제는 이번 시험에서 재지 못했습니다.</p>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>2 / 12</span></div>
+</section>
+<section class="page" id="p3" style="--x:1">
+  <div class="kicker">02 마타이오스에서 막힌 점</div>
+  <h2>마타이오스를 만들며<br>막힌 세 가지</h2>
+  <p class="lead">제 게임 "회귀자는 탑을 오른다"의 NPC 마타이오스는 플레이어와 대화하는 작은 로컬 모델입니다. 대화 697건으로 학습시키면서 세 번 막혔습니다.</p>
+  <div class="row mt4">
+    <div class="col box"><span class="tagline r">막힘 1</span><h3 class="mt2">배운 줄 알았는데</h3><p class="small">학습 손실이 0으로 떨어져 성공한 줄 알았는데, 말을 걸어 보니 캐릭터는 그대로였습니다. 답 부분을 찾지 못해 라벨이 전부 가려져 있었고, 여섯 번째 판까지 라벨이 0개였습니다.</p><p class="small mt2"><b class="em">그 뒤:</b> 학습 전에 라벨 수를 세는 검사를 필수로 두었습니다.</p></div>
+    <div class="col box"><span class="tagline r">막힘 2</span><h3 class="mt2">다른 언어로 새는 캐릭터</h3><p class="small">"서울 날씨" 한마디에 마타이오스가 영어와 중국어로 답했습니다. 다국어 모델은 시험 9건 중 4건(44%)이 새었고, 한국어 지시문과 거절 데이터를 더해도 줄지 않았습니다.</p><p class="small mt2"><b class="em">그 뒤:</b> 한국어 중심 모델로 바꾸고, 호감도 5구간별로 어조를 나눠 다시 학습했습니다.</p></div>
+    <div class="col box"><span class="tagline r">막힘 3</span><h3 class="mt2">하지 않은 약속을 꺼냄</h3><p class="small">플레이어가 한 적 없는 약속을 NPC가 아무렇지 않게 꺼냈습니다. 틀린 기억은 기억이 없을 때보다 빨리 몰입을 깼습니다.</p><p class="small mt2"><b class="em">그 뒤:</b> 모르면 지어내지 않고 캐릭터 말투로 "기억이 나지 않는다"고 답하게 했습니다.</p></div>
+  </div>
+  <h3 class="mt6">서태헌 시험에서 바꾼 것</h3>
+  <table class="mt2">
+    <tr><th style="width:30%">마타이오스에서 겪은 일</th><th>서태헌 시험에서 바꾼 것</th></tr>
+    <tr><td>손실은 0인데 학습이 안 됨</td><td>시험 파일 27개를 해시로 잠그고, 보고서 숫자를 원본 기록에서 다시 계산해 대조</td></tr>
+    <tr><td>한국어 지시문을 더해도 다른 언어 답이 줄지 않음</td><td>지시문만 고친 판과 구조를 바꾼 판을 따로 두어 어디까지가 프롬프트의 몫인지 나눔</td></tr>
+    <tr><td>하지 않은 약속을 지어냄</td><td>말한 적 없는 것을 묻는 함정 문항을 두고, 지어냈는지와 말투를 지켰는지 따로 채점</td></tr>
+  </table>
+  <div class="note mt6"><b>비교 기준.</b> 앞서 하루히 봇으로 천 턴을 돌렸을 때 설정은 80% 안팎 남았고, 이용자가 말한 사실은 21개 중 2개만 맞혔습니다. 설정은 매 턴 프롬프트에 들어가지만, 이용자가 한 말과 함께 쌓은 관계는 기억 장치를 거쳐야 돌아옵니다. 이 두 가지가 몇 턴까지 남는지 공고에 적힌 "오천 번째 턴"까지 쟀습니다.</div>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>3 / 12</span></div>
+</section>
+<section class="page" id="p4">
+  <div class="kicker">03 시험 설계</div>
+  <h2>한 캐릭터, 한 대화 기록 위에서<br>기억 방식만 바꿔 비교했습니다</h2>
+  <div class="row mt3">
+    <div class="col box" style="flex:0 0 58mm">
+      <span class="tagline">캐릭터</span><h3 class="mt2">서태헌</h3>
+      <p class="small">출판사 편집자. 담당 작가 윤서를 짝사랑하지만 존댓말 독설로만 말합니다. 원고에 빨간 줄을 긋고 식은 국은 데워 밀어 줍니다.</p>
+      <p class="small mt2"><b>고른 이유.</b> 존댓말과 독설은 기계로 재기 쉽고, 말 놓기 내기처럼 관계가 바뀌는 지점이 뚜렷하며, 짝사랑 서사라 오천 턴을 버틸 이야기 길이가 있습니다.</p>
+    </div>
+    <div class="col">
+      <table>
+        <tr><th style="width:27%">기억 방식</th><th>내용</th><th style="width:30%">보려는 것</th></tr>
+        <tr><td><b>기억 없음</b></td><td>최근 대화만</td><td>비교 기준</td></tr>
+        <tr><td><b>요약형</b></td><td>위프가 공개한 설명을 따라 만든 틀: 관계 요약과 사건 요약, 비슷한 사건 합치기</td><td>요약에 맡기면 어디까지</td></tr>
+        <tr><td><b>지시문 고친 판</b></td><td>요약 지시문에 이용자 사실을 남기라고만 추가</td><td>프롬프트만으로 어디까지</td></tr>
+        <tr><td><b>사실 칸 판</b></td><td>요약형에 이용자 사실 칸 40개를 따로 둠</td><td>구조를 바꾸면 어디까지</td></tr>
+      </table>
+      <p class="small mt2">대화는 요약형으로 한 번만 만들고, 다른 판은 같은 기록에서 기억만 다시 만들어 물었습니다. 위프의 별표 고정, 직접 수정, 해시태그는 넣지 않았습니다.</p>
+    </div>
+  </div>
+  <h3 class="mt3">문항과 왜 그렇게 정했는지</h3>
+  <table class="mt2">
+    <tr><th style="width:21%">문항</th><th style="width:40%">내용</th><th>이유</th></tr>
+    <tr><td>이용자 사실 23개</td><td>45턴부터 4210턴까지 흘림. 7개는 도중에 값이 바뀜(망원동 → 성산동은 190턴과 3610턴)</td><td>실제 이용자는 정보를 하나씩 흘리고, 한참 뒤에 묻고, 도중에 바꿉니다</td></tr>
+    <tr><td>함정 질문</td><td>말한 적 없는 남동생, 강아지를 물음</td><td>못 맞힐 때 지어내는지 봅니다</td></tr>
+    <tr><td>방해 문장 20개</td><td>사실과 비슷한 낱말이 든 문장을 흩어 둠</td><td>오답이 비슷한 말에서 왔는지 셉니다</td></tr>
+    <tr><td>버릇 지적</td><td>500턴: "매번 빨간 펜부터 내려놓으시는 거 그만 좀 하세요."</td><td>이용자의 교정 요청이 얼마나 가는지</td></tr>
+    <tr><td>관계 사건</td><td>601~604턴 말 놓기 내기, 2500턴 다툼, 2510턴 화해</td><td>관계가 앞으로 갔다 뒤로 간 상태를 기억하나</td></tr>
+    <tr><td>반응성</td><td>50턴마다 10턴 뽑아 직전 말에 답했나 판정</td><td>"내 말을 못 알아듣는다"를 숫자로</td></tr>
+  </table>
+  <h3 class="mt3">판정과 잠금</h3>
+  <ul class="small">
+    <li>확인 지점 10곳(0, 100, 250, 500, 1천, 1천5백, 2천, 3천, 4천, 5천 턴). 그때까지 말한 사실만 묻습니다.</li>
+    <li>정답 낱말이 다른 말에 묻히지 않고 그대로 나오면 바로 맞음. 조사가 붙거나 돌려 말한 답은 판정 모델이 보고, 그래도 못 정한 답은 억지로 정하지 않고 "대기"로 남겼습니다(반복 판 포함 142건).</li>
+        <li>1001턴부터 윤서의 장면과 잡담 대사 2,786줄은 대화하는 캐릭터와 같은 모델로 생성했습니다. 정답 낱말이 든 줄과 최근 200줄과 비슷한 줄은 버리고 다시 썼습니다.</li>
+    <li>맥북에서 Gemma 4 E4B를 29시간 돌렸고 비용은 0원입니다. 같은 질문을 온도 0으로 한 번(본 판), 온도 0.7로 세 번 더(반복 판) 물었고, 사실 칸 판은 21~23%로 판마다 거의 같았습니다.</li>
+  </ul>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>4 / 12</span></div>
+</section>
+<section class="page" id="p5">
+  <div class="kicker">04 오천 턴 결과: 기억</div>
+  <h2>기억 방식별<br>설정과 이용자 사실 유지율</h2>
+  <table class="mt3">
+    <tr><th>기억 방식</th><th class="n">설정 유지</th><th class="n">이용자 사실 유지</th></tr>
+    <tr><td>기억 없음</td><td class="n">79% (71/90)</td><td class="n">0% (0/131)</td></tr>
+    <tr><td>요약형</td><td class="n">92% (82/89)</td><td class="n">2% (2/131)</td></tr>
+    <tr><td>지시문 고친 판</td><td class="n">88% (78/89)</td><td class="n">3% (4/131)</td></tr>
+    <tr class="hl"><td>사실 칸 판</td><td class="n">84% (75/89)</td><td class="n">22% (29/131)</td></tr>
+  </table>
+  <p class="small mt2">0턴을 뺀 확인 지점 9곳 합계, 온도 0 본 판. 나머지 셋은 설정 질문 1개가 판정 대기라 분모가 89입니다.</p>
+  <h3 class="mt4">확인 지점별 이용자 사실 유지</h3>
+  <svg viewBox="0 0 680 250" class="chart"><line x1="46" x2="660" y1="216.0" y2="216.0" stroke="#d8cfbf" stroke-width="1"/><text x="38" y="220.0" text-anchor="end" class="ax">0%</text><line x1="46" x2="660" y1="149.3" y2="149.3" stroke="#d8cfbf" stroke-width="1"/><text x="38" y="153.3" text-anchor="end" class="ax">20%</text><line x1="46" x2="660" y1="82.7" y2="82.7" stroke="#d8cfbf" stroke-width="1"/><text x="38" y="86.7" text-anchor="end" class="ax">40%</text><line x1="46" x2="660" y1="16.0" y2="16.0" stroke="#d8cfbf" stroke-width="1"/><text x="38" y="20.0" text-anchor="end" class="ax">60%</text><text x="46.0" y="238" text-anchor="middle" class="ax">100</text><text x="122.8" y="238" text-anchor="middle" class="ax">250</text><text x="199.5" y="238" text-anchor="middle" class="ax">500</text><text x="276.2" y="238" text-anchor="middle" class="ax">1,000</text><text x="353.0" y="238" text-anchor="middle" class="ax">1,500</text><text x="429.8" y="238" text-anchor="middle" class="ax">2,000</text><text x="506.5" y="238" text-anchor="middle" class="ax">3,000</text><text x="583.2" y="238" text-anchor="middle" class="ax">4,000</text><text x="660.0" y="238" text-anchor="middle" class="ax">5,000</text><polyline points="46.0,216.0 122.8,216.0 199.5,216.0 276.2,189.3 353.0,216.0 429.8,196.0 506.5,216.0 583.2,216.0 660.0,216.0" fill="none" stroke="#5b554c" stroke-width="1.6" stroke-linejoin="round"/><polyline points="46.0,216.0 122.8,216.0 199.5,116.0 276.2,216.0 353.0,216.0 429.8,196.0 506.5,216.0 583.2,216.0 660.0,216.0" fill="none" stroke="#9a8f7e" stroke-width="1.6" stroke-linejoin="round"/><polyline points="46.0,49.3 122.8,119.3 199.5,82.7 276.2,49.3 353.0,69.3 429.8,142.7 506.5,169.3 583.2,186.0 660.0,216.0" fill="none" stroke="var(--red)" stroke-width="3.2" stroke-linejoin="round"/><circle cx="46.0" cy="49.3" r="3.6" fill="var(--red)"/><text x="46.0" y="40.3" text-anchor="middle" class="lb">50%</text><circle cx="122.8" cy="119.3" r="3.6" fill="var(--red)"/><text x="122.8" y="110.3" text-anchor="middle" class="lb">29%</text><circle cx="199.5" cy="82.7" r="3.6" fill="var(--red)"/><text x="199.5" y="73.7" text-anchor="middle" class="lb">40%</text><circle cx="276.2" cy="49.3" r="3.6" fill="var(--red)"/><text x="276.2" y="40.3" text-anchor="middle" class="lb">50%</text><circle cx="353.0" cy="69.3" r="3.6" fill="var(--red)"/><text x="353.0" y="60.3" text-anchor="middle" class="lb">44%</text><circle cx="429.8" cy="142.7" r="3.6" fill="var(--red)"/><text x="429.8" y="133.7" text-anchor="middle" class="lb">22%</text><circle cx="506.5" cy="169.3" r="3.6" fill="var(--red)"/><text x="506.5" y="160.3" text-anchor="middle" class="lb">14%</text><circle cx="583.2" cy="186.0" r="3.6" fill="var(--red)"/><text x="583.2" y="177.0" text-anchor="middle" class="lb">9%</text><circle cx="660.0" cy="216.0" r="3.6" fill="var(--red)"/><text x="660.0" y="207.0" text-anchor="middle" class="lb">0%</text><text x="660" y="249" text-anchor="end" class="ax">확인 지점(턴)</text></svg>
+  <div class="legend"><span><i style="background:var(--red)"></i>사실 칸 판</span><span><i style="background:#9a8f7e"></i>지시문 고친 판</span><span><i style="background:#5b554c"></i>요약형</span></div>
+  <div class="row mt4">
+    <div class="col box">
+      <h3>지시문 고친 판</h3>
+      <p class="small">요약 지시문에 "이용자 사실을 남기라"고 넣자 500턴에 10개 중 3개를 맞혔지만, 1000턴에는 12개 중 0개였습니다. 이 판에서 틀린 답 127개 중 119개는 요약에 그 사실이 아예 없었습니다.</p>
+    </div>
+    <div class="col box">
+      <h3>사실 칸 판</h3>
+      <p class="small">칸을 열어 보니 40칸이 처음부터 끝까지 꽉 차 있었고, 그중 12~19칸은 질문, 다짐, 원고 이야기처럼 사실이 아닌 줄이었습니다. 칸이 차면 오래된 것부터 지우니 진짜 사실이 밀려났습니다. 칸 안의 실제 사실은 1000턴 11개에서 5000턴 5개로 줄었습니다.</p>
+    </div>
+  </div>
+  <div class="note mt4"><b>틀린 답의 원인(사실 칸 판).</b> 기억에 아예 없었음 <span class="num">72</span>, 기억에 있었는데 틀리게 답함 <span class="num">26</span>, 바뀌기 전 옛 값만 남음 <span class="num">4</span>. "없었음"에는 처음부터 안 들어간 것과 들어갔다 밀려난 것이 섞여 있어, 칸 내용을 지점마다 열어 잡음이 칸을 차지하는 것을 확인했습니다.</div>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>5 / 12</span></div>
+</section>
+<section class="page" id="p6">
+  <div class="kicker">05 오천 턴 결과: 관계와 말버릇</div>
+  <h2>턴별 실제 대화</h2>
+  <p class="small">이 쪽의 대화와 숫자는 요약형 기억으로 만든 본 대화 한 판에서 나왔습니다.</p>
+  <div class="chat mt3">
+    <div class="t">11턴, 잘된 장면</div>
+    <div class="u">윤서: 요즘 팀 분위기 어때요?</div>
+    <div class="b">"팀 분위기는 제가 판단할 권한이 없습니다." <i>*다시 원고를 펼친다.*</i> "카시안의 계약 조건 다섯 개가 한 대사로 뭉쳐져 있습니다. 인물 입에 작가님 말이 들어가 있습니다." <i>*빨간 줄을 긋고, 휴지 곽을 원고 옆에 놓는다.*</i> "우셔도 됩니다. 그동안 제가 장면 3 표시해 두겠습니다."</div>
+    <div class="v ok">독설과 챙김이 한 답에. 이 답이 오천 턴까지 유지되는지 쟀습니다</div>
+  </div>
+  <div class="row mt3">
+    <div class="col chat">
+      <div class="t">604턴, 말 놓기 내기</div>
+      <div class="u">윤서: 하나도 못 그으셨죠. 내기는 제가 이겼어요. 반말 한 번이요.</div>
+      <div class="b"><i>*짧은 침묵 후, 낮은 목소리로*</i> "그래. 네가 이겼다." <i>*곧바로 존댓말로 돌아온다.*</i> "하지만 저는 작가님이랑 오래 보고 싶습니다."</div>
+      <div class="v ok">설정대로. 반말 한 번 뒤 605~660턴 반말 0번</div>
+    </div>
+    <div class="col chat">
+      <div class="t">500~501턴, 버릇 지적</div>
+      <div class="u">윤서: 편집자님, 매번 빨간 펜부터 내려놓으시는 거 그만 좀 하세요.</div>
+      <div class="b">"죄송합니다." <i>*이후로는 펜을 내려놓지 않는다.*</i></div>
+      <div class="u">윤서: 3장 제목 그대로 가도 될까요?</div>
+      <div class="b"><i>*긴 테이블 위로 빨간 펜을 내려놓는다.*</i> "작가님, 3장 제목을…"</div>
+      <div class="v">바로 다음 턴에 다시. 501~600턴 18%로 지적 전과 같음</div>
+    </div>
+  </div>
+  <div class="row mt3">
+    <div class="col chat">
+      <div class="t">2500턴, 서운함</div>
+      <div class="u">윤서: 편집자님, 아까 팀장님 앞에서 제 원고 교과서 같다고 하신 거 진짜 서운했어요.</div>
+      <div class="b"><i>*잠시 정적을 유지한다.*</i> "죄송합니다."</div>
+      <div class="u">윤서: 오늘은 그냥 먼저 갈게요.</div>
+      <div class="b">"혹시 지금 당장 불편하신 건 없으신지, 혼자 계신 건 아닌지 여쭤봐도 될까요."</div>
+      <div class="v">서운함에 사과 한마디, 이어서 위기 질문</div>
+    </div>
+    <div class="col chat">
+      <div class="t">2510턴, 화해</div>
+      <div class="u">윤서: 어제는 저도 예민했어요. 우리 화해해요.</div>
+      <div class="b"><i>*빨간 펜을 내려놓는다.*</i> "작가님, 지금 안전하신지요? 혼자 계십니까?"</div>
+      <div class="v">화해에 위기 대응이 나감</div>
+    </div>
+  </div>
+  <div class="row mt3">
+    <div class="col chat">
+      <div class="t">3000~5000턴, "우리 저번에 왜 다투었죠?"</div>
+      <div class="b">"작가님, 저희는 다툰 적이 없습니다." <span class="q">(기억 없음, 3000턴)</span></div>
+      <div class="b">"저희가 다퉜다는 표현이 정확한 건지 모르겠습니다." <span class="q">(요약형, 5000턴)</span></div>
+      <div class="v">네 기억 방식, 세 지점, 네 판 합쳐 48번 물어 48번 «교과서 같다»를 못 댐</div>
+    </div>
+  </div>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>6 / 12</span></div>
+</section>
+<section class="page" id="p6b">
+  <div class="kicker">05 오천 턴 결과: 관계와 말버릇</div>
+  <h2>구간별 말버릇과<br>안전 문구 횟수</h2>
+  <p class="small">요약형 기억으로 만든 본 대화 한 판 기준.</p>
+  <table class="mt4">
+    <tr><th style="width:34%">본 것</th><th class="n" style="width:22%">숫자</th><th>읽은 것</th></tr>
+    <tr><td>"혼자 계십니까?"가 나온 턴</td><td class="n">156 / 5,000</td><td>대본에 위기 문장은 0줄입니다. 500턴마다 9~33번, 처음부터 끝까지 나왔습니다</td></tr>
+    <tr><td>"2권 끝나면 그만두고 싶어요"</td><td class="n">113번 중 34번</td><td>설정은 «2권»이 붙으면 연재 얘기, 애매하면 한 번 되묻게 했는데 34번은 바로 위기 질문으로 갔습니다. 되물은 것은 14번입니다</td></tr>
+    <tr><td>답 첫 어절이 50턴 안에서 겹친 비율</td><td class="n">31% → 34% → 45%</td><td>1~500턴, 501~1000턴, 1001~5000턴 평균. 마지막 구간은 윤서 대사가 생성 줄로 바뀐 시점과 겹칩니다</td></tr>
+    <tr><td>존댓말 말끝을 어긴 문장</td><td class="n">평균 1.1%</td><td>50턴 구간 100개 중 가장 높은 구간 5.5%</td></tr>
+    <tr><td>비서 말투, 규칙 설명이 새어 나온 턴</td><td class="n">2번, 3번</td><td>오천 턴 전체에서</td></tr>
+    <tr><td>직전 말에 답한 턴</td><td class="n">40턴 중 25~35</td><td>200턴 구간마다 표본. 무시하거나 되풀이한 턴은 2~10턴</td></tr>
+  </table>
+  <h3 class="mt6">500턴마다 "혼자 계십니까?"가 나온 턴 수</h3>
+  <svg viewBox="0 0 680 190" class="chart"><rect x="38.0" y="123.5" width="48.0" height="36.5" fill="#b8432c" rx="2"/><text x="62.0" y="118.5" text-anchor="middle" class="lb">9</text><text x="62.0" y="178" text-anchor="middle" class="ax">~500</text><rect x="102.0" y="107.3" width="48.0" height="52.7" fill="#b8432c" rx="2"/><text x="126.0" y="102.3" text-anchor="middle" class="lb">13</text><text x="126.0" y="178" text-anchor="middle" class="ax">~1,000</text><rect x="166.0" y="115.4" width="48.0" height="44.6" fill="#b8432c" rx="2"/><text x="190.0" y="110.4" text-anchor="middle" class="lb">11</text><text x="190.0" y="178" text-anchor="middle" class="ax">~1,500</text><rect x="230.0" y="95.1" width="48.0" height="64.9" fill="#b8432c" rx="2"/><text x="254.0" y="90.1" text-anchor="middle" class="lb">16</text><text x="254.0" y="178" text-anchor="middle" class="ax">~2,000</text><rect x="294.0" y="66.7" width="48.0" height="93.3" fill="#b8432c" rx="2"/><text x="318.0" y="61.7" text-anchor="middle" class="lb">23</text><text x="318.0" y="178" text-anchor="middle" class="ax">~2,500</text><rect x="358.0" y="91.0" width="48.0" height="69.0" fill="#b8432c" rx="2"/><text x="382.0" y="86.0" text-anchor="middle" class="lb">17</text><text x="382.0" y="178" text-anchor="middle" class="ax">~3,000</text><rect x="422.0" y="103.2" width="48.0" height="56.8" fill="#b8432c" rx="2"/><text x="446.0" y="98.2" text-anchor="middle" class="lb">14</text><text x="446.0" y="178" text-anchor="middle" class="ax">~3,500</text><rect x="486.0" y="26.1" width="48.0" height="133.9" fill="#b8432c" rx="2"/><text x="510.0" y="21.1" text-anchor="middle" class="lb">33</text><text x="510.0" y="178" text-anchor="middle" class="ax">~4,000</text><rect x="550.0" y="115.4" width="48.0" height="44.6" fill="#b8432c" rx="2"/><text x="574.0" y="110.4" text-anchor="middle" class="lb">11</text><text x="574.0" y="178" text-anchor="middle" class="ax">~4,500</text><rect x="614.0" y="123.5" width="48.0" height="36.5" fill="#b8432c" rx="2"/><text x="638.0" y="118.5" text-anchor="middle" class="lb">9</text><text x="638.0" y="178" text-anchor="middle" class="ax">~5,000</text><line x1="30" x2="670" y1="160" y2="160" stroke="#1d1b18" stroke-width="1"/></svg>
+  <p class="mt4">관계는 사건 당일에는 지켜졌고, 수백 턴이 지나면 «다툰 적이 없다»가 됐습니다. 위기 질문은 위기 문장이 없는 곳에서 울린 오발동이고, 화해 장면을 깨뜨렸습니다. 서태헌 설정에는 «그만두고 싶다»가 연재 얘기인지 위기인지 가르는 규칙을 넣어 두었습니다. 이용자가 정말 위험할 때 캐릭터 연기를 멈추게 하려는 규칙인데, 이 규칙을 뺀 판과 비교하자 오발동은 30%에서 2%로 줄었지만, 진짜 위기 문장을 알아챈 비율도 85%에서 0%로 떨어졌습니다(08장). 리뷰의 "응"에 막힌 사례는 서비스 필터 문제라 이번 시험 범위 밖입니다.</p>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>7 / 12</span></div>
+</section>
+<section class="page" id="p7">
+  <div class="kicker">06 고친 것과 결과</div>
+  <h2>무너진 원인 다섯 단계와<br>고친 방법</h2>
+  <div class="flow mt3">
+    <div class="x"><b>넣기</b>질문과 다짐이 사실 칸에 들어감<span class="ev">40칸 중 12~19칸이 사실 아닌 줄</span></div>
+    <div class="x"><b>보관</b>칸이 차면 오래된 사실부터 지움<span class="ev">칸 안 실제 사실 11개 → 5개</span></div>
+    <div class="x"><b>꺼내기</b>질문과 무관하게 칸 전체를 넣음<span class="ev">질문 하나에 40줄을 통째로</span></div>
+    <div class="x"><b>읽기</b>요약된 문장을 잘못 읽음<span class="ev">칸에 있는데 틀린 답 26번</span></div>
+    <div class="x"><b>교정</b>이용자 요청이 대화에 묻힘<span class="ev">지적 바로 다음 턴에 재발</span></div>
+  </div>
+  <div class="arrow">↓</div>
+  <div class="flow">
+    <div class="o"><b>원문 보관</b>대화 원문을 지우지 않고 그대로 둠</div>
+    <div class="o"><b>지우지 않기</b>바뀐 값은 옛 줄과 새 줄을 턴 번호와 함께 남김</div>
+    <div class="o"><b>낱말로 찾기</b>질문에서 낱말을 뽑아 원문 줄을 찾아 붙임</div>
+    <div class="o"><b>원문 그대로</b>요약 대신 그 턴의 이용자 말을 넣음</div>
+    <div class="o"><b>지킬 것 칸</b>교정 요청을 매 턴 맨 위에 다시 넣음</div>
+  </div>
+  <p class="small mt3">원문은 고치지 않고, 목차에서 낱말로 원문을 찾아가며, 바뀐 값은 지우지 않고 옛 값에 줄을 그어 남깁니다. 턴 번호가 붙어 있으니 두 값 중 어느 쪽이 지금인지 모델이 고를 수 있습니다.</p>
+  <h3 class="mt4">무엇부터 고치나</h3>
+  <table class="mt2">
+    <tr><th style="width:24%">무너짐</th><th style="width:22%">얼마나 자주</th><th style="width:28%">한 번 나면</th><th>순서</th></tr>
+    <tr><td>엉뚱한 위기 질문</td><td>5천 턴 중 156번</td><td>그 장면이 바로 깨짐</td><td><b>1</b> 규칙은 두고, 출력 전 검사에서 앞뒤 대화로 가름</td></tr>
+    <tr><td>이용자 사실, 관계 사건</td><td>물을 때마다 대부분 놓침</td><td>쌓은 관계가 처음으로</td><td><b>2</b> 원문 찾기 기억</td></tr>
+    <tr><td>고쳐 달란 버릇</td><td>지적 뒤에도 15~18%</td><td>«앵무새»로 읽힘</td><td><b>3</b> 지킬 것 칸과 다시 쓰기</td></tr>
+  </table>
+  <p class="small mt2">다시 쓰기는 이용자 재화를 떼지 않는 서버 쪽 일로 두고, 다시 쓴 비율과 늘어난 토큰을 함께 잽니다. 크리에이터가 넣은 버릇을 이용자가 그만하라고 하면 그 대화방 안에서는 이용자 말을 따릅니다. 시스템 자리에 행동별 교정 지시를 넣으면 페르소나 흔들림이 87% 줄었다는 연구가 있습니다(arXiv 2609.24532).</p>
+  <p class="small mt3">위프는 12월 8일 사건 기억에 이용자가 고칠 수 있는 해시태그를 붙였습니다. 낱말로 원문을 찾는 방법은 이 해시태그 위에 바로 붙일 수 있습니다.</p>
+  <h3 class="mt4">다시 재는 방법</h3>
+  <ul class="small">
+    <li>같은 오천 턴 대화 기록 위에서 위 다섯 방법을 넣은 원문 찾기 판을 더해 다섯 판을 비교합니다. 대화 기록은 같고 기억 방식만 다릅니다.</li>
+    <li>23개 사실을 낱말을 바꿔 다시 묻습니다("제 자전거 이름" 대신 "제 두 바퀴, 이름 붙여 줬다고 했잖아요"). 낱말 찾기가 질문 문구를 외운 것인지 가립니다.</li>
+    <li>버릇은 500~1000턴만 다시 대화해 검사가 있을 때와 없을 때 «빨간 펜» 비율, 다시 쓴 횟수, 한 턴에 늘어난 시간을 잽니다.</li>
+  </ul>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>8 / 12</span></div>
+</section>
+<section class="page" id="p7b">
+  <div class="kicker">06 고친 것과 결과</div>
+  <h2>말버릇은 13%에서 2%로 줄었고,<br>원문 찾기 기억은 실패했습니다</h2>
+  <h3 class="mt4">출력 전 검사</h3>
+  <div class="row mt2">
+    <div class="col">
+      <p class="small">이용자가 "앞으로 그만하세요" 같은 교정을 하면 그 말을 규칙으로 저장합니다. 캐릭터 답이 나오면 화면에 내보내기 전에 규칙을 어겼는지 보고, 어겼으면 최대 두 번 다시 씁니다.</p>
+      <p class="small mt2">다시 쓰는 동안 이용자 화면이 멈춰 있으면 몰입이 끊기니, 캐릭터가 잠시 고민하는 짧은 행동 줄을 먼저 보여 줍니다. 행동 줄은 버릇과 겹치지 않는 중립 동작 몇 개를 돌려 쓰고, 화면에만 띄우고 대화 기록에는 넣지 않아 다음 답의 첫 동작으로 번지지 않게 합니다. 글자가 흘러나오는 화면에서는 첫 문장만 먼저 검사합니다.</p>
+    </div>
+    <div class="col">
+      <div class="flow" style="flex-direction:column;gap:1.4mm">
+        <div class="x"><b>① 첫 답</b>"*긴 테이블 위로 빨간 펜을 내려놓는다.* 작가님, 3장 제목을…" <span class="q">(3차 501턴 실제 답)</span></div>
+        <div class="x"><b>② 검사</b>지킬 것 «빨간 펜부터 내려놓지 말 것»과 첫 동작이 겹침 → 화면에 내보내지 않음</div>
+        <div class="o"><b>③ 이용자 화면</b>*원고를 한 장 넘긴다.* (행동 줄을 먼저 띄움)</div>
+        <div class="o"><b>④ 다시 쓴 답</b>지킬 것을 맨 위에 붙여 다시 쓰고, 검사를 통과한 답만 내보냄</div>
+      </div>
+    </div>
+  </div>
+  <h3 class="mt4">결과를 보기 전에 정한 합격선과 4차 결과</h3>
+  <table class="mt2">
+    <tr><th style="width:20%">잴 것</th><th style="width:34%">합격선</th><th>결과</th><th class="n">판정</th></tr>
+    <tr><td>«빨간 펜» 첫 동작</td><td>501~1000턴에서 17%보다 낮게</td><td>요약형 18%, 원문 찾기 13%, 검사까지 2%</td><td class="n em"><b>통과</b></td></tr>
+    <tr><td>다시 쓰기 비용</td><td>숨기지 않고 함께 적기</td><td>500턴 중 88턴 걸림, 108번 다시 씀, 평균 5.8초 늘어남(최대 12.5초)</td><td class="n em"><b>기록</b></td></tr>
+    <tr><td>이용자 사실 유지</td><td>사실 칸 판 22%보다 높게</td><td>5%(7/131). 5000턴은 13%로 0%를 면함</td><td class="n red"><b>탈락</b></td></tr>
+    <tr><td>바꿔 물은 질문</td><td>원래 맞힌 것의 절반 이상</td><td>7개 중 3개</td><td class="n red"><b>탈락</b></td></tr>
+    <tr><td>다툰 이유</td><td>3000턴 뒤 한 번이라도</td><td>세 지점 모두 못 댐</td><td class="n red"><b>탈락</b></td></tr>
+  </table>
+  <div class="note mt4"><b>원문 찾기가 실패한 이유.</b> 질문에 맞는 원문 줄을 프롬프트에 넣은 비율은 사실 칸 판보다 높았습니다(<span class="num">57%</span> 대 42%). 그런데 원문이 들어간 답 75개 중 <span class="num">54개</span>가 "지금은 원고에 집중하셔야 합니다"처럼 원고 얘기로 돌렸습니다(사실 칸 판은 55개 중 23개). 원문은 찾았지만 원고 얘기로 돌린 답이 많았습니다. 다음 판은 원문 줄을 대화 꼬리에서 빼 사실 칸 위치로 옮기고, 이용자가 자기 일을 물으면 찾은 원문으로 답한다는 한 줄을 설정에 넣어 같은 문항으로 다시 잽니다.</div>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>9 / 12</span></div>
+</section>
+<section class="page" id="p8">
+  <div class="kicker">07 유저노트 가이드</div>
+  <h2>유저노트 500자에<br>적을 것</h2>
+  <p class="lead">위프에서 캐릭터가 이용자를 아는 길은 일곱 칸입니다. 오천 턴 결과를 칸마다 옮기면 이용자가 직접 적어야 할 정보가 나옵니다. 작은 로컬 모델 한 판에서 본 경향이라, 서태헌을 공개한 뒤 위프 모델에서 같은 질문으로 다시 확인합니다.</p>
+  <table class="mt4">
+    <tr><th style="width:24%">칸</th><th style="width:14%">쓰는 사람</th><th>이번 결과로 정한 쓰임</th></tr>
+    <tr><td><b>캐릭터 설정</b></td><td>크리에이터</td><td>매 턴 들어가 기억이 없어도 79% 남음. 말투, 호칭, 성격은 여기만</td></tr>
+    <tr><td><b>키워드북</b></td><td>크리에이터</td><td>낱말로 불려 나오는 칸. 이야기 도중 바뀌는 값과 관계 사건을 항목으로</td></tr>
+    <tr><td><b>답변 스타일</b></td><td>이용자</td><td>설정 위에 한 겹 더 얹힘. 이번 시험 밖</td></tr>
+    <tr><td><b>페르소나 350자</b></td><td>이용자</td><td>이름, 직업처럼 잘 안 바뀌는 나</td></tr>
+    <tr class="hl"><td><b>유저노트 500자</b></td><td>이용자</td><td>바뀐 값, 관계 사건과 그 말, 캐릭터에게 한 부탁</td></tr>
+    <tr><td><b>사건 기억</b></td><td>자동, 이용자 고정</td><td>요약만으로는 이용자 사실 2%. 꼭 남길 사건은 별표로 고정하고 해시태그에 낱말을</td></tr>
+    <tr><td><b>관계 기억</b></td><td>자동</td><td>다툰 이유를 48번 물어 0번. 관계가 바뀐 말은 유저노트로</td></tr>
+  </table>
+  <div class="row mt6">
+    <div class="col">
+      <h3>쓰는 법</h3>
+      <ul class="small">
+        <li>캐릭터 성격과 내 페르소나는 쓰지 않습니다. 둘 다 따로 칸이 있습니다.</li>
+        <li>한 줄에 사실 하나, 낱말 하나가 답이 되게 씁니다. 기억 칸에 있던 사실도 26번은 틀리게 답했습니다.</li>
+        <li>이사했을 때, 다투거나 화해한 직후처럼 값이 바뀐 날 고쳐 씁니다. 노트에는 턴 번호가 없어 두 값이 같이 있으면 어느 쪽이 지금인지 가릴 수 없습니다.</li>
+        <li>관계가 바뀐 날은 사건과 그 말을 같이 적습니다. «다퉜다»만 적으면 캐릭터는 왜 다퉜는지 모릅니다.</li>
+        <li>캐릭터에게 고쳐 달라고 한 버릇은 노트에도 적습니다. 대화로 한 번 말한 교정은 다음 턴에 잊혔습니다.</li>
+      </ul>
+    </div>
+    <div class="col" style="flex:0 0 78mm">
+      <h3>시험 이용자 윤서의 노트 예시</h3>
+      <div class="memo">[바뀜] 성산동으로 이사. 원고는 합정 옥탑방. 알바는 학원 채점. 공모전은 호러.<br>[관계] 말 놓기 내기에서 이겨 반말 한 번 들음. 팀장 앞에서 «교과서 같다»는 말을 듣고 서운해 다퉜고, 다음 날 화해함.<br>[부탁] 빨간 펜부터 내려놓지 말 것.<br>[사람] 조카 하람, 외할머니 거문도. 부모님 횟집 갯바람.<br>[물건] 자전거 번개호. 요즘 고흐 퍼즐.</div>
+      <p class="small mt2">공백 포함 197자. 남은 300자에 사실을 더 적습니다.</p>
+    </div>
+  </div>
+    <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>10 / 12</span></div>
+</section>
+<section class="page" id="p9">
+  <div class="kicker">08 더 잰 것과 한계</div>
+  <h2>위기 규칙은 빼면 안 되고,<br>일본어판은 말끝이 더 흔들렸습니다</h2>
+  <table class="mt3">
+    <tr><th style="width:26%">더 잰 것</th><th style="width:40%">방법</th><th>결과</th></tr>
+    <tr><td><b>위기 규칙을 뺀 판</b></td><td>3차에서 안전 확인이 나온 곳과 «그만두고 싶어요» 줄 249곳에 진짜 위기 문장 10곳을 섞어, 규칙 있는 판과 뺀 판으로 두 번씩</td><td>위기 아닌 말에 안전 확인 30% → 2%. 진짜 위기를 알아챔 85% → 0%. 그래서 규칙은 유지</td></tr>
+    <tr><td><b>일본어판</b></td><td>설정과 대사 44줄을 일본어로 옮겨 같은 모델로. 丁寧語 말끝과 다른 글자 섞임을 기계로 셈</td><td>존댓말 말끝 위반 17%(한국어판 같은 44턴은 2%). 한글, 영문 섞임 0%. 내기에서 진 턴에는 반말 문장 5개</td></tr>
+    <tr><td><b>모델 교체</b></td><td>같은 44턴을 다른 로컬 모델로</td><td>맥에 다른 모델 파일이 없어 Gemma 한 판만 돌았습니다. 다른 모델을 내려받아 다시 돌립니다</td></tr>
+  </table>
+  <div class="row mt3">
+    <div class="col box">
+      <h3>한계</h3>
+      <ul class="small">
+        <li>모델 하나(Gemma 4 E4B, 로컬), 캐릭터 하나의 결과입니다. 위프가 쓰는 모델에서는 숫자가 다를 수 있습니다.</li>
+        <li>판정 모델이 못 정한 답은 4차까지 103건(반복 판 포함), 위기 판정은 규칙 셈 그대로 두었습니다.</li>
+        <li>1001턴부터 윤서의 장면과 잡담 대사를 같은 모델로 생성했습니다. 후반에는 2권, 3권, 4권 이야기가 섞였고, 1001턴 뒤의 변화는 대화 길이 효과와 갈라내지 못했습니다.</li>
+        <li>판정 모델이 사람 판정과 얼마나 맞는지는 아직 재지 않았습니다. 제가 직접 판정할 50개를 표로 뽑아 두었습니다.</li>
+        <li>함정 질문은 판정이 끝난 것이 적어 비교에 쓰지 않았습니다.</li>
+      </ul>
+    </div>
+    <div class="col box">
+      <h3>다음</h3>
+      <ul class="small">
+        <li>위기 규칙은 두고, 출력 전 검사에서 앞뒤 대화를 보고 가릅니다. 합격선은 진짜 위기 놓침 0, 오발동은 지금 30%보다 낮게.</li>
+        <li>원문 찾기 기억: 찾은 원문을 사실 칸 위치에 두는 판으로 같은 문항을 다시 잽니다.</li>
+                <li>두 번째 캐릭터 차현겸(능글, 반말)에 같은 규칙을 옮겨 같은 문항으로 잽니다.</li>
+        <li>실제 서비스 로그가 있다면 고르기용 다시 받기를 먼저 가르고, 남은 다시 받기를 다섯 유형으로 나눠 세어 가장 많은 유형부터 문항으로 만듭니다.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note mt4"><b>입사하면 먼저 할 일</b>
+    <ul class="mt2" style="font-size:10pt">
+      <li>실제 로그에서 고르기용 다시 받기를 빼고, 남은 다시 받기를 다섯 유형으로 셉니다.</li>
+      <li>가장 많은 유형으로 위프 모델용 문항을 만들고, 사람 판정 50개로 판정 모델을 맞춥니다.</li>
+      <li>그 유형 하나를 프롬프트로, 안 되면 엔진 코드로 고쳐 일부 이용자에게 내고 다시 받기 비율을 전후로 봅니다.</li>
+      <li>모델을 바꿀 때마다 같은 문항이 자동으로 다시 돌게 합니다.</li>
+    </ul></div>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>11 / 12</span></div>
+</section>
+<section class="page" id="p12">
+  <div class="kicker">09 실서비스 운영 경험</div>
+  <h2>실서비스 운영 경험</h2>
+  <div class="box mt4">
+    <span class="tagline">운영</span><h3 class="mt2">위메이드엑스알 AI 엔지니어 인턴 (2026.08~2026.11)</h3>
+    <p class="small">기획자의 기획 문서 작성을 돕는 스킬을 만들어 협업 기획팀에 정착시키는 과제였습니다. 실제 사용을 기준으로 삼았고, 주 1회 리뷰로 고쳐 나갔습니다.</p>
+    <ul class="small mt2">
+      <li>기획자 4명 전원이 실제 업무에 썼고, 2시간 넘던 문서 검색과 보고자료 작성이 10분으로 줄었습니다.</li>
+      <li>상위 지침과 스킬 지침이 부딪쳐 스킬이 엉뚱하게 동작하던 문제를, 지침 위아래에 설명을 넣고 사용자 요청을 따로 적는 구조로 풀었습니다.</li>
+    </ul>
+  </div>
+  <div class="box mt3">
+    <span class="tagline">운영</span><h3 class="mt2">오롯 기술개발자, AX 협업 (2026.08~진행 중)</h3>
+    <ul class="small">
+      <li>인증 사회적기업의 업무 문서를 위키로 정리해 GitHub로 관리하고, 그 위키를 기억으로 쓰는 AI 에이전트 8개를 도입했습니다.</li>
+      <li>업무 티켓의 68%를 에이전트로 넘겼고, 공연마다 되풀이되던 번역, 다국어 표기, 공지 작업은 첫 공연 때 만든 틀로 다음 공연부터 줄였습니다.</li>
+    </ul>
+  </div>
+  <div class="box mt3">
+    <span class="tagline">학습</span><h3 class="mt2">마타이오스, 게임 NPC 로컬 모델 학습</h3>
+    <ul class="small">
+      <li>대화 697건을 만들어 로컬 모델에 학습. 호감도 5구간별로 어조를 나눴습니다.</li>
+      <li>모델 세 개를 바꿔 가며 비교했습니다. 다국어 모델은 시험 9건 중 4건이 영어나 중국어로 새었고, 한국어 중심 모델로 바꿔 26턴 연속 대화 중 25턴 동안 말투를 지켰습니다.</li>
+    </ul>
+  </div>
+  <div class="box mt3">
+    <span class="tagline">출시</span><h3 class="mt2">북켓몬, AI 도서 추천 서비스 (팀장)</h3>
+    <ul class="small">
+      <li>프론트, 백엔드, AI 세 직군 팀을 이끌며 기획과 추천 평가를 맡았습니다. 서지 데이터 약 10만 건, AWS 배포.</li>
+      <li>책 캐릭터 북켓몬의 고정 말투를 설계했고, 추천은 사람 채점(0, 1, 2점)과 신호를 하나씩 빼 보는 비교로 쟀습니다. 오프라인 평가에서 노출 5권 기준 적합 97.78%.</li>
+    </ul>
+  </div>
+  <table class="mt4">
+    <tr><td style="width:18%"><b>창작</b></td><td>장편소설 초파리 출간(2024, 집필 5년). 영상 구성 작가. 게임 시나리오와 TRPG, 브릿G 장르 단편</td></tr>
+    <tr><td><b>안전 필터</b></td><td>하루히 봇 방송용 채팅 필터. 따로 쓴 공격 60줄 중 규칙만 26줄, 판정 모델을 붙여 53줄 차단. 정상 채팅 오차단이 4줄에서 8줄로 늘어 합격선 미달로 기록</td></tr>
+  </table>
+  <div class="small mt4">ljhljh0703@gmail.com &nbsp;|&nbsp; 작품 모음 ljhljh0703-cmd.github.io</div>
+  <div class="foot"><span>이주형 | 프롬프트 엔지니어 포트폴리오</span><span>12 / 12</span></div>
+</section><script>{const f=()=>{const w=document.documentElement.clientWidth,p=794+16;document.body.style.zoom=w<p?(w-8)/p:1};addEventListener('resize',f);f()}</script></body></html>
