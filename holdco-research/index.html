@@ -99,12 +99,12 @@ function graph(){
     svg+=`<rect class="h" x="10" y="${cy}" width="150" height="26" rx="6"/><text x="20" y="${cy+18}">${esc(c.name)}</text>`;
     subs.forEach((s,i)=>{const sy=y+8+i*rowH;
       svg+=`<path d="M160 ${cy+13} C 230 ${cy+13}, 230 ${sy+13}, 300 ${sy+13}"/><rect x="300" y="${sy}" width="210" height="26" rx="6"/><text x="310" y="${sy+18}">${esc(s.sub)}</text><text class="m" x="455" y="${sy+18}">${s.rate}%</text>`;
-      const g=c.second.filter(x=>x.mid===s.sub)[0];
+      const g=c.second.filter(x=>x.mid===s.sub).sort((a,b)=>(b.g==='SK하이닉스')-(a.g==='SK하이닉스'))[0];
       if(g)svg+=`<path d="M510 ${sy+13} L 600 ${sy+13}"/><rect x="600" y="${sy}" width="210" height="26" rx="6"/><text x="610" y="${sy+18}">${esc(g.g)}</text><text class="m" x="760" y="${sy+18}">${g.r}%</text>`;
     });
     y+=h;
   });
-  return `<h1>지분 그래프</h1><p class="who">지주사 → 상장 자회사(지분가치 상위 4곳) → 그 회사의 20% 이상 상장 자회사. 2026-06-30 반기보고서 기준.</p>
+  return `<h1>지분 그래프</h1><p class="who">지주사 → 주요 상장 자회사 → 그 회사의 상장 자회사 한 곳. 2026-06-30 반기보고서 기준.</p>
   <div class="graph"><svg viewBox="0 0 ${W} ${H}">${svg}</svg></div>
   <div class="nums"><div><b>${D.meta.companies.toLocaleString()}</b><span>회사 노드</span></div><div><b>${D.meta.owns.toLocaleString()}</b><span>지분 관계(2025 사업보고서, 2026 반기)</span></div><div><b>${D.meta.facts.toLocaleString()}</b><span>리포트에서 뽑은 숫자 사실</span></div></div>`;
 }
@@ -114,21 +114,12 @@ function vco(c){
   return `<div class="who">${esc(c.code)}, 종가 ${Number(c.close).toLocaleString()}원 (${esc(c.close_date)})</div><h1>${esc(c.name)}</h1>
   <h2>SK증권 리서치 최신값</h2><table>${['투자의견','목표주가','NAV 대비 할인율'].map(m=>`<tr><th>${m}</th>${rr(m)}</tr>`).join('')}</table>
   <details style="margin-top:8px"><summary>할인율 이력</summary><table>${(r['NAV 대비 할인율'].history||[]).map(h=>`<tr><td>${esc(h[0])}</td><td class="n">${esc(h[1].join(' / '))}%</td></tr>`).join('')}</table></details>
-  <h2>NAV 계산</h2>
-  <table><tr><th>항목</th><th class="n">값</th><th>근거</th></tr>
-  ${c.listed.map(x=>`<tr><td>${esc(x.sub)} ${x.rate}%</td><td class="n">${jo(x.value)}</td><td class="who">${Number(x.qty).toLocaleString()}주 × ${Number(x.close).toLocaleString()}원, ${dart(x.rcept)}</td></tr>`).join('')}
-  <tr><th>상장 자회사 합계</th><th class="n">${jo(lv)}</th><td></td></tr>
-  <tr><td>비상장 자회사 등 (조원)</td><td class="n"><input class="inp" id="a1" value="${(c.unlisted_book/1e12).toFixed(2)}"></td><td class="who">기본값 = 공시 장부가 ${c.unlisted_n}곳 합계</td></tr>
-  <tr><td>자체 사업가치 (조원)</td><td class="n"><input class="inp" id="a2" value="0"></td><td class="who">애널리스트 입력</td></tr>
-  <tr><td>브랜드가치 (조원)</td><td class="n"><input class="inp" id="a3" value="0"></td><td class="who">애널리스트 입력</td></tr>
-  <tr><td>순차입금 (조원)</td><td class="n"><input class="inp" id="a4" value="0"></td><td class="who">애널리스트 입력(별도 기준)</td></tr>
-  <tr><th>NAV</th><th class="n" id="nav"></th><td></td></tr>
-  <tr><th>시가총액</th><th class="n">${jo(c.mcap)}</th><td class="who">보통주 ${Number(c.shares).toLocaleString()}주 (자사주 ${Number(c.treasury||0).toLocaleString()}주 포함)</td></tr>
-  <tr><th>NAV 대비 할인율 (입력값 기준)</th><th class="n" id="disc"></th><td class="who">${r['NAV 대비 할인율'].value?'SK증권 최근 리포트 '+esc(r['NAV 대비 할인율'].value)+'% ('+esc(r['NAV 대비 할인율'].date)+')':''}</td></tr></table>
+  <h2>공시 지분</h2>
+  <table><tr><th>상장 자회사</th><th class="n">지분율</th><th>근거 공시</th></tr>
+  ${c.listed.map(x=>`<tr><td>${esc(x.sub)}</td><td class="n">${x.rate}%</td><td class="who">${dart(x.rcept)}</td></tr>`).join('')}</table>
   ${c.flags.length?`<div class="warn">${c.flags.map(esc).join('<br>')}</div>`:''}
   <h2>최근 공시</h2><table>${c.filings.map(f=>`<tr><td class="who">${f.date}</td><td><a href="${f.url}" target="_blank" rel="noopener">${esc(f.title)}</a>${f.supersedes?' <span class="tag conf">최신본</span>':''}</td><td class="who">${esc(f.cat)}</td></tr>`).join('')||'<tr><td>최근 30일 공시 없음</td></tr>'}</table>`;
 }
-function navcalc(c){const lv=c.listed.reduce((a,x)=>a+x.value,0)/1e12;const g=i=>parseFloat($('a'+i).value)||0;const n=lv+g(1)+g(2)+g(3)-g(4);$('nav').textContent=n.toFixed(2)+'조';$('disc').textContent=n>0?((1-c.mcap/1e12/n)*100).toFixed(1)+'%':'';}
 function vrp(i){
   if(i===0){const t=D.comment;return `<div class="who">SK 연결, 2026년 3분기</div><h1>SK 3분기 실적 코멘트</h1><div class="copy">${esc(t.text).replace(/\[(\d)\]/g,(m,n)=>{const r=Object.keys(t.refs).find(k=>k==n);return `<sup><a href="${t.refs[n]}" target="_blank" rel="noopener">[${n}]</a></sup>`}).replace(/(20\d\d)Q([1-4])/g,'$1년 $2분기')}</div>
   <h2>검산 기록</h2><table>${t.tries.map(x=>`<tr><td>${x.try}차 초안</td><td>${x.errors.length?'<span class="tag no">막음</span> '+esc(x.errors.map(e=>e.join(' ')).join(', ')):'<span class="tag ans">통과</span>'}</td></tr>`).join('')}</table>
@@ -156,7 +147,7 @@ function render(){
   else if(tab==='co')h=cur===0?graph():vco(D.companies[cur-1]);
   else if(tab==='rp')h=vrp(cur);else h=vev(cur);
   $('view').innerHTML=h;
-  if(tab==='co'&&cur>0){const c=D.companies[cur-1];navcalc(c);['a1','a2','a3','a4'].forEach(i=>$(i).addEventListener('input',()=>navcalc(c)));}
+  if(tab==='co'&&cur>0){}
 }
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;cur=0;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();});
 $('list').onclick=e=>{const b=e.target.closest('.item');if(b){cur=+b.dataset.i;render();}};
