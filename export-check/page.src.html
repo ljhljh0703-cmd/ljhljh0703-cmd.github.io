@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- 수출신고서 검사: 송장, 포장명세서, ERP 출고를 맞춰 보고 신고서를 채우는 화면 -->
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>수출신고서 검사</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/wanted-sans@1.0.3/fonts/webfonts/variable/split/WantedSansVariable.css">
+<style>
+:root{--ink:#17202a;--sub:#5d6875;--line:#dde2e7;--bg:#f3f5f7;--ac:#0f5c5c;--acl:#e3f0ee;--red:#b3372a;--redl:#ffd9cc}
+*{box-sizing:border-box;margin:0}body{font:14px/1.5 "Wanted Sans Variable","Wanted Sans","Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);word-break:keep-all;font-variant-numeric:tabular-nums}
+header{background:#fff;border-bottom:1px solid var(--line);padding:12px 24px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}h1{font-size:18px;font-weight:800;margin-right:auto}
+button,a.b{font:inherit;font-weight:700;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;text-decoration:none}button.on{border-color:var(--ac);background:var(--acl)}button.go{background:var(--ac);border-color:var(--ac);color:#fff}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;padding:16px 24px;max-width:1520px;margin:auto;align-items:start}
+section{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px}
+nav{display:flex;gap:4px;margin-bottom:12px;flex-wrap:wrap}nav button{border:0;border-radius:6px;padding:7px 12px;background:none;color:var(--sub)}nav button.on{background:var(--acl);color:var(--ac)}nav i{font-style:normal;font-size:12px;background:var(--red);color:#fff;border-radius:9px;padding:0 6px;margin-left:5px}
+.hd{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 18px;margin-bottom:14px}.hd label{display:grid;grid-template-columns:104px 1fr;align-items:center;border-bottom:1px solid var(--line);color:var(--sub);font-size:13px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}th{font-size:12px;color:var(--sub);text-align:left;padding:6px;border-bottom:1.5px solid var(--ink);white-space:nowrap}td{border-bottom:1px solid var(--line);padding:0}
+td input,.hd input{font:inherit;width:100%;border:0;background:none;padding:7px 6px;color:var(--ink);min-width:0}td input.n{text-align:right}input.x{background:var(--redl);font-weight:700}input.f{box-shadow:inset 0 0 0 2px var(--red)}
+.num{display:flex;gap:28px;margin-bottom:10px}.num b{display:block;font-size:30px;font-weight:800;line-height:1.15;color:var(--red)}.num b.z{color:var(--ac)}.num span{color:var(--sub);font-size:13px}
+.it{border-top:1px solid var(--line);padding:9px 0}.it button{display:block;width:100%;text-align:left;border:0;padding:0;background:none;font-weight:400}.it b{font-weight:700}.it em{float:right;font-style:normal;font-weight:700;color:var(--red)}.it small{display:block;color:var(--sub);font-size:13px}
+.it input,.fin input{font:inherit;width:100%;border:1px solid var(--line);border-radius:5px;padding:6px 9px;margin-top:6px}.fin{border-top:1.5px solid var(--ink);padding-top:10px;margin-top:4px}.fin button{width:100%;margin-top:8px}.fin button:disabled{background:#b9c2ca;border-color:#b9c2ca;cursor:default}
+footer{max-width:1520px;margin:auto;padding:0 24px 28px;color:var(--sub);font-size:12px}footer a{color:inherit}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr);padding:12px}header{padding:12px}#side{order:-1}td input{min-width:84px}}
+</style></head><body>
+<header><h1>수출신고서 검사</h1><button id="e0">틀린 서류</button><button id="e1">고친 서류</button><a class="b" href="수출신고서검사.xlsm" download>엑셀 받기</a></header>
+<main><section><nav id="tabs"></nav><div id="doc"></div></section><section id="side"></section></main>
+<footer>자료: 관세청 수출신고서 작성요령(고시 제2025-73호), 수출입신고 오류방지에 관한 고시(제2026-49호), 관세율표. 송장과 회사, 환율은 가상 값. 점수는 수리 뒤 7일(휴일 제외)이 지나 신청해 고칠 때의 예상 값</footer>
+<script>/*ENGINE*/</script><script>
+const DATA=/*DATA*/;const $=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const V={'송장':{h:[['송장번호'],['송장일'],['구매자'],['목적국'],['인도조건'],['통화'],['운임',1],['보험료',1],['무상 여부'],['총금액',1]],r:15,k:2,c:[['스타일',0,80],['자재코드',0,90],['품명',0,230],['상표',0,100],['수량',1,80],['단위',0,55],['단가',1,75],['금액',1,95],['원산지',0,55]]},
+'포장명세서':{h:[['송장번호'],['총포장개수',1],['팔레트 수',1],['순중량 합계',1],['총중량 합계',1]],r:10,k:1,c:[['자재코드',0,110],['수량',1,90],['단위',0,60],['포장개수',1,80],['순중량 KG',1,95],['총중량 KG',1,95]]},
+'ERP 출고':{h:[],r:4,k:2,c:[['출고번호',0,90],['자재코드',0,90],['신고품명',0,280],['출고수량',1,80],['단위',0,55],['세번',0,120],['원산지',0,55],['면 %',1,50],['합성섬유 %',1,75],['재생섬유 %',1,75],['탄성사 %',1,65],['가공',0,55],['중량 g/㎡',1,75],['폭 인치',1,65]]},
+'신고서':{h:[['송품장부호'],['구매자'],['목적국'],['거래구분'],['결제방법'],['인도조건'],['통화'],['결제금액',1],['환율',1],['운임 원',1],['보험료 원',1],['총신고가격 원',1],['총중량 KG',1],['총포장개수',1]],r:19,k:1,c:[['란',0,40],['세번',0,120],['품명',0,280],['상표',0,100],['순중량 KG',1,90],['신고가격 원',1,105],['원산지',0,55],['포장개수',1,75]]},
+'신고서 행':{h:[],r:4,k:3,c:[['란',0,40],['행',0,40],['자재코드',0,90],['거래품명',0,240],['수량',1,85],['단위',0,55],['단가',1,80],['금액',1,95]]}};
+const NAMES=Object.keys(V),L=i=>'ABCDEFGHIJKLMN'[i];let wb,F=[],tab='포장명세서',why={},who='',foc='',which='demo_err',auto=true;
+const col=f=>{const v=V[f.s],r=+f.cell.slice(1);return r<v.r&&v.h.length?v.h[r-3][0]:v.c['ABCDEFGHIJKLMN'.indexOf(f.cell[0])][0]};
+const id=f=>[f.c,f.s,f.cell,f.msg].join('|');
+function fill(){EX.put(wb,EX.draft(EX.read(wb)))}
+function run(){F=EX.check(EX.read(wb),EX.readdec(wb))}
+function load(n){which=n;auto=true;wb=structuredClone(DATA[n]);why={};who='';foc='';fill();run();all()}
+const show=(v,n)=>n&&typeof v=='number'?v.toLocaleString('ko-KR',{maximumFractionDigits:4}):v??'';
+function inp(s,cell,n){const x=F.some(f=>f.s==s&&f.cell==cell);return `<input data-c="${cell}" class="${n?'n ':''}${x?'x ':''}${foc==s+cell?'f':''}" value="${esc(show(wb[s]?.[cell],n))}" aria-label="${s} ${cell}">`}
+function doc(){const v=V[tab];let rows=[];for(let r=v.r;r<v.r+300;r++)if(EX.txt(wb[tab]?.[L(v.k-1)+r])!=='')rows.push(r);
+  $('#doc').innerHTML=(v.h.length?`<div class="hd">${v.h.map(([l,n],i)=>`<label>${l}${inp(tab,'B'+(3+i),n)}</label>`).join('')}</div>`:'')+`<div class="tw"><table><tr>${v.c.map(c=>`<th style="min-width:${c[2]}px">${c[0]}</th>`).join('')}</tr>${rows.map(r=>`<tr>${v.c.map((c,i)=>`<td>${inp(tab,L(i)+r,c[1])}</td>`).join('')}</tr>`).join('')}</table></div>`}
+function tabs(){$('#tabs').innerHTML=NAMES.map(n=>{const k=F.filter(f=>f.s==n).length;return `<button data-t="${n}" class="${n==tab?'on':''}">${n}${k?`<i>${k}</i>`:''}</button>`}).join('')}
+const ready=()=>who.trim()&&F.every(f=>(why[id(f)]||'').trim())&&EX.readdec(wb).lan.length;
+function side(){const s=EX.score(F);$('#side').innerHTML=`<div class="num"><div><b class="${F.length?'':'z'}">${F.length}</b><span>확인할 곳</span></div><div><b class="${s?'':'z'}">${s}</b><span>예상 오류점수</span></div></div><button class="go" id="fill" style="width:100%;margin-bottom:12px">신고서 채우기</button>`+
+  F.slice(0,60).map((f,i)=>`<div class="it"><button data-i="${i}"><em>${f.pt||''}</em><b>${esc(f.s)} ${esc(col(f))}</b> ${esc(f.who)}<small>${esc(f.msg)}</small></button><input data-w="${i}" placeholder="그대로 두는 이유" aria-label="그대로 두는 이유 ${i+1}" value="${esc(why[id(f)]||'')}"></div>`).join('')+
+  `<div class="fin"><input id="who" placeholder="확인자" aria-label="확인자" value="${esc(who)}"><button class="go" id="send" ${ready()?'':'disabled'}>관세사 전달용 받기</button></div>`}
+function all(){tabs();doc();side();$('#e0').className=which=='demo_err'?'on':'';$('#e1').className=which=='demo'?'on':''}
+$('#e0').onclick=()=>load('demo_err');$('#e1').onclick=()=>load('demo');
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){tab=b.dataset.t;foc='';tabs();doc()}};
+$('#doc').onchange=e=>{const c=e.target.dataset.c,n=e.target.classList.contains('n'),v=e.target.value.trim(),t=v.replace(/,/g,'');wb[tab]??={};wb[tab][c]=v===''?null:n&&!isNaN(Number(t))?Number(t):v;foc='';if(tab.startsWith('신고서'))auto=false;else if(auto)fill();run();tabs();side();const act=document.activeElement?.dataset?.c;doc();if(act)$(`#doc [data-c="${act}"]`)?.focus()};
+$('#side').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='fill'){auto=true;fill();run();tab='신고서';foc='';all()}else if(b.id=='send')send();else{const f=F[b.dataset.i];tab=f.s;foc=f.s+f.cell;tabs();doc();$('#doc .f')?.scrollIntoView({block:'center',inline:'center'})}};
+$('#side').oninput=e=>{if(e.target.id=='who')who=e.target.value;else why[id(F[e.target.dataset.w])]=e.target.value;$('#send').disabled=!ready()};
+function send(){const q=v=>`"${String(v??'').replace(/"/g,'""')}"`,o=[['확인자',who]];for(const f of F)o.push(['그대로 둔 곳',f.s+' '+col(f)+' '+f.who,f.msg,why[id(f)]]);o.push([]);
+  for(const n of['신고서','신고서 행']){const v=V[n];v.h.forEach(([l],i)=>o.push([l,wb[n]['B'+(3+i)]]));o.push([],v.c.map(c=>c[0]));for(let r=v.r;wb[n][L(v.k-1)+r]!=null;r++)o.push(v.c.map((c,i)=>wb[n][L(i)+r]));o.push([])}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+o.map(r=>r.map(q).join(',')).join('\r\n')],{type:'text/csv'}));a.download='관세사_전달용.csv';a.click()}
+load('demo_err');
+</script><script src="../portfolio-return.js" defer></script></body></html>
