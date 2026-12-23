@@ -1,0 +1,212 @@
+<!-- 오더 변경 재배정: 바이어 오더가 바뀌면 생산 법인별 물량을 다시 나누는 화면 -->
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오더 변경 재배정</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/wanted-sans@1.0.3/fonts/webfonts/variable/split/WantedSansVariable.css">
+<style>
+:root{--ink:#17202a;--sub:#5d6875;--line:#dde2e7;--bg:#f3f5f7;--card:#fff;--ac:#0f5c5c;--acl:#e3f0ee;--red:#b3372a;--redl:#fbeae7;--amb:#8a5a00;--ambl:#fdf3dc}
+*{box-sizing:border-box;margin:0}body{font:14px/1.5 "Wanted Sans Variable","Wanted Sans","Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);word-break:keep-all;font-variant-numeric:tabular-nums}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:14px 24px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}h1{font-size:18px;font-weight:800}header span{color:var(--sub);font-size:13px}
+main{display:grid;grid-template-columns:264px minmax(0,1fr);gap:18px;padding:18px 24px;max-width:1440px;margin:auto}
+aside>div,section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px}aside>div+div,section+section,.two+section{margin-top:14px}main>div{min-width:0}
+h2{font-size:14px;font-weight:800;margin-bottom:10px}
+.ev{display:block;width:100%;text-align:left;font:inherit;border:1px solid var(--line);background:#fff;border-radius:6px;padding:9px 11px;margin-top:7px;cursor:pointer;color:var(--ink)}.ev b{display:block;font-weight:700}.ev small{color:var(--sub)}
+.ev[aria-pressed=true]{border-color:var(--ac);background:var(--acl);box-shadow:inset 3px 0 0 var(--ac)}
+label.r{display:block;margin-top:12px;font-weight:700}label.r output{float:right;color:var(--ac)}input[type=range]{width:100%;accent-color:var(--ac);margin-top:6px}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.pl{font:inherit;color:var(--ink);text-align:left;border:1px solid var(--line);border-radius:8px;background:#fff;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column}.pl[aria-pressed=true]{border:2px solid var(--ac);padding:11px 13px}.pl.base{background:#f8f9fa}
+.pl h3{font-size:14px;font-weight:800}.pl h3 small{font-size:11px;font-weight:600;color:var(--sub);display:block}.pl .big{font-size:24px;font-weight:800;line-height:1.25;margin-top:6px}.pl .big small{font-size:12px;font-weight:700;color:var(--sub)}
+.pl dl{display:grid;grid-template-columns:1fr auto;gap:2px 8px;margin-top:8px;font-size:13px}.pl dt{color:var(--sub)}.pl dd{text-align:right;font-weight:700}
+.up{color:var(--ac)}.dn{color:var(--red)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:760px}th{font-size:12px;color:var(--sub);font-weight:700;text-align:left;padding:6px 8px;border-bottom:1.5px solid var(--ink);white-space:nowrap}th.n,td.n{text-align:right}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}tbody tr{cursor:pointer}tbody tr:hover{background:#f8fafb}tbody tr.on{background:var(--acl)}
+td b{font-weight:700}td small{display:block;color:var(--sub);font-size:12px}
+td input{font:inherit;width:64px;text-align:right;border:1px solid var(--line);border-radius:4px;padding:3px 5px;color:var(--ink);background:#fff}td input[type=date]{width:132px}td input.ch{border-color:var(--amb);background:var(--ambl)}
+.q{display:inline-block;min-width:46px;text-align:center;border-radius:5px;padding:4px 7px;font-weight:700;background:#eef1f4}.q.mv{background:var(--ac);color:#fff}.q.gone{background:none;color:#9aa3ad;text-decoration:line-through;font-weight:500}.q.no{background:var(--redl);color:var(--red)}
+.st{font-size:12px;font-weight:700;border-radius:4px;padding:2px 6px;white-space:nowrap}.st.l{background:var(--redl);color:var(--red)}.st.a{background:var(--ambl);color:var(--amb)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;margin-top:14px}.two section{margin:0}
+.why{width:100%;min-width:0;font-size:13px}.why td,.why th{padding:5px 6px}
+.cap{display:grid;grid-template-columns:104px repeat(8,1fr);gap:4px;font-size:12px;align-items:center}.cap i{font-style:normal;color:var(--sub);text-align:center}.bar{height:26px;border-radius:3px;background:#e9edf0;position:relative;overflow:hidden}.bar u,.bar s{position:absolute;left:0;right:0;bottom:0;text-decoration:none}.bar u{background:#aab4be}.bar s{background:var(--ac)}.bar.x{background:repeating-linear-gradient(45deg,#f3d5d0 0 4px,#fff 4px 8px)}
+.dec{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.dec input{flex:1;min-width:220px;font:inherit;border:1px solid var(--line);border-radius:6px;padding:8px 10px}.dec button{font:inherit;font-weight:700;border:0;border-radius:6px;background:var(--ac);color:#fff;padding:9px 16px;cursor:pointer}.dec button:disabled{background:#b9c2ca;cursor:default}
+#log{margin-top:8px;font-size:13px}#log div{padding:6px 0;border-top:1px solid var(--line)}
+footer{max-width:1440px;margin:auto;padding:0 24px 28px;color:var(--sub);font-size:12px}footer a{color:var(--ac)}
+button:focus-visible,input:focus-visible,tr:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+@media(max-width:1000px){main{grid-template-columns:1fr;padding:14px}.plans{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>오더 변경 재배정</h1><span id="sub"></span></header>
+<main><aside><div><h2>들어온 변경</h2><div id="evs"></div></div>
+<div><h2>조건</h2><label class="r">관세 분담(우리 몫)<output id="so"></output><input id="share" type="range" min="0" max="100" step="5" value="25"></label><label class="r">공장 옮길 때 준비<output id="mo"></output><input id="mv" type="range" min="1" max="4" step="1" value="2"></label><label class="r">추가 원단 입고<output id="ao"></output><input id="ad" type="range" min="0" max="4" step="1" value="1"></label><label class="r" id="cfl">프로젝션 확정률<output id="co"></output><input id="conf" type="range" min="50" max="100" step="5" value="80"></label></div></aside>
+<div><section><h2>배정안</h2><div class="plans" id="plans"></div></section>
+<section><h2 id="th"></h2><div class="tw"><table><thead id="hd"></thead><tbody id="tb"></tbody></table></div></section>
+<div class="two"><section><h2 id="wh"></h2><div class="tw"><table class="why" id="why"></table></div></section><section><h2>공장 능력(보름 단위, 기본 티 환산)</h2><div class="cap" id="cap"></div></section></div>
+<section><h2>결정</h2><div class="dec"><input id="rs" placeholder="고른 이유" aria-label="고른 이유"><button id="ok" disabled>이 안으로 결정</button><button id="dl">엑셀용 표 내려받기</button></div><div id="log"></div></section></div></main>
+<footer>관세율: 미국 무역대표부 301조 고시(2026-07-24 시행), 니카라과 별도 301조(2027-01-01 시행), 미국 관세표 6109(티셔츠), 6110(스웨터, 맨투맨). 오더, 공장 능력, 원가, 운임은 가상 값.</footer>
+<script>// 오더 변경 재배정 계산기: 능력, 승인 공장, 원단, 납기를 지키며 물량을 나누는 최소 비용 흐름
+(function(root){
+const DAY=864e5, D=s=>Date.parse(s+'T00:00:00Z');
+const r4=x=>Math.round(x*1e4)/1e4;
+function dutyRate(o,sid,entry,data){
+  const s=data.sites[sid];
+  if(s.cafta&&o.yarn) return {rate:0,parts:[['중미 협정 무관세',0]]};
+  const parts=[['기본 관세',data.mfn[o.fiber]]]; let cur=0,lab='';
+  for(const t of data.tariff){ if(D(t.from)<=entry){ if(t.rate){cur=t.rate[s.nation]||0;lab=t.label;} } }
+  if(cur) parts.push([lab,cur]);
+  for(const t of data.tariff) if(t.add&&D(t.from)<=entry&&t.add[s.nation]) parts.push([t.label,t.add[s.nation]]);
+  return {rate:r4(parts.reduce((a,p)=>a+p[1],0)),parts};
+}
+// 한 오더를 한 공장, 한 보름에 만들 때 벌당 값. 못 하는 칸이면 null
+function cell(o,sid,p,mode,data,opt){
+  const s=data.sites[sid];
+  if(!s.cap[o.type]) return null;
+  if(!data.approved[o.buyer].includes(sid)) return null;
+  if(o.fabric&&o.fabric!==sid) return null;
+  if(o.yarn&&!s.cafta) return null; // 역내 원사로 잡은 오더는 중미 안에서만 옮긴다
+  const moved=!!o.plan&&sid!==o.plan, start=o.start+(moved?data.movePeriods:0);
+  if(p<start) return null;
+  const arrive=D(data.periodEnd[p])+DAY*(data.handlingDays+(mode==='air'?data.airDays:s.transit));
+  const late=Math.round((arrive-D(o.due))/DAY);
+  if(late>data.lateMaxDays) return null;
+  const d=dutyRate(o,sid,arrive,data), duty=o.fob*d.rate;
+  const make=o.cost*s.cf, airx=mode==='air'?(s.air-s.sea)*o.kg:0, pen=late>0?o.fob*data.lateRate:0, mv=moved?data.moveCost:0;
+  const profit=o.fob-make-duty*opt.share-airx-pen-mv;
+  const landed=o.fob+s.sea*o.kg+duty*(1-opt.share);
+  return {o:o.id,sid,p,mode,late,arrive,rate:d.rate,parts:d.parts,duty:r4(duty),make:r4(make),air:r4(airx),pen:r4(pen),move:mv,profit:r4(profit),landed:r4(landed)};
+}
+const SCORE={
+  profit:c=>-c.profit,
+  landed:c=>c.landed+c.pen+c.air-0.01*c.profit,
+  due:c=>(c.late>0?1000:0)-c.profit,
+  duty:c=>(c.late>0?1000:0)+c.duty*100+c.landed
+};
+function bestCell(o,sid,p,data,opt,goal){
+  let b=null; for(const m of ['sea','air']){ const c=cell(o,sid,p,m,data,opt); if(c&&(!b||SCORE[goal](c)<SCORE[goal](b)-1e-9)) b=c; } return b;
+}
+function free(data,sid,type,p){ const s=data.sites[sid]; return s.cap[type]?Math.max(0,s.cap[type][p]-s.used[type][p]):0; }
+// 늘어난 수량은 추가 원단이 들어온 뒤에만 만든다. 공장 능력은 기본 티 환산으로 센다
+function lines(orders,data){ const a=[]; for(const o of orders){ const x=Math.max(0,o.qty-(o.had??o.qty)); if(o.qty-x>0)a.push({...o,qty:o.qty-x}); if(x)a.push({...o,qty:x,start:o.start+(o.add??data.addPeriods),extra:1}); } return a; }
+function flow(orders,data,opt,goal,allow){
+  const U=100, S=0,T=1; let n=2; const g=[[],[]]; const add=()=>{g.push([]);return n++;};
+  const edge=(u,v,cap,cost,meta)=>{g[u].push({v,cap,cost,meta,r:g[v].length});g[v].push({v:u,cap:0,cost:-cost,r:g[u].length-1});};
+  const node={}; 
+  for(const o of lines(orders,data)){
+    const w=o.w||1,u=add(); edge(S,u,Math.round(o.qty*w*U),0); edge(u,T,1e9,Math.round(1e10/w),{o:o.id,none:true,w});
+    for(const sid of allow[o.id]) for(let p=0;p<data.periods.length;p++){
+      const c=bestCell(o,sid,p,data,opt,goal); if(!c) continue;
+      const k=sid+o.type+p; if(!(k in node)){ const f=Math.floor(free(data,sid,o.type,p)*U+1e-6); node[k]=add(); edge(node[k],T,f,0); }
+      edge(u,node[k],1e9,Math.round(SCORE[goal](c)/w*1e6)+p,{...c,w,...(o.extra?{extra:1}:{})});
+    }
+  }
+  for(;;){
+    const dist=Array(n).fill(Infinity),inq=Array(n).fill(false),pre=Array(n); dist[S]=0; const q=[S];
+    while(q.length){ const u=q.shift(); inq[u]=false; g[u].forEach((e,i)=>{ if(e.cap>0&&dist[u]+e.cost<dist[e.v]){dist[e.v]=dist[u]+e.cost;pre[e.v]=[u,i]; if(!inq[e.v]){inq[e.v]=true;q.push(e.v);} } }); }
+    if(dist[T]===Infinity) break;
+    let f=1e12; for(let v=T;v!==S;){const[u,i]=pre[v];f=Math.min(f,g[u][i].cap);v=u;}
+    for(let v=T;v!==S;){const[u,i]=pre[v];const e=g[u][i];e.cap-=f;g[v][e.r].cap+=f;v=u;}
+  }
+  const rows=[]; for(let u=2;u<n;u++) for(const e of g[u]) if(e.meta){ const f=g[e.v][e.r].cap; if(f>0){ const {w,...m}=e.meta; rows.push({...m,qty:Math.round(f/U/w*1e4)/1e4}); } }
+  return rows;
+}
+function total(rows,goal){ return rows.reduce((a,r)=>a+(r.none?1e4:SCORE[goal](r))*r.qty,0); }
+// 한 오더를 세 공장 넘게 나누면 그 오더의 공장 둘짜리 조합을 모두 풀어 가장 나은 것을 고른다
+function solve(orders,data,opt,goal,sites){
+  const go=(allow)=>{
+    const rows=flow(orders,data,opt,goal,allow);
+    for(const o of orders){
+      const used=[...new Set(rows.filter(r=>r.o===o.id&&!r.none).map(r=>r.sid))]; const mx=o.split===false?1:data.maxSites; if(used.length<=mx) continue;
+      let best=null; const a=allow[o.id];
+      if(mx===1){ for(const x of a){ const t=go({...allow,[o.id]:[x]}); if(!best||total(t,goal)<total(best,goal)) best=t; } return best; }
+      for(let i=0;i<a.length;i++) for(let j=i+1;j<a.length;j++){ const t=go({...allow,[o.id]:[a[i],a[j]]}); if(!best||total(t,goal)<total(best,goal)) best=t; }
+      return best;
+    }
+    return rows;
+  };
+  const allow={}; orders.forEach(o=>allow[o.id]=sites?sites(o):Object.keys(data.sites).filter(s=>data.approved[o.buyer].includes(s)));
+  return go(allow);
+}
+// 비교 기준도 같은 계산기로 푼다. 기존 배정 유지 = 공장은 그대로 두고 생산 시기와 항공 전환만 조정
+const stay=(orders,data,opt)=>solve(orders,data,opt,'due',o=>o.plan?[o.plan]:data.approved[o.buyer]);
+// 엑셀에서 손으로 하듯 납기 빠른 오더부터 원래 공장, 남는 능력이 있는 싼 승인 공장, 항공, 지연 순서로 채운다
+function rule(orders,data,opt){
+  const use={},rows=[],cost=x=>x.make+x.duty*opt.share+x.move+x.air;
+  for(const o of [...orders].sort((a,b)=>a.due<b.due?-1:a.due>b.due?1:0)){ const w=o.w||1,mx=o.split===false?1:data.maxSites,sites=new Set();
+    for(const l of lines([o],data)){ let left=l.qty;
+      const put=(ok,key)=>{ const c=[]; for(const sid in data.sites) for(let p=0;p<data.periods.length;p++) for(const m of ['sea','air']){ const x=cell(l,sid,p,m,data,opt); if(x&&ok(x)) c.push(x); }
+        c.sort((a,b)=>key(a)-key(b)||a.p-b.p);
+        for(const x of c){ if(left<1e-6) break; if(!sites.has(x.sid)&&sites.size>=mx) continue; const k=x.sid+o.type+x.p,q=Math.min(left,(free(data,x.sid,o.type,x.p)-(use[k]||0))/w); if(q<1e-6) continue;
+          use[k]=(use[k]||0)+q*w; left-=q; sites.add(x.sid); rows.push({...x,qty:q,...(l.extra?{extra:1}:{})}); } };
+      put(x=>(!o.plan||x.sid===o.plan)&&x.mode==='sea'&&x.late<=0,x=>o.plan?x.p:cost(x));
+      put(x=>x.mode==='sea'&&x.late<=0,cost); put(x=>x.late<=0,cost); put(()=>true,x=>-x.profit);
+      if(left>1e-6) rows.push({o:o.id,none:true,qty:left}); } }
+  return rows;
+}
+const byDuty=(orders,data,opt)=>solve(orders,data,opt,'duty');
+function sum(rows,orders){
+  const plan={}; orders.forEach(o=>plan[o.id]=o.plan); const t={qty:0,none:0,late:0,air:0,moved:0,profit:0,landed:0,duty:0};
+  for(const r of rows){ if(r.none){t.none+=r.qty;continue;} t.qty+=r.qty; if(r.late>0)t.late+=r.qty; if(r.mode==='air')t.air+=r.qty; if(plan[r.o]&&r.sid!==plan[r.o])t.moved+=r.qty; t.profit+=r.profit*r.qty; t.landed+=r.landed*r.qty; t.duty+=r.duty*r.qty; }
+  t.unit=t.qty?t.landed/t.qty:0; return t;
+}
+// 배정과 따로 도는 검사: 능력, 승인, 원단, 수량, 나눔 수
+function audit(rows,orders,data){
+  const bad=[],use={},by={}; const O={}; orders.forEach(o=>O[o.id]=o);
+  for(const r of rows){ const o=O[r.o]; by[r.o]=(by[r.o]||0)+r.qty; if(r.none) continue;
+    const s=data.sites[r.sid]; if(!s.cap[o.type]) {bad.push(o.id+' 품목');continue;}
+    if(!data.approved[o.buyer].includes(r.sid)) bad.push(o.id+' 승인 공장');
+    if(o.fabric&&o.fabric!==r.sid) bad.push(o.id+' 원단 위치');
+    if(o.yarn&&!s.cafta) bad.push(o.id+' 원사 지역');
+    if(r.p<o.start+(r.extra?(o.add??data.addPeriods):0)+(o.plan&&r.sid!==o.plan?data.movePeriods:0)) bad.push(o.id+' 원단 입고 전');
+    if(r.late>data.lateMaxDays) bad.push(o.id+' 납기 허용일 초과');
+    const k=r.sid+'|'+o.type+'|'+r.p; use[k]=(use[k]||0)+r.qty*(o.w||1); }
+  for(const k in use){const[s,t,p]=k.split('|'); if(use[k]>free(data,s,t,+p)+.01) bad.push(k+' 능력 초과');}
+  for(const o of orders){ if(Math.abs((by[o.id]||0)-o.qty)>.01) bad.push(o.id+' 수량'); if(new Set(rows.filter(r=>r.o===o.id&&!r.none).map(r=>r.sid)).size>(o.split===false?1:data.maxSites)) bad.push(o.id+' 나눔 수'); }
+  return bad;
+}
+root.Engine={cell,rule,lines,dutyRate,solve,stay,byDuty,sum,audit,free,D};
+})(typeof module!=='undefined'?module.exports:window);
+</script>
+<script>
+const DATA={"_":"오더 변경 재배정 도구의 가상 입력 표. 관세율만 실제 고시 값","periods":["1월 상","1월 하","2월 상","2월 하","3월 상","3월 하","4월 상","4월 하"],"periodEnd":["2027-01-15","2027-01-31","2027-02-15","2027-02-28","2027-03-15","2027-03-31","2027-04-15","2027-04-30"],"handlingDays":4,"airDays":5,"lateRate":0.03,"lateMaxDays":14,"maxSites":2,"sites":{"GT":{"name":"과테말라","nation":"GT","cafta":true,"cf":1.05,"sea":0.5,"air":4.5,"transit":10,"cap":{"니트":[70,70,70,70,70,70,70,70]},"used":{"니트":[60,50,40,25,15,10,10,10]}},"NI":{"name":"니카라과","nation":"NI","cafta":true,"cf":1.03,"sea":0.55,"air":4.7,"transit":12,"cap":{"니트":[55,55,55,55,55,55,55,55]},"used":{"니트":[50,35,25,15,10,5,5,5]}},"VN":{"name":"베트남","nation":"VN","cafta":false,"cf":1.0,"sea":0.95,"air":6.5,"transit":30,"cap":{"니트":[95,95,95,95,95,95,95,95],"스웨터":[30,30,30,30,30,30,30,30]},"used":{"니트":[85,75,65,55,45,40,40,40],"스웨터":[25,20,10,5,5,0,0,0]}},"ID":{"name":"인도네시아","nation":"ID","cafta":false,"cf":0.985,"sea":1.0,"air":6.7,"transit":33,"cap":{"니트":[60,60,60,60,60,60,60,60],"스웨터":[50,50,50,50,50,50,50,50]},"used":{"니트":[55,50,40,35,30,30,30,30],"스웨터":[45,35,25,15,5,5,0,0]}}},"mfn":{"면":0.165,"합섬":0.32},"tariff":[{"from":"2026-07-24","label":"무역법 301조","rate":{"GT":0.1,"NI":0.125,"VN":0.125,"ID":0.1}},{"from":"2027-01-01","label":"니카라과 별도 301조","add":{"NI":0.1}}],"approved":{"바이어 A":["GT","NI","VN"],"바이어 B":["GT","VN","ID"],"바이어 C":["NI","VN","ID"]},"orders":[{"id":"A-101","buyer":"바이어 A","style":"면 크루넥 티","type":"니트","fiber":"면","qty":60,"fob":3.4,"cost":2.72,"due":"2027-03-25","plan":"NI","fabric":null,"start":1,"yarn":false,"kg":0.18,"w":1,"split":true},{"id":"A-102","buyer":"바이어 A","style":"합섬 액티브 티","type":"니트","fiber":"합섬","qty":45,"fob":4.1,"cost":3.18,"due":"2027-04-05","plan":"GT","fabric":null,"start":2,"yarn":true,"kg":0.16,"w":1.1,"split":true},{"id":"A-103","buyer":"바이어 A","style":"면 플리스 후디","type":"니트","fiber":"면","qty":50,"fob":7.9,"cost":6.3,"due":"2027-04-20","plan":"VN","fabric":"VN","start":2,"yarn":false,"kg":0.55,"w":2,"split":true},{"id":"B-201","buyer":"바이어 B","style":"면 긴팔 티","type":"니트","fiber":"면","qty":40,"fob":5.6,"cost":4.45,"due":"2027-04-15","plan":"ID","fabric":null,"start":2,"yarn":false,"kg":0.22,"w":1.1,"split":true},{"id":"B-202","buyer":"바이어 B","style":"합섬 스웨터","type":"스웨터","fiber":"합섬","qty":45,"fob":8.8,"cost":6.95,"due":"2027-04-25","plan":"ID","fabric":null,"start":1,"yarn":false,"kg":0.45,"w":1,"split":true},{"id":"B-203","buyer":"바이어 B","style":"면 탱크톱","type":"니트","fiber":"면","qty":55,"fob":2.6,"cost":2.06,"due":"2027-05-05","plan":"GT","fabric":null,"start":3,"yarn":true,"kg":0.12,"w":0.7,"split":true},{"id":"C-301","buyer":"바이어 C","style":"면 맨투맨","type":"니트","fiber":"면","qty":50,"fob":6.7,"cost":5.32,"due":"2027-04-10","plan":"NI","fabric":null,"start":2,"yarn":true,"kg":0.4,"w":1.5,"split":true},{"id":"C-302","buyer":"바이어 C","style":"면 가디건","type":"스웨터","fiber":"면","qty":40,"fob":9.6,"cost":7.6,"due":"2027-05-10","plan":"ID","fabric":"ID","start":2,"yarn":false,"kg":0.5,"w":1.2,"split":true},{"id":"C-303","buyer":"바이어 C","style":"합섬 긴팔 티","type":"니트","fiber":"합섬","qty":40,"fob":5.2,"cost":4.05,"due":"2027-05-15","plan":"VN","fabric":null,"start":3,"yarn":false,"kg":0.18,"w":1.1,"split":true}],"projection":[{"id":"B-P01","buyer":"바이어 B","style":"면 헨리넥 티 (프로젝션)","type":"니트","fiber":"면","qty":80,"fob":4.3,"cost":3.42,"due":"2027-05-15","plan":null,"fabric":null,"start":4,"yarn":true,"kg":0.2,"w":1.1,"split":true},{"id":"A-P02","buyer":"바이어 A","style":"면 맨투맨 (프로젝션)","type":"니트","fiber":"면","qty":70,"fob":6.4,"cost":5.1,"due":"2027-05-20","plan":null,"fabric":null,"start":4,"yarn":true,"kg":0.4,"w":1.5,"split":true}],"moveCost":0.15,"movePeriods":2,"addPeriods":1};const E=window.Engine,$=i=>document.getElementById(i);
+const EV={ni:['니카라과 관세 10% 추가','2027-01-01 통관분부터, 역외 원사'],a1:['A-101 수량과 납기 변경','60천 벌 → 90천 벌, 납기 15일 당김'],pj:['시즌 프로젝션 도착','바이어 A, B 신규 2건'],gt:['과테말라 신규 투입 중단','1월 하순부터 두 달, 작업 중 물량은 계속']};
+const NAME={stay:'기존 배정 유지',profit:'이익 우선',landed:'바이어 원가 우선',due:'납기 우선'};
+const S={ev:{ni:1,a1:1,pj:0,gt:0},pick:'due',row:'A-101',edit:{}};
+const qn=x=>n0(x,Math.abs(x-Math.round(x))<.05?0:1),HALF=['바로','보름 뒤','한 달 뒤','한 달 반 뒤','두 달 뒤'];
+const n0=(x,d=0)=>x.toLocaleString('ko-KR',{minimumFractionDigits:d,maximumFractionDigits:d}),sg=(x,d=0)=>(x>0?'+':x<0?'−':'')+n0(Math.abs(x),d),pct=x=>+(x*100).toFixed(1)+'%';
+function build(){const d=JSON.parse(JSON.stringify(DATA));const base={};d.movePeriods=+$('mv').value;d.addPeriods=+$('ad').value;d.orders.forEach(o=>{o.had=o.qty;base[o.id]={qty:o.qty,due:o.due};});
+ if(!S.ev.ni)d.tariff=d.tariff.slice(0,1);
+ if(S.ev.a1){const o=d.orders[0];o.qty=90;o.due='2027-03-10';}
+ if(S.ev.pj){const c=$('conf').value/100;d.projection.forEach(o=>{base[o.id]={qty:o.qty,due:o.due};o.qty=Math.round(o.qty*c/5)*5;d.orders.push(o);});}
+ if(S.ev.gt)d.sites.GT.cap['니트']=d.sites.GT.cap['니트'].map((v,i)=>i>=1&&i<=4?d.sites.GT.used['니트'][i]:v);
+ d.orders.forEach(o=>Object.assign(o,S.edit[o.id]||{}));d.base=base;d.all=d.orders;d.orders=d.orders.filter(o=>o.qty>0);return d;}
+let M;
+function run(){const d=build(),opt={share:$('share').value/100},r={stay:E.stay(d.orders,d,opt)};for(const g of['profit','landed','due'])r[g]=E.solve(d.orders,d,opt,g);const s={};for(const k in r)s[k]=E.sum(r[k],d.orders);M={d,opt,r,s};draw();}
+const key=a=>a.map(q=>[q.o,q.sid,q.p,q.mode,q.qty].join()).sort().join('|'),same=(a,b)=>key(a)===key(b);
+function draw(){const{d,r,s,opt}=M,k=S.pick,ids=Object.keys(d.sites);
+ $('so').textContent=$('share').value+'%';$('co').textContent=$('conf').value+'%';$('mo').textContent=HALF[$('mv').value].replace(' 뒤','');$('ao').textContent=HALF[$('ad').value];$('cfl').style.display=S.ev.pj?'':'none';
+ $('sub').textContent='오더 '+d.orders.length+'건, '+n0(d.orders.reduce((a,o)=>a+o.qty,0))+'천 벌, 2027년 1~4월 생산';
+ $('evs').innerHTML=Object.keys(EV).map(e=>`<button class="ev" data-e="${e}" aria-pressed="${!!S.ev[e]}"><b>${EV[e][0]}</b><small>${EV[e][1]}</small></button>`).join('');
+ $('plans').innerHTML=Object.keys(NAME).map(g=>{const a=s[g],b=s.stay,df=a.profit-b.profit;return `<button class="pl ${g==='stay'?'base':''}" data-p="${g}" aria-pressed="${g===k}"><h3>${NAME[g]}${g==='due'&&same(r.due,r.profit)?'<small> 이익 우선과 같은 배정</small>':''}</h3><div class="big">${n0(a.profit)}<small>천 달러 이익</small></div><dl>${g==='stay'?'':`<dt>유지 대비</dt><dd class="${df<0?'dn':'up'}">${sg(df,1)}</dd>`}<dt>바이어 도착 원가</dt><dd>벌당 $${n0(a.unit,2)}</dd><dt>납기 늦는 물량</dt><dd class="${a.late?'dn':''}">${qn(a.late)}천 벌</dd><dt>공장 옮김</dt><dd>${qn(a.moved)}천 벌</dd><dt>항공 전환</dt><dd class="${a.air?'dn':''}">${qn(a.air)}천 벌</dd>${a.none?`<dt>못 받는 물량</dt><dd class="dn">${qn(a.none)}천 벌</dd>`:''}</dl></button>`;}).join('');
+ $('th').textContent=NAME[k]+' 배정(천 벌)';
+ $('hd').innerHTML='<tr><th>오더</th><th class="n">수량</th><th>미국 도착 납기</th>'+ids.map(i=>`<th class="n">${d.sites[i].name}</th>`).join('')+'<th>살필 것</th></tr>';
+ if(!d.all.some(o=>o.id===S.row))S.row=d.all[0].id;
+ $('tb').innerHTML=d.all.map(o=>{const x=r[k].filter(q=>q.o===o.id),by={};x.forEach(q=>{if(!q.none)by[q.sid]=(by[q.sid]||0)+q.qty;});const late=x.filter(q=>q.late>0),air=x.filter(q=>q.mode==='air'),no=x.filter(q=>q.none);const sm=a=>a.reduce((t,q)=>t+q.qty,0);
+  return `<tr data-o="${o.id}" class="${o.id===S.row?'on':''}" tabindex="0"><td><b>${o.id}</b> ${o.style}<small>${o.buyer}${o.fabric?', 원단 입고':''}${o.yarn?', 역내 원사':''}, 환산 ${o.w}</small></td><td class="n"><input type="number" min="0" max="999" step="1" value="${o.qty}" data-f="qty" class="${o.qty!==d.base[o.id].qty?'ch':''}" aria-label="${o.id} 수량"></td><td><input type="date" value="${o.due}" data-f="due" class="${o.due!==d.base[o.id].due?'ch':''}" aria-label="${o.id} 납기"></td>`+ids.map(i=>`<td class="n">${by[i]?`<span class="q ${o.plan&&i!==o.plan?'mv':''}">${qn(by[i])}</span>`:o.plan===i?'<span class="q gone">기존</span>':''}</td>`).join('')+`<td>${o.qty?'':'<span class="st l">취소</span>'}${late.length?`<span class="st l">${qn(sm(late))}천 벌 최대 ${Math.max(...late.map(q=>q.late))}일 늦음</span> `:''}${air.length?`<span class="st a">항공 ${qn(sm(air))}천 벌</span> `:''}${no.length?`<span class="st l">못 받음 ${qn(sm(no))}천 벌</span>`:''}</td></tr>`;}).join('');
+ why();cap();$('ok').disabled=!$('rs').value.trim();}
+function why(){const{d,r,opt}=M,o=d.all.find(q=>q.id===S.row),x=r[S.pick].filter(q=>q.o===o.id&&!q.none);$('wh').textContent=o.id+' 공장별 비교(벌당 달러)';
+ const by={};x.forEach(q=>{const k=q.sid+q.mode;(by[k]=by[k]||{...q,qty:0}).qty+=q.qty;});const use=(i,p)=>r[S.pick].filter(q=>!q.none&&q.sid===i&&q.p===p&&d.all.find(y=>y.id===q.o).type===o.type).reduce((a,q)=>a+q.qty*d.all.find(y=>y.id===q.o).w,0);
+ const next=i=>{for(const m of['sea','air'])for(let p=0;p<d.periods.length;p++)if(E.free(d,i,o.type,p)-use(i,p)>.05){const c=E.cell({...o,start:o.start+(o.qty>o.had?d.addPeriods:0)},i,p,m,d,opt);if(c&&c.late<=0)return c;}};
+ const row=(n,c,t)=>`<tr><td><b>${n}</b></td><td>${c.mode==='air'?'항공':'해상'}</td><td class="n">${n0(c.make,2)}</td><td class="n" title="${c.parts.map(p=>p[0]+' '+pct(p[1])).join(' + ')}">${pct(c.rate)}</td><td class="n">${n0(c.landed,2)}</td><td class="n ${c.profit<0?'dn':''}">${n0(c.profit,2)}</td><td>${t}</td></tr>`;
+ $('why').innerHTML='<tr><th>공장</th><th>운송</th><th class="n">생산 원가</th><th class="n">관세율</th><th class="n">도착 원가</th><th class="n">우리 이익</th><th>배정</th></tr>'+Object.keys(d.sites).map(i=>{const s=d.sites[i],mine=Object.values(by).filter(q=>q.sid===i).sort((a,b)=>a.mode<b.mode?1:-1);let h=mine.map(q=>row(s.name,q,`<b>${qn(q.qty)}천 벌</b>`)).join('');
+  const c=next(i);if(c&&!mine.length)h+=row(s.name,c,'가능');
+  if(!h){const t=!s.cap[o.type]?o.type+' 라인 없음':!d.approved[o.buyer].includes(i)?'바이어 승인 공장 아님':o.yarn&&!s.cafta?'역내 원사 오더':o.fabric&&o.fabric!==i?'원단이 '+d.sites[o.fabric].name+'에 있음':'납기 안에 남는 자리 없음';h=`<tr><td><b>${s.name}</b></td><td colspan="6" style="color:var(--sub)">${t}</td></tr>`;}return h;}).join('');}
+function cap(){const{d,r}=M;let h='<span></span>'+d.periods.map(p=>`<i>${p.replace('월 ','/')}</i>`).join('');for(const i in d.sites)for(const t in d.sites[i].cap){const s=d.sites[i];h+=`<span>${s.name} ${t}</span>`+d.periods.map((_,p)=>{const mx=Math.max(...DATA.sites[i].cap[t]),us=Math.min(s.used[t][p],s.cap[t][p]),nw=r[S.pick].filter(q=>!q.none&&q.sid===i&&q.p===p&&d.orders.find(o=>o.id===q.o).type===t).reduce((a,q)=>a+q.qty*d.orders.find(o=>o.id===q.o).w,0);return `<div class="bar ${s.cap[t][p]?'':'x'}" title="진행 중 ${us}, 이번 배정 ${qn(nw)}, 능력 ${s.cap[t][p]}"><u style="height:${us/mx*100}%"></u><s style="height:${nw/mx*100}%;bottom:${us/mx*100}%"></s></div>`;}).join('');}$('cap').innerHTML=h;}
+function csv(){const{d,r}=M;const q=[['오더','바이어','스타일','공장','생산 시기','운송','수량(천 벌)','미국 도착 예정','도착 납기','관세율','도착 원가','우리 이익']];r[S.pick].forEach(x=>{const o=d.orders.find(y=>y.id===x.o);q.push(x.none?[o.id,o.buyer,o.style,'못 받음','','',x.qty,'',o.due,'','','']:[o.id,o.buyer,o.style,d.sites[x.sid].name,d.periods[x.p],x.mode==='air'?'항공':'해상',x.qty,new Date(x.arrive).toISOString().slice(0,10),o.due,pct(x.rate),x.landed,x.profit]);});const h=LOG.find(x=>x.key===stamp());q.unshift(['배정안',NAME[S.pick],'관세 분담',$('share').value+'%','고른 이유','"'+(h?h.why:$('rs').value.trim()).replace(/"/g,'""')+'"'],[]);return '\ufeff'+q.map(l=>l.join(',')).join('\r\n');}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-e]'),b=e.target.closest('[data-p]'),c=e.target.closest('[data-o]');
+ if(a){S.ev[a.dataset.e]=!S.ev[a.dataset.e];if(a.dataset.e==='a1')delete S.edit['A-101'];run();}else if(b){S.pick=b.dataset.p;draw();}else if(c&&e.target.tagName!=='INPUT'){S.row=c.dataset.o;draw();}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.o){S.row=e.target.dataset.o;draw();}});
+$('tb').addEventListener('change',e=>{const f=e.target.dataset.f;if(!f)return;const id=e.target.closest('tr').dataset.o;let v=e.target.value;if(f==='qty'){if(v===''||!isFinite(v)){draw();return;}v=Math.min(999,Math.max(0,Math.round(v)));}else if(!v){draw();return;}(S.edit[id]=S.edit[id]||{})[f]=v;S.row=id;run();});
+$('share').oninput=$('mv').oninput=$('ad').oninput=run;$('conf').oninput=()=>{DATA.projection.forEach(o=>{if(S.edit[o.id])delete S.edit[o.id].qty;});run();};$('rs').oninput=()=>$('ok').disabled=!$('rs').value.trim();
+const stamp=()=>S.pick+'|'+key(M.r[S.pick]);const cond=()=>Object.keys(EV).filter(k=>S.ev[k]).map(k=>EV[k][0]).concat(Object.keys(S.edit).map(k=>k+' 직접 수정')).join(', ')||'변경 없음';const KEY='order-replan-log2';let LOG=[];try{LOG=JSON.parse(localStorage.getItem(KEY))||[];}catch(e){}
+function logs(){$('log').innerHTML='';LOG.forEach(x=>{const l=document.createElement('div');l.textContent=x.at+' | '+x.cond+' | '+x.plan+' | 이익 '+n0(x.profit)+'천 달러, 늦는 물량 '+qn(x.late)+'천 벌, 항공 '+qn(x.air)+'천 벌 | '+x.why;$('log').append(l);});}
+$('ok').onclick=()=>{const a=M.s[S.pick];LOG.unshift({at:new Date().toLocaleString('ko-KR',{dateStyle:'short',timeStyle:'short'}),plan:NAME[S.pick],profit:a.profit,late:a.late,air:a.air,why:$('rs').value.trim(),key:stamp(),cond:cond()});LOG=LOG.slice(0,20);try{localStorage.setItem(KEY,JSON.stringify(LOG));}catch(e){}$('rs').value='';$('ok').disabled=true;logs();};logs();
+$('dl').onclick=()=>{const u=URL.createObjectURL(new Blob([csv()],{type:'text/csv'})),a=document.createElement('a');a.href=u;a.download='재배정_'+NAME[S.pick]+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1e3);};
+run();
+</script></body></html>

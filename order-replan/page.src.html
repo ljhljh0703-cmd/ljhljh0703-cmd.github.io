@@ -1,0 +1,91 @@
+<!-- 오더 변경 재배정: 바이어 오더가 바뀌면 생산 법인별 물량을 다시 나누는 화면 -->
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오더 변경 재배정</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/wanted-sans@1.0.3/fonts/webfonts/variable/split/WantedSansVariable.css">
+<style>
+:root{--ink:#17202a;--sub:#5d6875;--line:#dde2e7;--bg:#f3f5f7;--card:#fff;--ac:#0f5c5c;--acl:#e3f0ee;--red:#b3372a;--redl:#fbeae7;--amb:#8a5a00;--ambl:#fdf3dc}
+*{box-sizing:border-box;margin:0}body{font:14px/1.5 "Wanted Sans Variable","Wanted Sans","Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);word-break:keep-all;font-variant-numeric:tabular-nums}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:14px 24px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}h1{font-size:18px;font-weight:800}header span{color:var(--sub);font-size:13px}
+main{display:grid;grid-template-columns:264px minmax(0,1fr);gap:18px;padding:18px 24px;max-width:1440px;margin:auto}
+aside>div,section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px}aside>div+div,section+section,.two+section{margin-top:14px}main>div{min-width:0}
+h2{font-size:14px;font-weight:800;margin-bottom:10px}
+.ev{display:block;width:100%;text-align:left;font:inherit;border:1px solid var(--line);background:#fff;border-radius:6px;padding:9px 11px;margin-top:7px;cursor:pointer;color:var(--ink)}.ev b{display:block;font-weight:700}.ev small{color:var(--sub)}
+.ev[aria-pressed=true]{border-color:var(--ac);background:var(--acl);box-shadow:inset 3px 0 0 var(--ac)}
+label.r{display:block;margin-top:12px;font-weight:700}label.r output{float:right;color:var(--ac)}input[type=range]{width:100%;accent-color:var(--ac);margin-top:6px}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.pl{font:inherit;color:var(--ink);text-align:left;border:1px solid var(--line);border-radius:8px;background:#fff;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column}.pl[aria-pressed=true]{border:2px solid var(--ac);padding:11px 13px}.pl.base{background:#f8f9fa}
+.pl h3{font-size:14px;font-weight:800}.pl h3 small{font-size:11px;font-weight:600;color:var(--sub);display:block}.pl .big{font-size:24px;font-weight:800;line-height:1.25;margin-top:6px}.pl .big small{font-size:12px;font-weight:700;color:var(--sub)}
+.pl dl{display:grid;grid-template-columns:1fr auto;gap:2px 8px;margin-top:8px;font-size:13px}.pl dt{color:var(--sub)}.pl dd{text-align:right;font-weight:700}
+.up{color:var(--ac)}.dn{color:var(--red)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:760px}th{font-size:12px;color:var(--sub);font-weight:700;text-align:left;padding:6px 8px;border-bottom:1.5px solid var(--ink);white-space:nowrap}th.n,td.n{text-align:right}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}tbody tr{cursor:pointer}tbody tr:hover{background:#f8fafb}tbody tr.on{background:var(--acl)}
+td b{font-weight:700}td small{display:block;color:var(--sub);font-size:12px}
+td input{font:inherit;width:64px;text-align:right;border:1px solid var(--line);border-radius:4px;padding:3px 5px;color:var(--ink);background:#fff}td input[type=date]{width:132px}td input.ch{border-color:var(--amb);background:var(--ambl)}
+.q{display:inline-block;min-width:46px;text-align:center;border-radius:5px;padding:4px 7px;font-weight:700;background:#eef1f4}.q.mv{background:var(--ac);color:#fff}.q.gone{background:none;color:#9aa3ad;text-decoration:line-through;font-weight:500}.q.no{background:var(--redl);color:var(--red)}
+.st{font-size:12px;font-weight:700;border-radius:4px;padding:2px 6px;white-space:nowrap}.st.l{background:var(--redl);color:var(--red)}.st.a{background:var(--ambl);color:var(--amb)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;margin-top:14px}.two section{margin:0}
+.why{width:100%;min-width:0;font-size:13px}.why td,.why th{padding:5px 6px}
+.cap{display:grid;grid-template-columns:104px repeat(8,1fr);gap:4px;font-size:12px;align-items:center}.cap i{font-style:normal;color:var(--sub);text-align:center}.bar{height:26px;border-radius:3px;background:#e9edf0;position:relative;overflow:hidden}.bar u,.bar s{position:absolute;left:0;right:0;bottom:0;text-decoration:none}.bar u{background:#aab4be}.bar s{background:var(--ac)}.bar.x{background:repeating-linear-gradient(45deg,#f3d5d0 0 4px,#fff 4px 8px)}
+.dec{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.dec input{flex:1;min-width:220px;font:inherit;border:1px solid var(--line);border-radius:6px;padding:8px 10px}.dec button{font:inherit;font-weight:700;border:0;border-radius:6px;background:var(--ac);color:#fff;padding:9px 16px;cursor:pointer}.dec button:disabled{background:#b9c2ca;cursor:default}
+#log{margin-top:8px;font-size:13px}#log div{padding:6px 0;border-top:1px solid var(--line)}
+footer{max-width:1440px;margin:auto;padding:0 24px 28px;color:var(--sub);font-size:12px}footer a{color:var(--ac)}
+button:focus-visible,input:focus-visible,tr:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+@media(max-width:1000px){main{grid-template-columns:1fr;padding:14px}.plans{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>오더 변경 재배정</h1><span id="sub"></span></header>
+<main><aside><div><h2>들어온 변경</h2><div id="evs"></div></div>
+<div><h2>조건</h2><label class="r">관세 분담(우리 몫)<output id="so"></output><input id="share" type="range" min="0" max="100" step="5" value="25"></label><label class="r">공장 옮길 때 준비<output id="mo"></output><input id="mv" type="range" min="1" max="4" step="1" value="2"></label><label class="r">추가 원단 입고<output id="ao"></output><input id="ad" type="range" min="0" max="4" step="1" value="1"></label><label class="r" id="cfl">프로젝션 확정률<output id="co"></output><input id="conf" type="range" min="50" max="100" step="5" value="80"></label></div></aside>
+<div><section><h2>배정안</h2><div class="plans" id="plans"></div></section>
+<section><h2 id="th"></h2><div class="tw"><table><thead id="hd"></thead><tbody id="tb"></tbody></table></div></section>
+<div class="two"><section><h2 id="wh"></h2><div class="tw"><table class="why" id="why"></table></div></section><section><h2>공장 능력(보름 단위, 기본 티 환산)</h2><div class="cap" id="cap"></div></section></div>
+<section><h2>결정</h2><div class="dec"><input id="rs" placeholder="고른 이유" aria-label="고른 이유"><button id="ok" disabled>이 안으로 결정</button><button id="dl">엑셀용 표 내려받기</button></div><div id="log"></div></section></div></main>
+<footer>관세율: 미국 무역대표부 301조 고시(2026-07-24 시행), 니카라과 별도 301조(2027-01-01 시행), 미국 관세표 6109(티셔츠), 6110(스웨터, 맨투맨). 오더, 공장 능력, 원가, 운임은 가상 값.</footer>
+<script>/*ENGINE*/</script>
+<script>
+const DATA=/*DATA*/;const E=window.Engine,$=i=>document.getElementById(i);
+const EV={ni:['니카라과 관세 10% 추가','2027-01-01 통관분부터, 역외 원사'],a1:['A-101 수량과 납기 변경','60천 벌 → 90천 벌, 납기 15일 당김'],pj:['시즌 프로젝션 도착','바이어 A, B 신규 2건'],gt:['과테말라 신규 투입 중단','1월 하순부터 두 달, 작업 중 물량은 계속']};
+const NAME={stay:'기존 배정 유지',profit:'이익 우선',landed:'바이어 원가 우선',due:'납기 우선'};
+const S={ev:{ni:1,a1:1,pj:0,gt:0},pick:'due',row:'A-101',edit:{}};
+const qn=x=>n0(x,Math.abs(x-Math.round(x))<.05?0:1),HALF=['바로','보름 뒤','한 달 뒤','한 달 반 뒤','두 달 뒤'];
+const n0=(x,d=0)=>x.toLocaleString('ko-KR',{minimumFractionDigits:d,maximumFractionDigits:d}),sg=(x,d=0)=>(x>0?'+':x<0?'−':'')+n0(Math.abs(x),d),pct=x=>+(x*100).toFixed(1)+'%';
+function build(){const d=JSON.parse(JSON.stringify(DATA));const base={};d.movePeriods=+$('mv').value;d.addPeriods=+$('ad').value;d.orders.forEach(o=>{o.had=o.qty;base[o.id]={qty:o.qty,due:o.due};});
+ if(!S.ev.ni)d.tariff=d.tariff.slice(0,1);
+ if(S.ev.a1){const o=d.orders[0];o.qty=90;o.due='2027-03-10';}
+ if(S.ev.pj){const c=$('conf').value/100;d.projection.forEach(o=>{base[o.id]={qty:o.qty,due:o.due};o.qty=Math.round(o.qty*c/5)*5;d.orders.push(o);});}
+ if(S.ev.gt)d.sites.GT.cap['니트']=d.sites.GT.cap['니트'].map((v,i)=>i>=1&&i<=4?d.sites.GT.used['니트'][i]:v);
+ d.orders.forEach(o=>Object.assign(o,S.edit[o.id]||{}));d.base=base;d.all=d.orders;d.orders=d.orders.filter(o=>o.qty>0);return d;}
+let M;
+function run(){const d=build(),opt={share:$('share').value/100},r={stay:E.stay(d.orders,d,opt)};for(const g of['profit','landed','due'])r[g]=E.solve(d.orders,d,opt,g);const s={};for(const k in r)s[k]=E.sum(r[k],d.orders);M={d,opt,r,s};draw();}
+const key=a=>a.map(q=>[q.o,q.sid,q.p,q.mode,q.qty].join()).sort().join('|'),same=(a,b)=>key(a)===key(b);
+function draw(){const{d,r,s,opt}=M,k=S.pick,ids=Object.keys(d.sites);
+ $('so').textContent=$('share').value+'%';$('co').textContent=$('conf').value+'%';$('mo').textContent=HALF[$('mv').value].replace(' 뒤','');$('ao').textContent=HALF[$('ad').value];$('cfl').style.display=S.ev.pj?'':'none';
+ $('sub').textContent='오더 '+d.orders.length+'건, '+n0(d.orders.reduce((a,o)=>a+o.qty,0))+'천 벌, 2027년 1~4월 생산';
+ $('evs').innerHTML=Object.keys(EV).map(e=>`<button class="ev" data-e="${e}" aria-pressed="${!!S.ev[e]}"><b>${EV[e][0]}</b><small>${EV[e][1]}</small></button>`).join('');
+ $('plans').innerHTML=Object.keys(NAME).map(g=>{const a=s[g],b=s.stay,df=a.profit-b.profit;return `<button class="pl ${g==='stay'?'base':''}" data-p="${g}" aria-pressed="${g===k}"><h3>${NAME[g]}${g==='due'&&same(r.due,r.profit)?'<small> 이익 우선과 같은 배정</small>':''}</h3><div class="big">${n0(a.profit)}<small>천 달러 이익</small></div><dl>${g==='stay'?'':`<dt>유지 대비</dt><dd class="${df<0?'dn':'up'}">${sg(df,1)}</dd>`}<dt>바이어 도착 원가</dt><dd>벌당 $${n0(a.unit,2)}</dd><dt>납기 늦는 물량</dt><dd class="${a.late?'dn':''}">${qn(a.late)}천 벌</dd><dt>공장 옮김</dt><dd>${qn(a.moved)}천 벌</dd><dt>항공 전환</dt><dd class="${a.air?'dn':''}">${qn(a.air)}천 벌</dd>${a.none?`<dt>못 받는 물량</dt><dd class="dn">${qn(a.none)}천 벌</dd>`:''}</dl></button>`;}).join('');
+ $('th').textContent=NAME[k]+' 배정(천 벌)';
+ $('hd').innerHTML='<tr><th>오더</th><th class="n">수량</th><th>미국 도착 납기</th>'+ids.map(i=>`<th class="n">${d.sites[i].name}</th>`).join('')+'<th>살필 것</th></tr>';
+ if(!d.all.some(o=>o.id===S.row))S.row=d.all[0].id;
+ $('tb').innerHTML=d.all.map(o=>{const x=r[k].filter(q=>q.o===o.id),by={};x.forEach(q=>{if(!q.none)by[q.sid]=(by[q.sid]||0)+q.qty;});const late=x.filter(q=>q.late>0),air=x.filter(q=>q.mode==='air'),no=x.filter(q=>q.none);const sm=a=>a.reduce((t,q)=>t+q.qty,0);
+  return `<tr data-o="${o.id}" class="${o.id===S.row?'on':''}" tabindex="0"><td><b>${o.id}</b> ${o.style}<small>${o.buyer}${o.fabric?', 원단 입고':''}${o.yarn?', 역내 원사':''}, 환산 ${o.w}</small></td><td class="n"><input type="number" min="0" max="999" step="1" value="${o.qty}" data-f="qty" class="${o.qty!==d.base[o.id].qty?'ch':''}" aria-label="${o.id} 수량"></td><td><input type="date" value="${o.due}" data-f="due" class="${o.due!==d.base[o.id].due?'ch':''}" aria-label="${o.id} 납기"></td>`+ids.map(i=>`<td class="n">${by[i]?`<span class="q ${o.plan&&i!==o.plan?'mv':''}">${qn(by[i])}</span>`:o.plan===i?'<span class="q gone">기존</span>':''}</td>`).join('')+`<td>${o.qty?'':'<span class="st l">취소</span>'}${late.length?`<span class="st l">${qn(sm(late))}천 벌 최대 ${Math.max(...late.map(q=>q.late))}일 늦음</span> `:''}${air.length?`<span class="st a">항공 ${qn(sm(air))}천 벌</span> `:''}${no.length?`<span class="st l">못 받음 ${qn(sm(no))}천 벌</span>`:''}</td></tr>`;}).join('');
+ why();cap();$('ok').disabled=!$('rs').value.trim();}
+function why(){const{d,r,opt}=M,o=d.all.find(q=>q.id===S.row),x=r[S.pick].filter(q=>q.o===o.id&&!q.none);$('wh').textContent=o.id+' 공장별 비교(벌당 달러)';
+ const by={};x.forEach(q=>{const k=q.sid+q.mode;(by[k]=by[k]||{...q,qty:0}).qty+=q.qty;});const use=(i,p)=>r[S.pick].filter(q=>!q.none&&q.sid===i&&q.p===p&&d.all.find(y=>y.id===q.o).type===o.type).reduce((a,q)=>a+q.qty*d.all.find(y=>y.id===q.o).w,0);
+ const next=i=>{for(const m of['sea','air'])for(let p=0;p<d.periods.length;p++)if(E.free(d,i,o.type,p)-use(i,p)>.05){const c=E.cell({...o,start:o.start+(o.qty>o.had?d.addPeriods:0)},i,p,m,d,opt);if(c&&c.late<=0)return c;}};
+ const row=(n,c,t)=>`<tr><td><b>${n}</b></td><td>${c.mode==='air'?'항공':'해상'}</td><td class="n">${n0(c.make,2)}</td><td class="n" title="${c.parts.map(p=>p[0]+' '+pct(p[1])).join(' + ')}">${pct(c.rate)}</td><td class="n">${n0(c.landed,2)}</td><td class="n ${c.profit<0?'dn':''}">${n0(c.profit,2)}</td><td>${t}</td></tr>`;
+ $('why').innerHTML='<tr><th>공장</th><th>운송</th><th class="n">생산 원가</th><th class="n">관세율</th><th class="n">도착 원가</th><th class="n">우리 이익</th><th>배정</th></tr>'+Object.keys(d.sites).map(i=>{const s=d.sites[i],mine=Object.values(by).filter(q=>q.sid===i).sort((a,b)=>a.mode<b.mode?1:-1);let h=mine.map(q=>row(s.name,q,`<b>${qn(q.qty)}천 벌</b>`)).join('');
+  const c=next(i);if(c&&!mine.length)h+=row(s.name,c,'가능');
+  if(!h){const t=!s.cap[o.type]?o.type+' 라인 없음':!d.approved[o.buyer].includes(i)?'바이어 승인 공장 아님':o.yarn&&!s.cafta?'역내 원사 오더':o.fabric&&o.fabric!==i?'원단이 '+d.sites[o.fabric].name+'에 있음':'납기 안에 남는 자리 없음';h=`<tr><td><b>${s.name}</b></td><td colspan="6" style="color:var(--sub)">${t}</td></tr>`;}return h;}).join('');}
+function cap(){const{d,r}=M;let h='<span></span>'+d.periods.map(p=>`<i>${p.replace('월 ','/')}</i>`).join('');for(const i in d.sites)for(const t in d.sites[i].cap){const s=d.sites[i];h+=`<span>${s.name} ${t}</span>`+d.periods.map((_,p)=>{const mx=Math.max(...DATA.sites[i].cap[t]),us=Math.min(s.used[t][p],s.cap[t][p]),nw=r[S.pick].filter(q=>!q.none&&q.sid===i&&q.p===p&&d.orders.find(o=>o.id===q.o).type===t).reduce((a,q)=>a+q.qty*d.orders.find(o=>o.id===q.o).w,0);return `<div class="bar ${s.cap[t][p]?'':'x'}" title="진행 중 ${us}, 이번 배정 ${qn(nw)}, 능력 ${s.cap[t][p]}"><u style="height:${us/mx*100}%"></u><s style="height:${nw/mx*100}%;bottom:${us/mx*100}%"></s></div>`;}).join('');}$('cap').innerHTML=h;}
+function csv(){const{d,r}=M;const q=[['오더','바이어','스타일','공장','생산 시기','운송','수량(천 벌)','미국 도착 예정','도착 납기','관세율','도착 원가','우리 이익']];r[S.pick].forEach(x=>{const o=d.orders.find(y=>y.id===x.o);q.push(x.none?[o.id,o.buyer,o.style,'못 받음','','',x.qty,'',o.due,'','','']:[o.id,o.buyer,o.style,d.sites[x.sid].name,d.periods[x.p],x.mode==='air'?'항공':'해상',x.qty,new Date(x.arrive).toISOString().slice(0,10),o.due,pct(x.rate),x.landed,x.profit]);});const h=LOG.find(x=>x.key===stamp());q.unshift(['배정안',NAME[S.pick],'관세 분담',$('share').value+'%','고른 이유','"'+(h?h.why:$('rs').value.trim()).replace(/"/g,'""')+'"'],[]);return '\ufeff'+q.map(l=>l.join(',')).join('\r\n');}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-e]'),b=e.target.closest('[data-p]'),c=e.target.closest('[data-o]');
+ if(a){S.ev[a.dataset.e]=!S.ev[a.dataset.e];if(a.dataset.e==='a1')delete S.edit['A-101'];run();}else if(b){S.pick=b.dataset.p;draw();}else if(c&&e.target.tagName!=='INPUT'){S.row=c.dataset.o;draw();}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.o){S.row=e.target.dataset.o;draw();}});
+$('tb').addEventListener('change',e=>{const f=e.target.dataset.f;if(!f)return;const id=e.target.closest('tr').dataset.o;let v=e.target.value;if(f==='qty'){if(v===''||!isFinite(v)){draw();return;}v=Math.min(999,Math.max(0,Math.round(v)));}else if(!v){draw();return;}(S.edit[id]=S.edit[id]||{})[f]=v;S.row=id;run();});
+$('share').oninput=$('mv').oninput=$('ad').oninput=run;$('conf').oninput=()=>{DATA.projection.forEach(o=>{if(S.edit[o.id])delete S.edit[o.id].qty;});run();};$('rs').oninput=()=>$('ok').disabled=!$('rs').value.trim();
+const stamp=()=>S.pick+'|'+key(M.r[S.pick]);const cond=()=>Object.keys(EV).filter(k=>S.ev[k]).map(k=>EV[k][0]).concat(Object.keys(S.edit).map(k=>k+' 직접 수정')).join(', ')||'변경 없음';const KEY='order-replan-log2';let LOG=[];try{LOG=JSON.parse(localStorage.getItem(KEY))||[];}catch(e){}
+function logs(){$('log').innerHTML='';LOG.forEach(x=>{const l=document.createElement('div');l.textContent=x.at+' | '+x.cond+' | '+x.plan+' | 이익 '+n0(x.profit)+'천 달러, 늦는 물량 '+qn(x.late)+'천 벌, 항공 '+qn(x.air)+'천 벌 | '+x.why;$('log').append(l);});}
+$('ok').onclick=()=>{const a=M.s[S.pick];LOG.unshift({at:new Date().toLocaleString('ko-KR',{dateStyle:'short',timeStyle:'short'}),plan:NAME[S.pick],profit:a.profit,late:a.late,air:a.air,why:$('rs').value.trim(),key:stamp(),cond:cond()});LOG=LOG.slice(0,20);try{localStorage.setItem(KEY,JSON.stringify(LOG));}catch(e){}$('rs').value='';$('ok').disabled=true;logs();};logs();
+$('dl').onclick=()=>{const u=URL.createObjectURL(new Blob([csv()],{type:'text/csv'})),a=document.createElement('a');a.href=u;a.download='재배정_'+NAME[S.pick]+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1e3);};
+run();
+</script></body></html>
